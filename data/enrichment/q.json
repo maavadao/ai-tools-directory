@@ -29,8 +29,13 @@
 "checked": "2026-11-01"
 },
 "qualitylayer": {
-"checked": "2026-10-30",
-"image": "https://qualitylayer.dev/og.png"
+"checked": "2026-11-29",
+"image": "https://qualitylayer.dev/og.png",
+"pricing": {
+"currency": "EUR",
+"from": 19.0,
+"url": "https://qualitylayer.dev/pricing"
+}
 },
 "quantdinger": {
 "checked": "2026-11-24"

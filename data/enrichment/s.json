@@ -63,7 +63,7 @@
 "checked": "2026-11-23"
 },
 "scikit-learn-tips": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://embed.filekitcdn.com/e/wW49WBPsD4QcY2GCZ4gYa8/hMHBvGnzikG6wXTNhaiLHu"
 },
 "scout": {
@@ -113,7 +113,7 @@
 "image": "https://sdai.moroz.cc/screenshots/site/ios/en-US/01-create.png"
 },
 "seal-report": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "sealos": {
 "checked": "2026-11-23",
@@ -144,7 +144,7 @@
 "checked": "2026-11-27"
 },
 "seekstorm": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://seekstorm.com/og-image.png",
 "pricing": {
 "currency": "USD",
@@ -161,7 +161,7 @@
 "image": "https://seleniumbase.github.io/cdn/img/mac_sb_logo_5b.png"
 },
 "self-contained-agents-that-self-organize": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "self-host": {
 "checked": "2026-11-01",
@@ -248,7 +248,7 @@
 "image": "https://shannon.run/og-image.png"
 },
 "shell": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "ship-safe": {
 "checked": "2026-11-04",
@@ -334,7 +334,7 @@
 "image": "https://skfolio.org/_static/expo.jpg"
 },
 "skid-homework": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "skill-seekers": {
 "checked": "2026-11-24",
@@ -360,13 +360,13 @@
 "image": "https://www.skills.sh/og.jpeg"
 },
 "skills-universe": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "skillspec": {
 "checked": "2026-11-03"
 },
 "skrub": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "sktime": {
 "checked": "2026-11-24",
@@ -435,7 +435,7 @@
 "image": "https://smartsub.linxiaodong.com/img/smartsub-social-card.png"
 },
 "smcleod-net": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://smcleod.net/og-card.jpg"
 },
 "smol-machines": {
@@ -464,7 +464,7 @@
 }
 },
 "sod": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "soduwork": {
 "checked": "2026-11-14"
@@ -474,7 +474,7 @@
 "image": "https://sokuji.kizuna.ai/og-image.png"
 },
 "solana-agent-kit": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://kit.sendai.fun/og.png"
 },
 "solo-agent": {
@@ -493,7 +493,7 @@
 "image": "https://solongate.com/og-image.jpg"
 },
 "sonar": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "sonicloud": {
 "checked": "2026-11-20"
@@ -557,7 +557,7 @@
 "checked": "2026-11-23"
 },
 "spec-kitty": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://spec-kitty.ai/og/index.png"
 },
 "specstory": {
@@ -626,7 +626,7 @@
 "checked": "2026-11-24"
 },
 "sql-bblaz-ing": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://blazingsql.com/wp-content/uploads/17-1.jpg"
 },
 "sql-explorer": {
@@ -653,7 +653,7 @@
 "image": "https://stable-retro.farama.org/_static/img/stable-retro-github.svg"
 },
 "stablediffusionbook": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://stable-diffusion-book.vercel.app/assets/images/social/index.png"
 },
 "stackql": {
@@ -884,12 +884,8 @@
 }
 },
 "superglue": {
-"checked": "2026-10-30",
-"image": "https://superglue.ai/logos/sg_logo.png",
-"pricing": {
-"trial": true,
-"url": "https://superglue.ai/pricing/"
-}
+"checked": "2026-11-29",
+"image": "https://superglue.ai/website_assets/og_default.png"
 },
 "superhuman": {
 "checked": "2026-11-23",
@@ -975,7 +971,7 @@
 "image": "https://sveinbjorn.org/images/quill-hq.jpg"
 },
 "svnscha-de": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://svnscha.de/og/default.png"
 },
 "swanlab": {
@@ -1024,7 +1020,7 @@
 "image": "https://swirlaiconnect.com/images/og-swirl5.png"
 },
 "switch-ai": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://cdn.prod.website-files.com/6a26f9dd113918ff685f6913/6ad2a98f00bd10bfb0ae0b61_switch-og-home.png"
 },
 "symbiotic-ai": {
@@ -1032,7 +1028,7 @@
 "image": "https://symbiotic.makestudio.app/og-image.png"
 },
 "symforce": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://symforce.org/docs/static/images/symforce_banner.png"
 },
 "sympozium": {

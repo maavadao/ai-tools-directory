@@ -20,7 +20,7 @@
 "image": "https://ibl.ai/og?title=Sovereign+AI+Infrastructure+You+Own+and+Control&desc=Deploy+AI+agents+on+your+infrastructure.+Your+code%2C+your+data%2C+any+LLM.+1.6M%2B+users+across+400%2B+organizations."
 },
 "icon": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "ifixai": {
 "checked": "2026-11-22",
@@ -50,7 +50,7 @@
 "image": "https://img2threejs.io/og-cover.png"
 },
 "imgcook": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "imgedify": {
 "checked": "2026-11-04",
@@ -97,7 +97,7 @@
 "checked": "2026-11-24"
 },
 "inferencex": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://inferencex.semianalysis.com/og-image.png"
 },
 "inferoa": {
@@ -168,7 +168,7 @@
 }
 },
 "insomnia": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://getinsomnia.app/assets/og.jpg"
 },
 "instavm": {
@@ -204,7 +204,7 @@
 "checked": "2026-11-05"
 },
 "intelligence-should-be-owned": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://localstudio.ai/images/v3-launch-poster.png"
 },
 "intentcat": {
@@ -252,7 +252,7 @@
 }
 },
 "investorskills": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://assets.questflow.ai/questflow-default-54cc9859-1426-4d7e-9748-02bef0cef03c.png",
 "pricing": {
 "currency": "USD",
@@ -285,7 +285,7 @@
 "image": "https://iphone-use.leeguoo.com/assets/og.png"
 },
 "ipollowork": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://ipollo.ai/images/webclip.png"
 },
 "irisgo": {
@@ -301,12 +301,10 @@
 "image": "https://ironcurtain.dev/og-image.jpg"
 },
 "it-s-a-plan": {
-"checked": "2026-10-30",
-"image": "https://itsaplan.dev/social-preview.png",
+"checked": "2026-11-29",
+"image": "https://itsaplan.dev/social-card.png",
 "pricing": {
-"currency": "USD",
 "free": true,
-"from": 24.0,
 "url": "https://itsaplan.dev/"
 }
 },
@@ -323,7 +321,7 @@
 "image": "https://itr-wala.karanbansal.in/og.jpg"
 },
 "iwe": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://iwe.md/images/app/og-iwe-mac.jpg"
 }
 }

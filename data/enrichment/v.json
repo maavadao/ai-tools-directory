@@ -85,7 +85,7 @@
 }
 },
 "venues": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "verbalized-sampling": {
 "checked": "2026-11-02",
@@ -249,11 +249,11 @@
 }
 },
 "vizdoom-documentation": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://vizdoom.farama.org/_static/img/vizdoom-github.png"
 },
 "vllm-mlx": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://opengraph.githubassets.com/1/waybarrios/vllm-mlx"
 },
 "vllm-semantic-router": {

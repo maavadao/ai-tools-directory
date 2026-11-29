@@ -66,14 +66,19 @@
 "image": "https://manina.ai/og/handsy.png"
 },
 "hang-zhang": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "hanshengchen-com": {
 "checked": "2026-11-19"
 },
 "happier": {
-"checked": "2026-10-30",
-"image": "https://happier.dev/images/og.png"
+"checked": "2026-11-29",
+"image": "https://happier.dev/images/og.png",
+"pricing": {
+"currency": "USD",
+"from": 2.99,
+"url": "https://happier.dev/plans/"
+}
 },
 "happy-engineering": {
 "checked": "2026-11-24",
@@ -102,7 +107,7 @@
 "image": "https://cdn.sanity.io/images/07s0r5r6/production/9a4b2e0eec438fb56057db128a11ade2c04c01cf-2400x1260.png?w=1200&h=630&fm=jpg&q=95&fit=crop"
 },
 "hash-for-developers": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://hash.dev/social-cover.png"
 },
 "hatchet": {
@@ -163,7 +168,7 @@
 "image": "https://tryhelix.dev/og-image.png"
 },
 "helix-foundry": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "helix-world-preview-demo": {
 "checked": "2026-11-03"
@@ -183,7 +188,7 @@
 }
 },
 "hello": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "hello-agents": {
 "checked": "2026-11-24"
@@ -214,8 +219,8 @@
 "image": "https://herdr.dev/assets/og-herdr.png"
 },
 "herdr-ui": {
-"checked": "2026-10-30",
-"image": "https://herdrui.dev/assets/social-preview-dark.png?v=2"
+"checked": "2026-11-29",
+"image": "https://herdrui.dev/assets/rename-social.png?v=1"
 },
 "heretic": {
 "checked": "2026-11-22"
@@ -277,11 +282,11 @@
 "image": "https://static.higgsfield.ai/public/thumbnail/default.jpg"
 },
 "high-performance-compute-for-agents": {
-"checked": "2026-10-30",
-"image": "https://www.beam.cloud/meta-hero.png?v=2",
+"checked": "2026-11-29",
+"image": "https://www.beam.cloud/meta-hero.png?v=4",
 "pricing": {
 "currency": "USD",
-"from": 4.9,
+"from": 9.6,
 "url": "https://www.beam.cloud/pricing"
 }
 },
@@ -361,7 +366,7 @@
 "checked": "2026-11-27"
 },
 "homepage": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://paddler.intentee.com/assets/og-image_4B4SFH3H.png"
 },
 "homl-books": {
@@ -498,7 +503,7 @@
 "image": "https://hyperresearch.ai/og/default.png"
 },
 "hyperswarm": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://hyperswarm.sh/og/hyperswarm-og.png"
 },
 "hypit-ai": {

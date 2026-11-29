@@ -30,7 +30,7 @@
 }
 },
 "gen-jl": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "genaiexamples": {
 "checked": "2026-11-03",
@@ -109,7 +109,7 @@
 "image": "https://ghost.ai/opengraph-image.jpg?opengraph-image.03kbcstif5zt5.jpg"
 },
 "ghost-os": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://ghostwright.dev/og.png"
 },
 "gibberlink": {
@@ -159,11 +159,11 @@
 "image": "https://gitpodcast.com/og-image.png?v=2"
 },
 "gitreverse": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://gitreverse.com/opengraph-image?3febc7938165a21e"
 },
 "global-threat-map": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "gluonts-documentation": {
 "checked": "2026-11-26"
@@ -213,7 +213,7 @@
 "image": "https://gomodel.enterpilot.io/og-image.png"
 },
 "gonavi": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://gonavi.org/screenshots/01-home-workbench.png"
 },
 "goodcase-ai": {
@@ -256,7 +256,7 @@
 "image": "https://gorse.io/img/dashboard/overview.png"
 },
 "gortex": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "gpt-image-2-5": {
 "checked": "2026-11-02",
@@ -288,7 +288,7 @@
 "image": "https://raw.githubusercontent.com/niieani/gpt-tokenizer/main/docs/gpt-tokenizer.png"
 },
 "gpteam": {
-"checked": "2026-10-30"
+"checked": "2026-11-29"
 },
 "gptme": {
 "checked": "2026-11-26",
@@ -385,7 +385,7 @@
 "image": "https://gymnasium.farama.org/_static/img/gymnasium-github.png"
 },
 "gymnasium-robotics-documentation": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://robotics.farama.org//_static/img/robotics-github.png"
 }
 }

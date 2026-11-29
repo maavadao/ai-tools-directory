@@ -1,7 +1,7 @@
 {
 "paca": {
-"checked": "2026-10-30",
-"image": "https://paca-ai.org/assets/paca-logo-512.png"
+"checked": "2026-11-29",
+"image": "https://paca-ai.org/assets/og-image.png"
 },
 "paddleocr": {
 "checked": "2026-11-22"
@@ -207,7 +207,7 @@
 "checked": "2026-11-01"
 },
 "perfectionist-ai-code-review": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://www.sourcery.ai/sourcery-social-card-2026-10.png",
 "pricing": {
 "free": true,
@@ -271,7 +271,7 @@
 "checked": "2026-11-28"
 },
 "photonix-photo-manager": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://photonix.org/static/images/devices.jpg"
 },
 "photoprism": {
@@ -629,7 +629,7 @@
 "image": "https://promptdriven.ai/opengraph-image?571eec7fb35875ae"
 },
 "prompthub": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://prompthub.click/og-image.webp"
 },
 "promptlayer": {
@@ -669,7 +669,7 @@
 "image": "https://www.proximamcp.in/assets/proxima-icon.png"
 },
 "proxyai": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://tryproxy.io/card-image.png"
 },
 "ps5lm": {
@@ -761,7 +761,7 @@
 }
 },
 "pygpt": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://pygpt.net/v1/thumb.jpg"
 },
 "pypose": {
@@ -769,7 +769,7 @@
 "image": "https://pypose.org/assets/images/pytorch-logo.png"
 },
 "pypots": {
-"checked": "2026-10-30",
+"checked": "2026-11-29",
 "image": "https://pypots.com/figs/pypots_logos/publicity/PyPOTS_LinkedIn_OG_image.jpg"
 },
 "pyspur": {
@@ -782,8 +782,8 @@
 "checked": "2026-11-04"
 },
 "python": {
-"checked": "2026-10-30",
-"image": "https://weekly.pythoncat.top/og-image.png"
+"checked": "2026-11-29",
+"image": "https://weekly.pythoncat.top/og/home.png"
 },
 "python-telegram-bot": {
 "checked": "2026-11-23",
