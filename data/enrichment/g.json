@@ -11,11 +11,11 @@
 "image": "https://sf16-ehi-tos.gauthstatic-us.com/obj/ehi-apk-tx/share-link-preview.png"
 },
 "gawkbot": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://gawk.bot/og-image.png?v=4"
 },
 "gazebo": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "gemini": {
 "checked": "2026-11-22",
@@ -65,7 +65,7 @@
 "image": "https://genoffice.ai/assets/shots/hero-shot.png"
 },
 "gentle-ai": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "gentle-stack": {
 "checked": "2026-11-25",
@@ -200,7 +200,7 @@
 "image": "https://godot-mcp.abyo.net/og-image.png"
 },
 "golem-documentation": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "golf": {
 "checked": "2026-11-02"
@@ -209,7 +209,7 @@
 "checked": "2026-11-27"
 },
 "gomodel": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://gomodel.enterpilot.io/og-image.png"
 },
 "gonavi": {
@@ -235,13 +235,12 @@
 "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
 },
 "goose-skills": {
-"checked": "2026-10-31",
-"image": "https://gooseworks.ai/images/og-image.png",
+"checked": "2026-11-30",
+"image": "https://gooseworks.ai/og-image.png",
 "pricing": {
 "currency": "USD",
-"free": true,
-"from": 29.0,
-"url": "https://gooseworks.ai/pricing"
+"from": 640.0,
+"url": "https://gooseworks.ai/"
 }
 },
 "goraven": {

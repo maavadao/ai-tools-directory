@@ -121,14 +121,13 @@
 "checked": "2026-11-02"
 },
 "maia-chess": {
-"checked": "2026-10-31",
-"image": "https://www.maiachess.com/assets/og-maia.png"
+"checked": "2026-11-30"
 },
 "maila-assistant": {
 "checked": "2026-11-04"
 },
 "mailcheap": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://mailcheap.ai/opengraph-image-1uq35j?f7d309b698249c82",
 "pricing": {
 "currency": "USD",
@@ -530,7 +529,7 @@
 "image": "https://leeroo.com/og/leeroo-og.png"
 },
 "meta-ads-mcp": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://pipeboard.co/opengraph-image?07123b6d8088653c",
 "pricing": {
 "currency": "USD",
@@ -571,7 +570,7 @@
 "image": "https://metalbear.com/og-home.png"
 },
 "metascreener": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "metaview": {
 "checked": "2026-11-22",
@@ -692,7 +691,7 @@
 "image": "https://mintplexlabs.com/share.png"
 },
 "minutes": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "mirage": {
 "checked": "2026-11-27",
@@ -703,11 +702,11 @@
 "image": "https://trymirai.com/images/og/default.jpg"
 },
 "mirascope-com": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://mirascope.com/social-cards/index.webp"
 },
 "mirobody": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://mirobody.ai/assets/og-image.png"
 },
 "misaka-network": {
@@ -832,7 +831,7 @@
 "checked": "2026-11-27"
 },
 "mnemox-ai": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://www.mnemox.ai/assets/og-home.png",
 "pricing": {
 "currency": "USD",
@@ -879,7 +878,7 @@
 "image": "https://www.mock-server.com/images/social-card.png"
 },
 "modal-examples": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://modal.com/assets/social-image-5.jpg",
 "pricing": {
 "currency": "USD",
@@ -946,7 +945,7 @@
 "image": "https://www.morphik.ai/opengraph-image.png?opengraph-image.2l2ocfk1l9z9y.png"
 },
 "mortal-ekyu-moe": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "mosaico": {
 "checked": "2026-11-01",
@@ -990,8 +989,8 @@
 "checked": "2026-11-03"
 },
 "muesli": {
-"checked": "2026-10-31",
-"image": "https://muesli.works/og-muesli.jpg?v=20260513-2"
+"checked": "2026-11-30",
+"image": "https://muesli.works/og-muesli.jpg?v=nunito-20261107"
 },
 "mujoco": {
 "checked": "2026-11-23"
@@ -1025,7 +1024,7 @@
 "image": "https://mylens.ai/opengraph-image"
 },
 "myosuite": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://www.myosuite.org/opengraph-image.png?2b37c90b1d2150ba"
 },
 "myscale": {

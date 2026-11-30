@@ -11,7 +11,7 @@
 "image": "https://backgroundremoverai.com/static/backgroundremover.png"
 },
 "baijia-online": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "balanov-pro": {
 "checked": "2026-11-04"
@@ -39,8 +39,14 @@
 "image": "https://barissencan.com/img/banner.jpg"
 },
 "baseai": {
-"checked": "2026-10-31",
-"image": "https://raw.githubusercontent.com/LangbaseInc/docs-images/refs/heads/main/baseai/baseai-ogg.jpg"
+"checked": "2026-11-30",
+"image": "https://commandcode.ai/cover.jpg",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 10.0,
+"url": "https://commandcode.ai/pricing"
+}
 },
 "baseten": {
 "checked": "2026-11-01",
@@ -60,7 +66,7 @@
 "checked": "2026-11-25"
 },
 "basicai": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://static.wixstatic.com/media/4b3c31_507e4cf1fcf64a008e45015aa8d0b08a~mv2.png/v1/fill/w_1600,h_900,al_c/4b3c31_507e4cf1fcf64a008e45015aa8d0b08a~mv2.png"
 },
 "beads-documentation": {
@@ -115,8 +121,8 @@
 "image": "https://bencium.io/images/og-image-en.jpg"
 },
 "bernstein": {
-"checked": "2026-10-31",
-"image": "https://bernstein.run/api/og"
+"checked": "2026-11-30",
+"image": "https://bernstein.run/brand/spines/social-light.png"
 },
 "best-of-ai": {
 "checked": "2026-11-03",
@@ -349,7 +355,8 @@
 "image": "https://projectbrain.md/og-image.png"
 },
 "braindecode-org": {
-"checked": "2026-10-31"
+"checked": "2026-11-30",
+"image": "https://braindecode.org/stable/_static/braindecode.png"
 },
 "brigade": {
 "checked": "2026-11-24",
@@ -424,7 +431,7 @@
 }
 },
 "browserai": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "browserbox": {
 "checked": "2026-11-14",
@@ -472,7 +479,7 @@
 }
 },
 "bug0-ai": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://passmark.dev/images/og-v2.png"
 },
 "build-secure-ai-applications": {
@@ -527,11 +534,11 @@
 "checked": "2026-11-23"
 },
 "burp-ai-agent-six2dez-com": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://burp-ai-agent.six2dez.com/~gitbook/image?url=https%3A%2F%2F1315648071-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Forganizations%252F-M76URkzcAabZzS_gltm%252Fsites%252Fsite_RP2S0%252Fsocialpreview%252Fx9J2ku4SbCtjxb7Ex3OO%252F173de2d2-a06b-41df-98b3-a71a7cc8909a.png%3Falt%3Dmedia%26token%3D850ee21e-2113-41f6-bcea-c63b5b2be2d4&width=1200&height=630&sign=79c692d1449ecf44af9794c71da339ae&sv=3"
 },
 "burrow": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://burrow.computer/burrow-icon-512.png"
 },
 "busabase": {

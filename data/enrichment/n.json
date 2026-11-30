@@ -8,7 +8,7 @@
 }
 },
 "n8n-as-code": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://n8nascode.dev/img/og-image.png"
 },
 "n8n-claw": {
@@ -35,7 +35,7 @@
 "checked": "2026-11-24"
 },
 "nader-dabit": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "nadir": {
 "checked": "2026-11-03",
@@ -80,7 +80,7 @@
 "image": "https://nanomuse.cn/assets/social-card.png"
 },
 "nanonets": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -208,7 +208,7 @@
 "image": "https://www.neuraxle.org/neuraxle-banner.png"
 },
 "neuroapi-host": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://neuroapi.host/og/home"
 },
 "neuron-ai": {
@@ -235,7 +235,7 @@
 "image": "https://next-ai-drawio.jiang.jp/architecture.png"
 },
 "next-js-gemini-chatbot": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://gemini.vercel.ai/opengraph-image-12cog0.png?8190afebf6a79ae8"
 },
 "nextchat": {
@@ -256,7 +256,7 @@
 "checked": "2026-11-28"
 },
 "nexusdock": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://www.nexusdock.co/assets/og-default.png",
 "pricing": {
 "free": true,
@@ -275,7 +275,7 @@
 }
 },
 "nightingale": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://nightingale.cafe/og-image.png"
 },
 "nitric": {
@@ -291,8 +291,7 @@
 }
 },
 "nixopus": {
-"checked": "2026-10-31",
-"image": "https://nixopus.com/og-image.png"
+"checked": "2026-11-30"
 },
 "nixtla": {
 "checked": "2026-11-26",
@@ -332,7 +331,15 @@
 "checked": "2026-11-23"
 },
 "nocturne-memory": {
-"checked": "2026-10-31"
+"checked": "2026-11-30",
+"image": "https://opengraph.githubassets.com/a1946340b730b48d98c5e676bc3b486ae5678c1d1fee4c3e36fc74fa55847525/Dataojitori/horon",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 4.0,
+"trial": true,
+"url": "https://github.com/pricing"
+}
 },
 "node-llama-cpp": {
 "checked": "2026-11-28",
@@ -526,7 +533,7 @@
 "image": "https://a.storyblok.com/f/272863/2400x1260/4233f99f24/nxai-home-og-2x.jpg"
 },
 "nyra-labs": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://nyra-labs.com/opengraph-image?41694ac8a798c91a"
 }
 }

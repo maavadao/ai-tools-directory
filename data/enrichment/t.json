@@ -139,7 +139,7 @@
 "checked": "2026-11-27"
 },
 "tensorfold": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://tensorfold.dev/assets/tensorfold-hero.png"
 },
 "tensorlake": {
@@ -280,7 +280,7 @@
 "checked": "2026-11-19"
 },
 "thepi-pe": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "thestage-ai": {
 "checked": "2026-11-02",
@@ -405,7 +405,7 @@
 }
 },
 "tmi-js": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "tmux-online": {
 "checked": "2026-11-29",
@@ -423,8 +423,8 @@
 "checked": "2026-11-04"
 },
 "tofu": {
-"checked": "2026-10-31",
-"image": "https://trytofu.ai/opengraph-image.png?v=dc3f3ab6a766",
+"checked": "2026-11-30",
+"image": "https://trytofu.ai/opengraph-image.png?v=57afb72f8db9",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -478,7 +478,7 @@
 "checked": "2026-11-24"
 },
 "torchdrug": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "torchgeo": {
 "checked": "2026-11-26",
@@ -553,7 +553,7 @@
 "image": "https://treg.to/media/og.png"
 },
 "trek": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "trench": {
 "checked": "2026-11-29",
@@ -568,7 +568,7 @@
 "image": "https://trentorch.com/og-image.png"
 },
 "tribuo": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://tribuo.org/assets/img/tribuo-logo-color-1200.png"
 },
 "trigger-dev": {
@@ -618,8 +618,8 @@
 "image": "https://ttsvoicewizard.com/img/AVoice4Everyone.png"
 },
 "tty7": {
-"checked": "2026-10-31",
-"image": "https://tty7.mintlify.app/_mintlify/api/og/v2?division=Documentation&title=tty7&description=A+terminal+workbench%3A+persistent+sessions%2C+remote+work%2C+agents.&theme=b16197a50e3f41c20a4cbd63&signature=3970c5198ff0d16bc453dbd1a7fbcdd3c99c4c4ae61fe8d6d49ca120dbe0f6d9"
+"checked": "2026-11-30",
+"image": "https://tty7.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=tty7&description=A+terminal+workbench%3A+persistent+sessions%2C+remote+work%2C+agents.&theme=3259c315bfc82e5a8561ed6a&signature=84db663c2b6ddebe62968233277dfc82e113d74a274a2289e78699b6d9add4ca"
 },
 "tuios": {
 "checked": "2026-11-25",

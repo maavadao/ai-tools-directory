@@ -1,6 +1,6 @@
 {
 "objaverse-xl": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "obot-ai": {
 "checked": "2026-11-01",
@@ -10,7 +10,7 @@
 "checked": "2026-11-23"
 },
 "obsei": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://obsei.com/og.png"
 },
 "observal": {
@@ -96,7 +96,7 @@
 }
 },
 "ollaya": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://ollaya.dev/static/og.png?v=d6d6b38f73"
 },
 "olmocr": {
@@ -128,7 +128,7 @@
 "image": "https://omnibot.omnimind.com.cn/social-preview.png"
 },
 "omnibox": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://www.omnibox.pro/static/favicon-300.png?v=b3b12ee39b7e5511"
 },
 "omnichar": {
@@ -275,7 +275,7 @@
 }
 },
 "open-claude-ui": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://openclaudeui.com/og/site/home.png"
 },
 "open-code-review": {
@@ -336,8 +336,8 @@
 "image": "https://openedscience.com/assets/showcase-workflow.webp"
 },
 "open-scouts": {
-"checked": "2026-10-31",
-"image": "https://open-scouts-1f0c58ulp-side-guide.vercel.app/og.png"
+"checked": "2026-11-30",
+"image": "https://open-scouts-4xu8hmol3-side-guide.vercel.app/og.png"
 },
 "open-source-privileged-access-management": {
 "checked": "2026-11-24",
@@ -349,7 +349,7 @@
 }
 },
 "open-steps": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://opensteps.ai/og-open-steps.png"
 },
 "open-terminal": {
@@ -535,7 +535,7 @@
 }
 },
 "opendrivelab": {
-"checked": "2026-10-31"
+"checked": "2026-11-30"
 },
 "openecon-ai": {
 "checked": "2026-11-03",
@@ -585,7 +585,7 @@
 "checked": "2026-11-26"
 },
 "openilink": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://openilink.com/og-image.png"
 },
 "openknowledge": {
@@ -623,7 +623,7 @@
 "image": "https://openmed.life/og.png"
 },
 "openmeld": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://openmeld.ai/brand/openmeld-social-1200x630.png"
 },
 "openmetadata": {
@@ -697,7 +697,7 @@
 "image": "https://openpencil.dev/social.png"
 },
 "openpets": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://openpets.dev/og-home.webp"
 },
 "openpipe": {
@@ -748,7 +748,7 @@
 }
 },
 "openserp": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://openserp.org/og-image.png",
 "pricing": {
 "currency": "USD",
@@ -910,8 +910,15 @@
 "image": "https://orcah.app/og-image.png"
 },
 "orcarouter": {
-"checked": "2026-10-31",
-"image": "https://www.orcarouter.ai/orca-og-v2.png"
+"checked": "2026-11-30",
+"image": "https://www.orcarouter.ai/orca-og-v2.png",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 499.0,
+"trial": true,
+"url": "https://www.orcarouter.ai/pricing"
+}
 },
 "orchestrator-inc": {
 "checked": "2026-11-24",
@@ -996,8 +1003,8 @@
 "image": "https://ouroboros.page/assets/ouroboros.jpg"
 },
 "ouroboros-agent-ai": {
-"checked": "2026-10-31",
-"image": "https://ouroboros-agent.ai/assets/og-preview.png?v=44a9e298f8"
+"checked": "2026-11-30",
+"image": "https://ouroboros-agent.ai/assets/og-preview.png?v=5c37798c45"
 },
 "outcome-school": {
 "checked": "2026-11-03",
@@ -1018,7 +1025,7 @@
 "image": "https://hindsight.vectorize.io/img/social-card.png"
 },
 "ovis": {
-"checked": "2026-10-31",
+"checked": "2026-11-30",
 "image": "https://ovis.sh/assets/og-icon.png"
 },
 "ovren-live-preview": {
