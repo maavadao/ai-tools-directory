@@ -65,8 +65,8 @@
 "image": "https://dapr.io/images/dapr-og-default.png"
 },
 "darkmoon": {
-"checked": "2026-11-01",
-"image": "https://dark-moon.org/screens/dashboard.png",
+"checked": "2026-12-01",
+"image": "https://dark-moon.org/og/darkmoon-pro-dashboard.jpg",
 "pricing": {
 "currency": "EUR",
 "free": true,
@@ -89,7 +89,7 @@
 "image": "https://dashboardicons.com/og-image.png"
 },
 "data-goblins": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "databench-by-alkera": {
 "checked": "2026-11-22",
@@ -113,7 +113,7 @@
 }
 },
 "datadreamer": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://datadreamer.dev/docs/latest/_static/images/cover.png"
 },
 "datadrivenconstruction": {
@@ -252,7 +252,7 @@
 "checked": "2026-11-22"
 },
 "deepmyst": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "deepnote": {
 "checked": "2026-11-27",
@@ -298,10 +298,10 @@
 }
 },
 "demo-voapi-top": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "denova": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://denova-ai.com/denova/ide.png"
 },
 "depth-tremeschin-com": {
@@ -500,8 +500,12 @@
 "image": "https://dontbemichael.com/assets/og-card-v3.png"
 },
 "doop": {
-"checked": "2026-11-01",
-"image": "https://doop.design/og.png"
+"checked": "2026-12-01",
+"image": "https://doop.design/og.png",
+"pricing": {
+"free": true,
+"url": "https://doop.design/pricing"
+}
 },
 "dora": {
 "checked": "2026-11-26",
@@ -606,7 +610,7 @@
 "image": "https://www.dyad.sh/opengraph-image"
 },
 "dynamiq": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.getdynamiq.ai/og?title=Dynamiq%3A+enterprise+AI+agents+in+your+cloud+or+data+center&sig=LCqfBeMbU1kP80yO",
 "pricing": {
 "free": true,

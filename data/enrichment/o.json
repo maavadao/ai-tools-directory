@@ -3,7 +3,7 @@
 "checked": "2026-11-30"
 },
 "obot-ai": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://obot.ai/wp-content/uploads/2026/07/obot_aicontrolplane_01-1500x396-1.png"
 },
 "obscura": {
@@ -22,7 +22,7 @@
 "image": "https://observer-ai.com/bserver.png"
 },
 "octocode": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://octocode.ai/og-image-1200x630.jpg"
 },
 "octomind": {
@@ -169,7 +169,7 @@
 "checked": "2026-11-28"
 },
 "onebox": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.oneboxable.com/assets/img/intro-en.jpg"
 },
 "onecli": {
@@ -190,7 +190,7 @@
 }
 },
 "ongrid": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "online-document-editor": {
 "checked": "2026-11-29",
@@ -258,7 +258,7 @@
 "image": "https://opcode.sh/opcode-og-image.jpg"
 },
 "open-agent-io": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://open-agent.io/assets/images/og-image.webp"
 },
 "open-agents": {
@@ -316,7 +316,7 @@
 "checked": "2026-11-24"
 },
 "open-prompt": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://openprompt.co/logo.png",
 "pricing": {
 "currency": "USD",
@@ -484,10 +484,12 @@
 "image": "https://opencodex.me/og.png"
 },
 "opencompany": {
-"checked": "2026-11-01",
-"image": "https://opencompany.sh/og-image.png?v=2",
+"checked": "2026-12-01",
+"image": "https://opencompany.sh/_next/static/media/site-card.e431a7b4.png",
 "pricing": {
+"currency": "USD",
 "free": true,
+"from": 20.0,
 "url": "https://opencompany.sh/pricing/"
 }
 },
@@ -495,8 +497,8 @@
 "checked": "2026-11-25"
 },
 "opencrabs": {
-"checked": "2026-11-01",
-"image": "https://opencrabs.com/public/og/home-v0.5.15.jpg"
+"checked": "2026-12-01",
+"image": "https://opencrabs.com/public/og/home-v0.6.0.jpg"
 },
 "opencreator": {
 "checked": "2026-11-23",
@@ -608,7 +610,7 @@
 }
 },
 "openloomi": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://openloomi.ai/images/home/intelligence-hero.png"
 },
 "openlore": {
@@ -668,7 +670,7 @@
 }
 },
 "openops": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.openops.com/wp-content/uploads/2025/11/OpenOps-Open-Graph-4-2.png"
 },
 "openosint": {
@@ -707,7 +709,7 @@
 "checked": "2026-11-02"
 },
 "openprice": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.openprice.cc/openprice-share.jpg"
 },
 "openpua": {
@@ -715,7 +717,7 @@
 "image": "https://openpua.ai/assets/og-image.png"
 },
 "openqodex": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://openqodex.com/opengraph-image?7c6c8443baf90c97"
 },
 "openreader": {
@@ -791,7 +793,7 @@
 "image": "https://www.openswarm.com/media/og.jpg"
 },
 "opentabs": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "opentakeoff": {
 "checked": "2026-11-03",
@@ -855,7 +857,7 @@
 "image": "https://operit.app/logo.png?v=2"
 },
 "ophel": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://ophel.app/og-image.png"
 },
 "optimate": {
@@ -863,7 +865,7 @@
 "image": "https://framerusercontent.com/images/YDGtc5GwgzIyGPm5VDwI7yOmpo.png"
 },
 "optio": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://optio.host/og-image.png"
 },
 "optuna": {
@@ -894,7 +896,7 @@
 "image": "https://orb.thomas.md/og-image.png"
 },
 "orbital": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://orbital.top/assets/shots/hero-handoff.jpg"
 },
 "orca": {

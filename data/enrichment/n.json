@@ -113,7 +113,7 @@
 }
 },
 "nautilus-compass": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "nautilustrader": {
 "checked": "2026-11-22",
@@ -145,8 +145,8 @@
 }
 },
 "nekroai": {
-"checked": "2026-11-01",
-"image": "https://nekro.ai/og-image.png"
+"checked": "2026-12-01",
+"image": "https://nekro.ai/og/home-zh.png"
 },
 "neo-chat": {
 "checked": "2026-11-29",
@@ -216,7 +216,7 @@
 "image": "https://www.neuron-ai.dev/og-image.png"
 },
 "neurreps-2026": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "neverclick": {
 "checked": "2026-11-21",
@@ -307,7 +307,7 @@
 }
 },
 "nlp-overview": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "nlp-progress": {
 "checked": "2026-11-23"
@@ -388,7 +388,7 @@
 "image": "https://nonelinear.com.cn/static/assets/logo.png"
 },
 "nostr-vpn": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://nostrvpn.org/nostr-vpn-connection.png"
 },
 "note-companion": {
@@ -501,7 +501,7 @@
 "image": "https://nuphos.ai/social/home-v1.jpg"
 },
 "nuplan-devkit": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "nuwax-ai": {
 "checked": "2026-11-02"

@@ -49,8 +49,8 @@
 }
 },
 "baseten": {
-"checked": "2026-11-01",
-"image": "https://baseten-preview.mintlify.app/_mintlify/api/og/v2?division=Get+started&title=Baseten+overview&description=Run+hosted+models%2C+deploy+custom+models%2C+and+train+models+on+production+GPU+infrastructure.&theme=ff3d51168aeb82649c015173&signature=8313220418969bc03e2c7688e40b29ae7e1338ad24cdc282f7e1b836439bae96"
+"checked": "2026-12-01",
+"image": "https://baseten-preview.mintlify.site/_mintlify/api/og/v2?division=Get+started&title=Baseten+overview&description=Call+hosted+models%2C+deploy+and+train+your+own%2C+and+run+agent+code+in+sandboxes+on+Baseten.&theme=f1742fe7bb39061de9e2e730&signature=91ada38d804bdd830bad73a960717a1dc60e19929c93b1a89da501923c8f54ee"
 },
 "basic-memory": {
 "checked": "2026-11-26",
@@ -232,8 +232,8 @@
 "image": "https://bkit.ai/og-image.png"
 },
 "bla-bla-agents": {
-"checked": "2026-11-01",
-"image": "https://bla.tools/assets/logo.png"
+"checked": "2026-12-01",
+"image": "https://bla.tools/assets/social-card.png"
 },
 "blacktwist": {
 "checked": "2026-11-03",
@@ -412,11 +412,11 @@
 }
 },
 "browser4": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://bolt.new/static/og_default.png"
 },
 "browserable": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://browserable.ai/browserable-meta.png"
 },
 "browseract": {
@@ -438,7 +438,7 @@
 "image": "https://browserbox.io/social-card-v2.png"
 },
 "browsernode": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.browsernode.com/BrowserNode-OG.png"
 },
 "browseros": {
@@ -450,7 +450,7 @@
 "image": "https://bub.build/og/index.png"
 },
 "bubble-lab": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://bubblelab.ai/og-image.png",
 "pricing": {
 "currency": "USD",
@@ -564,7 +564,7 @@
 }
 },
 "bytechef": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.bytechef.io/bytechef-cover-image.png",
 "pricing": {
 "currency": "USD",
@@ -578,6 +578,7 @@
 "image": "https://www.weiyuai.cn/assets/images/qrcode/weiyu/qrcode_1280.jpg"
 },
 "byzer-org": {
-"checked": "2026-11-01"
+"checked": "2026-12-01",
+"image": "https://freebie.b-cdn.net/img/18-11-2026/1/spulsa-mpocash-neo.webp?v=1794977961"
 }
 }

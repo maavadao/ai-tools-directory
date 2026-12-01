@@ -46,7 +46,7 @@
 "checked": "2026-11-27"
 },
 "rampstack": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://rampstack.co/og-image.jpg"
 },
 "randynamic-studio": {
@@ -69,8 +69,7 @@
 "image": "https://kanaries.net/assets/kanaries-slice.svg"
 },
 "rath-team": {
-"checked": "2026-11-01",
-"image": "https://www.openrath.com/assets/openrath-logo-dark-balanced-transparent.png?v=20260527-no-fill"
+"checked": "2026-12-01"
 },
 "raven": {
 "checked": "2026-11-25"
@@ -238,7 +237,7 @@
 "image": "https://repomix.com/images/og-image-large.png"
 },
 "repoprompt": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "repowise": {
 "checked": "2026-11-25",
@@ -379,7 +378,7 @@
 "image": "https://rivet.ironcladapp.com/img/social-card.png"
 },
 "rl-tools": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "rl4co": {
 "checked": "2026-11-02"
@@ -422,7 +421,7 @@
 "checked": "2026-11-02"
 },
 "robotics-library": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "robotis": {
 "checked": "2026-11-03",
@@ -433,12 +432,7 @@
 "image": "https://rocketmqrust.com/img/docusaurus-social-card.jpg"
 },
 "rogue": {
-"checked": "2026-11-01",
-"pricing": {
-"currency": "USD",
-"from": 550.0,
-"url": "https://qualifire.ai/pricing"
-}
+"checked": "2026-12-01"
 },
 "rome": {
 "checked": "2026-11-02",
@@ -509,7 +503,7 @@
 "checked": "2026-11-23"
 },
 "ruiyuan-gao": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "rulego": {
 "checked": "2026-11-30"

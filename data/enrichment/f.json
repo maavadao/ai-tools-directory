@@ -62,7 +62,7 @@
 "image": "https://course.fast.ai/www/social.png"
 },
 "fastcrw": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://fastcrw.com/opengraph-image",
 "pricing": {
 "currency": "USD",
@@ -122,18 +122,12 @@
 }
 },
 "fess": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://fess.codelibs.org/_static/img/fess-ogp.png"
 },
 "fetcher-mcp": {
-"checked": "2026-11-01",
-"image": "https://1team.top/og.png",
-"pricing": {
-"currency": "USD",
-"from": 9.9,
-"trial": true,
-"url": "https://1team.top/pricing"
-}
+"checked": "2026-12-01",
+"image": "https://1team.top/brand/1team-icon.png"
 },
 "ffcv": {
 "checked": "2026-11-27"
@@ -245,7 +239,7 @@
 }
 },
 "flow-like": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "flower-advance-collaborative-superintelligence": {
 "checked": "2026-11-25",
@@ -368,7 +362,7 @@
 "image": "https://free-one-api.rockchin.top/zh-CN/assets/load_balance.png"
 },
 "free4chat": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "freellmapi": {
 "checked": "2026-11-22",

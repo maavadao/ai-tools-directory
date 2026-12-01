@@ -6,11 +6,10 @@
 "checked": "2026-11-04"
 },
 "iart-ai": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.iart.ai/og-homepage.png",
 "pricing": {
 "currency": "USD",
-"free": true,
 "from": 20.0,
 "url": "https://www.iart.ai/pricing"
 }
@@ -39,7 +38,7 @@
 "image": "https://il.ly/og?path=%2F"
 },
 "im-codes": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "imagej-wiki": {
 "checked": "2026-11-30",

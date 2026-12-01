@@ -137,7 +137,7 @@
 "image": "https://ccs.kaitran.ca/logo/ccs-social-media.webp"
 },
 "cebra": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "cekura-bench": {
 "checked": "2026-11-22",
@@ -178,8 +178,8 @@
 "checked": "2026-11-26"
 },
 "chat-js": {
-"checked": "2026-11-01",
-"image": "https://chatjs.dev/opengraph-image.jpg?opengraph-image.0i9k2_e_bsbee.jpg?dpl=dpl_Ah3vPCvNpQb7XnnZuAcDT5317XG7"
+"checked": "2026-12-01",
+"image": "https://chatjs.dev/opengraph-image.jpg?opengraph-image.0~s_7-uvq3n.b.jpg?dpl=dpl_8Jxt9aabegrDqZ3LYkGUmB7PpCTA"
 },
 "chat-plexpt-com": {
 "checked": "2026-11-27"
@@ -208,7 +208,7 @@
 "checked": "2026-11-24"
 },
 "chatbotx": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -228,7 +228,7 @@
 }
 },
 "chatd": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "chatgpt": {
 "checked": "2026-11-22",
@@ -309,7 +309,7 @@
 "checked": "2026-11-29"
 },
 "chorus": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://chorus-ai.dev/images/chorus-icon.png"
 },
 "chris-sheehan": {
@@ -432,8 +432,8 @@
 }
 },
 "claude-settings": {
-"checked": "2026-11-01",
-"image": "https://claudesettings.com/og-settings.webp"
+"checked": "2026-12-01",
+"image": "https://claudesettings.com/og-settings.png"
 },
 "claude-tracker": {
 "checked": "2026-11-27",
@@ -462,7 +462,7 @@
 "image": "https://claudexor.ai/assets/social-preview-v2.png"
 },
 "claudish": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://claudish.com/og-image.png"
 },
 "claurst": {
@@ -474,7 +474,7 @@
 "image": "https://clawisthelaw.com/og.png"
 },
 "clawbench": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://claw-bench.com/static/social-card.png?v=20260515"
 },
 "clawcodex": {
@@ -601,7 +601,7 @@
 "image": "https://www.cloudpods.org/img/docusaurus-social-card.jpg"
 },
 "cloudroom": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.cloudroom.dev/opengraph-image",
 "pricing": {
 "currency": "USD",
@@ -726,8 +726,12 @@
 "image": "https://codexbar.app/social.png?v=b34db92095031795"
 },
 "codync": {
-"checked": "2026-11-01",
-"image": "https://www.codync.dev/opengraph-image.png?opengraph-image.0b~~wuyuv9axf.png"
+"checked": "2026-12-01",
+"image": "https://www.codync.dev/opengraph-image.png?opengraph-image.0b~~wuyuv9axf.png",
+"pricing": {
+"free": true,
+"url": "https://www.codync.dev/"
+}
 },
 "cofounder-by-openinterface": {
 "checked": "2026-11-25",
@@ -957,7 +961,7 @@
 }
 },
 "coral": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://coral.compounding-intelligence.ai/opengraph-image?b2aff699cde19d9b"
 },
 "core": {
@@ -997,7 +1001,7 @@
 "image": "https://costrict.ai/og-image.png"
 },
 "cotabby": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://cotabby.app/opengraph-image.png?opengraph-image.0r1djok-1_5cy.png"
 },
 "count-beejz-com": {
@@ -1065,7 +1069,7 @@
 "checked": "2026-11-23"
 },
 "createmvp": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "creative-tim": {
 "checked": "2026-11-24",
@@ -1124,7 +1128,7 @@
 }
 },
 "ctx": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://ctx.rs/android-chrome-512x512.png"
 },
 "ctxport": {
@@ -1175,7 +1179,7 @@
 }
 },
 "cuga": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "cumora": {
 "checked": "2026-11-26",

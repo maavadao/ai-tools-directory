@@ -50,7 +50,7 @@
 }
 },
 "taranis-ai": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://taranis.ai/screenshot.png"
 },
 "taste-skill": {
@@ -72,7 +72,7 @@
 "checked": "2026-11-25"
 },
 "td-mpc2": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "teable": {
 "checked": "2026-11-23",
@@ -96,7 +96,7 @@
 "checked": "2026-11-28"
 },
 "tel-agent": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://tel-agent.com/en/opengraph-image?5249478dc6d999e7"
 },
 "telegram": {
@@ -128,8 +128,8 @@
 "image": "https://cdn-3d-prod.hunyuan.tencent.com/public/static/favicon/android-chrome-512x512.png"
 },
 "tensorblock": {
-"checked": "2026-11-01",
-"image": "https://www.tensorblock.co/assets/img/BlogThumbnail.jpg"
+"checked": "2026-12-01",
+"image": "https://www.tensorblock.co/assets/img/tensorblock-social-card.png"
 },
 "tensorflow": {
 "checked": "2026-11-23",
@@ -143,7 +143,7 @@
 "image": "https://tensorfold.dev/assets/tensorfold-hero.png"
 },
 "tensorlake": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://tensorlake.ai/opengraph-image?eb3e95b33420899b",
 "pricing": {
 "free": true,
@@ -207,14 +207,8 @@
 }
 },
 "testzeus": {
-"checked": "2026-11-01",
-"image": "https://framerusercontent.com/assets/SZgvib9qTCzjdxvtmSPcwEWOM.png",
-"pricing": {
-"currency": "USD",
-"from": 800.0,
-"trial": true,
-"url": "https://testzeus.com/pricing"
-}
+"checked": "2026-12-01",
+"image": "https://framerusercontent.com/assets/SZgvib9qTCzjdxvtmSPcwEWOM.png"
 },
 "text-to-cad": {
 "checked": "2026-11-23",
@@ -232,7 +226,7 @@
 "image": "https://tgo.ai/img/docusaurus-social-card.jpg"
 },
 "thclaws": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://thclaws.ai/assets/og.jpg"
 },
 "the-ai-automators": {
@@ -248,7 +242,7 @@
 "image": "https://www.tododeia.com/opengraph-image?edbe8f8c72212f19"
 },
 "the-constructor": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "the-crm-for-agents": {
 "checked": "2026-11-24"
@@ -295,7 +289,7 @@
 "image": "https://thinc.ai/static/social-ed02e7f6979c7f7798f8a64e4589b0cc.jpg"
 },
 "thinkany": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "thinkrail": {
 "checked": "2026-11-08",
@@ -313,7 +307,7 @@
 "checked": "2026-11-29"
 },
 "this-word-does-not-exist": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.thisworddoesnotexist.com/static/twitter_card_biggest_title.png?4362984378"
 },
 "three-ws": {
@@ -496,7 +490,7 @@
 }
 },
 "tracely": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://tracely-ai.com/opengraph-image?2c25afa2117fa480",
 "pricing": {
 "currency": "USD",
@@ -630,7 +624,7 @@
 "image": "https://turaai.net/og/home.png"
 },
 "turboocr": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "turing-jl": {
 "checked": "2026-11-28",
@@ -649,7 +643,7 @@
 "image": "https://tutti.sh/cdn-cgi/image/format=auto,quality=85/_static/official/img/social-share-card.webp"
 },
 "tuui": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "tuyaopen": {
 "checked": "2026-11-29"
@@ -680,14 +674,14 @@
 }
 },
 "typedai": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "typellm-the-workflow-model": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://typellm.ai/opengraph-image.png?29555dabe120b2f3"
 },
 "typingmind": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://image.social/get?url=typingmind.com"
 }
 }

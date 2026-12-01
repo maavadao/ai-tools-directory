@@ -1,0 +1,7 @@
+name = "arxiv-sanity-lite"
+description = "arxiv-sanity lite: tag arxiv papers of interest get recommendations of similar papers in a nice UI using SVMs over tfidf feature vectors based on paper abstracts."
+category = "other"
+website = "https://arxiv-sanity-lite.com"
+open_source = true
+repository = "https://github.com/karpathy/arxiv-sanity-lite"
+added = 2026-12-01

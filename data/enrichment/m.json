@@ -11,7 +11,7 @@
 "image": "https://macai.chat/screenshot.png"
 },
 "machine-learning-in-r": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://mlr3.mlr-org.com/logo.svg"
 },
 "machine-learning-refined": {
@@ -34,8 +34,14 @@
 }
 },
 "macstories": {
-"checked": "2026-11-01",
-"image": "https://www.macstories.net/wp-content/themes/macstories4/images/ms-opengraph.png"
+"checked": "2026-12-01",
+"image": "https://www.macstories.net/wp-content/themes/macstories4/images/ms-opengraph.png",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 2.0,
+"url": "https://www.macstories.net/plans/"
+}
 },
 "maestro": {
 "checked": "2026-11-27",
@@ -81,7 +87,7 @@
 "image": "https://static.magi.world/media/website/1731dec49bfb4ed50508835a2ec8ba2e9ef1a353cc12ad6f2d71f94edf48e3e1.jpg"
 },
 "magic": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://hyperlambda.dev/assets/hyperlambda-og-spartan.jpg",
 "pricing": {
 "currency": "USD",
@@ -289,7 +295,7 @@
 }
 },
 "mcap": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://mcap.dev/img/og-image.jpeg"
 },
 "mcp-atlassian": {
@@ -365,7 +371,7 @@
 }
 },
 "mcpm": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://mcpm.sh/assets/images/mcpm-social.png"
 },
 "md2wechat-skill": {
@@ -816,7 +822,7 @@
 "image": "https://mlxserve.com/mlxcore-screenshot-1.png"
 },
 "mlx-studio": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://mlx.studio/logos/png/banner-og-1200x630.png?v=20260908e"
 },
 "mmf": {
@@ -904,7 +910,7 @@
 }
 },
 "mofanpy-com": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://mofanpy.com/img/description/mofanpython.png"
 },
 "moltis": {
@@ -912,11 +918,11 @@
 "image": "https://moltis.org/og-social.png?v=9"
 },
 "moltlaunch": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://moltlaunch.com/og/home.png"
 },
 "momozi": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://momozi.cc/momozi/avatar.png"
 },
 "monkeycode": {
@@ -948,8 +954,8 @@
 "checked": "2026-11-30"
 },
 "mosaico": {
-"checked": "2026-11-01",
-"image": "https://mosaico.dev/og_image.png"
+"checked": "2026-12-01",
+"image": "https://mosaico.dev/og/home.png"
 },
 "moss": {
 "checked": "2026-11-02",
@@ -1028,7 +1034,7 @@
 "image": "https://www.myosuite.org/opengraph-image.png?2b37c90b1d2150ba"
 },
 "myscale": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://d3lhz231q7ogjd.cloudfront.net/website/myscale-thumbnail.jpg"
 },
 "myvision": {

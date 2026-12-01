@@ -98,7 +98,7 @@
 "checked": "2026-11-23"
 },
 "webllm-chat": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://chat.webllm.ai/mlc-logo.png"
 },
 "webots": {
@@ -116,7 +116,7 @@
 "image": "https://website-bench.com/assets/og.png?v=44baaf7e"
 },
 "webwhiz": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.webwhiz.ai/webwhiz.png"
 },
 "wechatbot": {
@@ -124,7 +124,7 @@
 "image": "https://opengraph.githubassets.com/1/corespeed-io/wechatbot"
 },
 "wechatrss": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://wechatrss.waytomaster.com/favicon.svg"
 },
 "wechaty": {
@@ -158,11 +158,10 @@
 "checked": "2026-11-27"
 },
 "wellally": {
-"checked": "2026-11-01",
-"image": "https://wellally.tech/og.png"
+"checked": "2026-12-01"
 },
 "wesight": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "whale": {
 "checked": "2026-11-02",
@@ -182,18 +181,18 @@
 "checked": "2026-11-29"
 },
 "white-circle": {
-"checked": "2026-11-01",
-"image": "https://whitecircle.com/opengraph-image.png?opengraph-image.1y9m-ecakhlr5.png"
+"checked": "2026-12-01",
+"image": "https://whitecircle.com/opengraph-image.png?opengraph-image.3nspiamfyjws9.png?dpl=prod-202612011704-f1a2477564cb"
 },
 "whylabs": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "wigolo": {
 "checked": "2026-11-25",
 "image": "https://wigolo.app/wigolo/wigolo-social.png"
 },
 "william-peebles": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "windmill": {
 "checked": "2026-11-23"
@@ -246,7 +245,7 @@
 }
 },
 "workshop": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://www.raindrop.ai/_next/static/media/social.f0ddb4ec.png",
 "pricing": {
 "currency": "USD",
@@ -291,7 +290,7 @@
 "image": "https://wu.dstrml.org/wu-preview.png"
 },
 "wunjo-wladradchenko-ru": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://wunjo.online/static/icon/square/white/logo.png",
 "pricing": {
 "currency": "EUR",
@@ -301,10 +300,10 @@
 }
 },
 "wuwenjie-xyz": {
-"checked": "2026-11-01"
+"checked": "2026-12-01"
 },
 "www-cognizant-com": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "image": "https://cognizant.scene7.com/is/image/cognizant/CognizantLogo400-6"
 }
 }

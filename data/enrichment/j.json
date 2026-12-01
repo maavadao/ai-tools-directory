@@ -13,7 +13,7 @@
 "checked": "2026-11-27"
 },
 "jamaibase": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "pricing": {
 "currency": "USD",
 "from": 25.0,
@@ -146,8 +146,8 @@
 }
 },
 "judgment-labs": {
-"checked": "2026-11-01",
-"image": "https://judgmentlabs.ai/og/og-icon.png",
+"checked": "2026-12-01",
+"image": "https://www.judgmentlabs.ai/og/og-icon.png",
 "pricing": {
 "currency": "USD",
 "from": 250.0,
