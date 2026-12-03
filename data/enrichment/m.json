@@ -7,7 +7,7 @@
 "image": "https://maafw.com/maafw.png"
 },
 "macai": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://macai.chat/screenshot.png"
 },
 "machine-learning-in-r": {
@@ -124,7 +124,7 @@
 "image": "https://usemagpie.ai/img/og.png"
 },
 "mahotas": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "maia-chess": {
 "checked": "2026-11-30"
@@ -157,11 +157,11 @@
 }
 },
 "makerskills": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://maker-skills.com/opengraph-image?b6f00ae35350d997"
 },
 "mamma": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://download.is.tue.mpg.de/mamma/assets/og-image.jpg"
 },
 "manga-image-translator": {
@@ -266,7 +266,7 @@
 "image": "https://mathmodel.top/mathmodel.png"
 },
 "maubot": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://mau.bot/favicon.png"
 },
 "mausbot": {
@@ -314,10 +314,10 @@
 "image": "https://www.mcp-for-blender.com/favicons/android-chrome-512x512.png"
 },
 "mcp-framework": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "mcp-nixos": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://mcp-nixos.io/images/og-image.png"
 },
 "mcp-php-sdk": {
@@ -327,7 +327,7 @@
 "checked": "2026-11-24"
 },
 "mcp-ruby-sdk": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "mcp-so": {
 "checked": "2026-11-29",
@@ -383,7 +383,7 @@
 "image": "https://snoai.mintlify.app/_mintlify/api/og/v2?division=Get+Started&title=Introduction&description=MDA+Open+Spec+%E2%80%94+a+Markdown+superset+for+agent-facing+documents%2C+with+one+source+compiling+into+the+.md+files+every+major+agent+runtime+already+loads.&theme=d1283ea9940d28ecce652b80&signature=51b480a53402bb1f6080f78eea91598120cbc0ffa1d021e85aaf1721724776a9"
 },
 "mdp-sec": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://mdpsec.com/og-image.jpg"
 },
 "medipixel-inc": {
@@ -492,7 +492,7 @@
 "checked": "2026-11-19"
 },
 "memorix": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://mem.rglens.com/brand/memorix-dashboard.png"
 },
 "memtrace-public": {
@@ -513,7 +513,7 @@
 "image": "https://memvid.com/og-image.png"
 },
 "menlo-research": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://menlo.ai/images/brand/og-image.png"
 },
 "mentionbird": {
@@ -568,7 +568,7 @@
 }
 },
 "metal": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://framerusercontent.com/images/IGFgdoGdArr78ab5BosoZEfp0jg.jpg"
 },
 "metalbear": {
@@ -632,7 +632,7 @@
 "checked": "2026-11-22"
 },
 "midjourney-proxy-admin": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "midscene-js": {
 "checked": "2026-11-23",
@@ -768,7 +768,7 @@
 "checked": "2026-11-23"
 },
 "mlcommons": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://mlcommons.org/wp-content/uploads/2024/10/hero-full.jpeg-scaled.webp"
 },
 "mlcourse-ai": {
@@ -862,7 +862,7 @@
 "image": "https://www.minitap.ai/images/og-image.webp"
 },
 "mobilegym": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://mobilegym.dev/figures/poster.jpg"
 },
 "mobilerun": {
@@ -958,11 +958,16 @@
 "image": "https://mosaico.dev/og/home.png"
 },
 "moss": {
-"checked": "2026-11-02",
-"image": "https://www.moss.dev/og-image.png"
+"checked": "2026-12-03",
+"image": "https://www.moss.dev/og-image.png?v=ae2b8c8e",
+"pricing": {
+"currency": "USD",
+"from": 10.0,
+"url": "https://www.moss.dev/pricing"
+}
 },
 "moved-https-getaimaestro-com": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "moveit-motion-planning-framework": {
 "checked": "2026-11-29"

@@ -1,0 +1,7 @@
+name = "Adrenaline"
+description = "Fix production issues faster with AI-powered root cause analysis."
+category = "chatbots"
+website = "https://rca.useadrenaline.com"
+open_source = true
+repository = "https://github.com/shobrook/adrenaline"
+added = 2026-12-03

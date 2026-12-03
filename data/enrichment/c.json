@@ -27,7 +27,7 @@
 "checked": "2026-11-22"
 },
 "capa": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://capa.sh/og.png"
 },
 "carbon-manufacturing-systems": {
@@ -52,7 +52,7 @@
 "checked": "2026-11-04"
 },
 "cartesiancs": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://cartesiancs.com/logo192.jpg"
 },
 "cascadeflow": {
@@ -91,18 +91,17 @@
 }
 },
 "cavemem": {
-"checked": "2026-11-03",
-"image": "https://caveman.so/opengraph-image?cd9ebce67e59556c",
+"checked": "2026-12-03",
+"image": "https://caveman.so/opengraph-image?4abd84d7925b6656",
 "pricing": {
 "currency": "USD",
 "free": true,
-"from": 10.0,
-"trial": true,
+"from": 15.0,
 "url": "https://caveman.so/pricing"
 }
 },
 "cboard-aac": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://www.cboard.io/images/serbia01.jpg"
 },
 "cc-haha": {
@@ -151,7 +150,7 @@
 "image": "https://certgames.com/assets/certgames-social.png"
 },
 "cezar": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "chainer": {
 "checked": "2026-11-25",
@@ -239,12 +238,7 @@
 }
 },
 "chatgpt-i18n": {
-"checked": "2026-11-02",
-"pricing": {
-"currency": "USD",
-"from": 10.0,
-"url": "https://www.i18n.ing/en/pricing"
-}
+"checked": "2026-12-03"
 },
 "chatgpt-prompts-extension": {
 "checked": "2026-11-30"
@@ -262,7 +256,7 @@
 "checked": "2026-11-30"
 },
 "chatterbox-tts-api": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://chatterboxtts.com/og-image.jpg"
 },
 "chattts-by-2noise": {
@@ -278,7 +272,7 @@
 "checked": "2026-11-28"
 },
 "chenyang-yuan-39-s-homepage": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "cherry-studio": {
 "checked": "2026-11-22",
@@ -292,18 +286,18 @@
 "checked": "2026-11-26"
 },
 "chisle": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://chisle.jaypokale.me/opengraph-image?374b5b1613994884"
 },
 "chitu-ai": {
 "checked": "2026-11-27"
 },
 "chongluadao": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://chongluadao.vn/static/images/meta-image.webp"
 },
 "choose-a-language": {
-"checked": "2026-11-03"
+"checked": "2026-12-03"
 },
 "chops": {
 "checked": "2026-11-29"
@@ -348,7 +342,7 @@
 "image": "https://clarityai.co/og-clarityai-2026-10.png"
 },
 "classifai": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://classifaiplugin.com/wp-content/uploads/2026/04/classifai-expand-text-1024x768.webp"
 },
 "claude": {
@@ -380,7 +374,8 @@
 "image": "https://feisky.xyz/images/og-default.png"
 },
 "claude-code-skills": {
-"checked": "2026-11-02"
+"checked": "2026-12-03",
+"image": "https://claude-skills.bt199.com/social-preview.png"
 },
 "claude-code-templates": {
 "checked": "2026-11-22",
@@ -395,7 +390,7 @@
 "image": "https://claude-dev.tools/opengraph-image?003cc826c15f19e1"
 },
 "claude-directory": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://pulkit.page/og/home/card.png"
 },
 "claude-duet": {
@@ -470,7 +465,7 @@
 "image": "https://claurst.kuber.studio/public/social-image.png"
 },
 "claw-is-the-law": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://clawisthelaw.com/og.png"
 },
 "clawbench": {
@@ -478,7 +473,7 @@
 "image": "https://claw-bench.com/static/social-card.png?v=20260515"
 },
 "clawcodex": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://clawcodex.app/assets/og.png"
 },
 "clawd-on-desk": {
@@ -583,8 +578,7 @@
 "checked": "2026-11-27"
 },
 "clodex": {
-"checked": "2026-11-02",
-"image": "https://clodex.xyz/og-cover.png?v=20260729"
+"checked": "2026-12-03"
 },
 "cloudflare-docs": {
 "checked": "2026-11-25",
@@ -624,15 +618,15 @@
 "image": "https://www.coai.dev/og-image.png"
 },
 "coco-research": {
-"checked": "2026-11-02",
-"image": "https://cocoresearch.org/assets/img/og-cinematic.jpg"
+"checked": "2026-12-03",
+"image": "https://cocoresearch.org/assets/img/og-coco-research.png"
 },
 "cocoindex": {
 "checked": "2026-11-24",
 "image": "https://cocoindex.io/og/home.png"
 },
 "cocoplus-documentation": {
-"checked": "2026-11-03"
+"checked": "2026-12-03"
 },
 "coda": {
 "checked": "2026-11-22",
@@ -685,7 +679,7 @@
 "checked": "2026-11-20"
 },
 "codeman": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://getcodeman.com/assets/og.png"
 },
 "codepilot": {
@@ -750,11 +744,10 @@
 }
 },
 "cognetivy": {
-"checked": "2026-11-02",
-"image": "https://cognetivy.com/og-image.png"
+"checked": "2026-12-03"
 },
 "coipond": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://coipond.ai/og.png"
 },
 "collab": {
@@ -793,8 +786,8 @@
 }
 },
 "comfyui-mcp": {
-"checked": "2026-11-02",
-"image": "https://artokun.mintlify.app/images/og.png"
+"checked": "2026-12-03",
+"image": "https://artokun.mintlify.site/docs/images/og.png"
 },
 "comfyui-mixlab-nodes": {
 "checked": "2026-11-29"
@@ -858,7 +851,7 @@
 "checked": "2026-11-04"
 },
 "concord-ai": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://getconcord.ai/brand/og.png",
 "pricing": {
 "currency": "USD",
@@ -879,7 +872,7 @@
 "image": "https://consensus.app/images/og-default.png"
 },
 "console": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://phase.dev/assets/images/meta.jpg",
 "pricing": {
 "trial": true,
@@ -949,7 +942,7 @@
 }
 },
 "copulas": {
-"checked": "2026-11-03"
+"checked": "2026-12-03"
 },
 "copy-ai": {
 "checked": "2026-11-22",
@@ -1009,7 +1002,7 @@
 "image": "https://count.beejz.com/img/social-card.png"
 },
 "countbot": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "countly-server": {
 "checked": "2026-11-25",
@@ -1025,7 +1018,7 @@
 "checked": "2026-11-27"
 },
 "course-content-dl": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "cowagent": {
 "checked": "2026-11-22",
@@ -1044,7 +1037,7 @@
 "image": "https://cozyclay.org/media/cozyclay-truck-demo-poster.jpg"
 },
 "crabwalk": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://crabwalk.app/og-image.png"
 },
 "crate": {
@@ -1118,7 +1111,7 @@
 "checked": "2026-11-07"
 },
 "csml": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://www.csml.dev/img/hero.png",
 "pricing": {
 "currency": "USD",
@@ -1132,7 +1125,7 @@
 "image": "https://ctx.rs/android-chrome-512x512.png"
 },
 "ctxport": {
-"checked": "2026-11-03"
+"checked": "2026-12-03"
 },
 "cua-spaces": {
 "checked": "2026-11-22",
@@ -1186,7 +1179,7 @@
 "image": "https://cumora.ai/assets/og-image.png"
 },
 "cupertino-panes": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://panejs.com/logo-og.jpg"
 },
 "cursor": {
@@ -1252,12 +1245,12 @@
 "image": "https://cdn.xoilacvcm.tv/2025/05/xoilac365-tv.png"
 },
 "cyrene": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://cyrene-agent.example/img/logo.png"
 },
 "cyrus": {
-"checked": "2026-11-02",
-"image": "https://www.atcyrus.com/opengraph-image.jpg?opengraph-image.f75734f8.jpg",
+"checked": "2026-12-03",
+"image": "https://www.atcyrus.com/opengraph-image.jpg?opengraph-image.6f8a276a.jpg",
 "pricing": {
 "trial": true,
 "url": "https://www.atcyrus.com/pricing"

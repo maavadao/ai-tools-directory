@@ -42,11 +42,11 @@
 }
 },
 "pandaprobe": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://www.pandaprobe.com/og-image.png",
 "pricing": {
 "currency": "USD",
-"from": 29.0,
+"from": 299.0,
 "url": "https://www.pandaprobe.com/pricing"
 }
 },
@@ -145,7 +145,7 @@
 }
 },
 "pasteguard": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://pasteguard.com/og-image.png"
 },
 "pastemd": {
@@ -175,8 +175,7 @@
 "checked": "2026-11-22"
 },
 "pearai": {
-"checked": "2026-11-02",
-"image": "https://trypear.ai/images/og-image.png"
+"checked": "2026-12-03"
 },
 "penecho": {
 "checked": "2026-11-28",
@@ -279,7 +278,7 @@
 "image": "https://i.photoprism.app/prism?cover=64&style=centered+dark"
 },
 "photoshop-mcp": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://photoshop-mcp.com/images/og-social.png"
 },
 "phxagents": {
@@ -368,11 +367,11 @@
 }
 },
 "pipeless": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://www.pipeless.ai/opengraph-image-1udkml.png?a3f81baea2de6d6e"
 },
 "pipelex": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://pipelex.com/og-banner.jpg"
 },
 "pipeshub": {
@@ -579,7 +578,7 @@
 "image": "https://framerusercontent.com/assets/krxtn3RfwXQLTWNHwaYuWFI.png"
 },
 "pro-chat": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "probe-labs": {
 "checked": "2026-11-03"
@@ -589,13 +588,13 @@
 "image": "https://prodi.gy/social/default.png"
 },
 "project-plateau": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "projectlearn": {
 "checked": "2026-11-25"
 },
 "projectmem": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://projectmem.dev/og-mark.png"
 },
 "proma": {
@@ -625,7 +624,7 @@
 "checked": "2026-11-28"
 },
 "promptdriven-ai": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://promptdriven.ai/opengraph-image?571eec7fb35875ae"
 },
 "prompthub": {
@@ -633,7 +632,7 @@
 "image": "https://prompthub.click/og-image.webp"
 },
 "promptlayer": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://promptlayer.com/open-graph.png",
 "pricing": {
 "currency": "USD",
@@ -673,7 +672,7 @@
 "image": "https://tryproxy.io/card-image.png"
 },
 "ps5lm": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://ps5lm.cobanov.dev/media/og.jpg?v=4"
 },
 "psi-physical-superintelligence": {
@@ -697,7 +696,7 @@
 }
 },
 "puffer": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "pufferlib": {
 "checked": "2026-11-25"

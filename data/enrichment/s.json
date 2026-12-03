@@ -1,6 +1,6 @@
 {
 "safe-control-gym": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "safe-labs-ai": {
 "checked": "2026-12-01"
@@ -26,7 +26,7 @@
 "image": "https://sandlock.io/assets/images/og-image.png"
 },
 "santifer-io": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://santifer.io/og-image.jpg"
 },
 "sap-skills": {
@@ -38,7 +38,7 @@
 "image": "https://sapient.inc/og.png"
 },
 "savant": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://savant-ai.io/assets/images/og-default.png"
 },
 "scanpy": {
@@ -67,8 +67,8 @@
 "image": "https://embed.filekitcdn.com/e/wW49WBPsD4QcY2GCZ4gYa8/hMHBvGnzikG6wXTNhaiLHu"
 },
 "scout": {
-"checked": "2026-11-02",
-"image": "https://outcrawl.ai/og/home.png?v=0755282fa0",
+"checked": "2026-12-03",
+"image": "https://outcrawl.ai/og/home.png?v=271e9bad28",
 "pricing": {
 "currency": "USD",
 "from": 49.0,
@@ -86,7 +86,7 @@
 }
 },
 "scrawl": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://scrawl.kitlangton.com/og.png"
 },
 "screenpipe": {
@@ -134,7 +134,7 @@
 "image": "https://sebastianraschka.com/images/logos/hero.webp"
 },
 "second-brain": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://www.thesecondbrain.dev/images/social/index.jpg"
 },
 "security-check": {
@@ -168,7 +168,7 @@
 "image": "https://self-host.fyi/_astro/og.B9XSrbvu.png"
 },
 "self-refine": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "sellbird": {
 "checked": "2026-11-08",
@@ -187,7 +187,7 @@
 }
 },
 "semantix": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "semiotic": {
 "checked": "2026-11-28",
@@ -316,7 +316,7 @@
 "checked": "2026-11-04"
 },
 "simone-vellei-blog": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://simonevellei.com/images/portrait.jpg"
 },
 "simpletransformers-ai": {
@@ -324,7 +324,7 @@
 "image": "https://hokiviprich.org/vip788aa.png"
 },
 "simworld": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "skales": {
 "checked": "2026-11-28",
@@ -388,8 +388,13 @@
 "checked": "2026-11-30"
 },
 "skylos": {
-"checked": "2026-11-02",
-"image": "https://skylos.dev/og.png"
+"checked": "2026-12-03",
+"image": "https://skylos.dev/og.png",
+"pricing": {
+"currency": "USD",
+"from": 125.0,
+"url": "https://skylos.dev/pricing"
+}
 },
 "skypilot": {
 "checked": "2026-11-24",
@@ -685,8 +690,8 @@
 "image": "https://startupskill.me/og-default.png"
 },
 "stash": {
-"checked": "2026-11-02",
-"image": "https://usestash.io/og-image.png"
+"checked": "2026-12-03",
+"image": "https://usestash.io/og-en.png"
 },
 "stashbase": {
 "checked": "2026-12-01",
@@ -740,7 +745,7 @@
 "checked": "2026-11-03"
 },
 "storybloq": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://www.storybloq.com/og-image.png"
 },
 "strands-agents": {
@@ -844,7 +849,7 @@
 "image": "https://supamaus.com/og-image.png"
 },
 "supar-8212-supar": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "suparagent": {
 "checked": "2026-11-11",
@@ -947,7 +952,7 @@
 "checked": "2026-11-23"
 },
 "surf": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "surfer": {
 "checked": "2026-11-23",
@@ -967,7 +972,7 @@
 }
 },
 "surogate": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://surogate.ai/og-image.jpg",
 "pricing": {
 "free": true,
@@ -987,7 +992,7 @@
 "checked": "2026-11-26"
 },
 "swapper-toolkit": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://swapper.finance/og-image.png"
 },
 "swarm-tools": {
@@ -1019,10 +1024,11 @@
 "checked": "2026-11-03"
 },
 "swe-smith": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "swiftide": {
-"checked": "2026-11-02"
+"checked": "2026-12-03",
+"image": "https://swiftide.rs/og.png"
 },
 "swirl-ai": {
 "checked": "2026-11-27",

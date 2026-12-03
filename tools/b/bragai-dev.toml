@@ -1,0 +1,7 @@
+name = "BragAI"
+description = "BragAI turns your ideas into working web apps from a simple prompt."
+category = "chatbots"
+website = "https://bragai.dev"
+open_source = true
+repository = "https://github.com/bragai/bRAG-langchain"
+added = 2026-12-03

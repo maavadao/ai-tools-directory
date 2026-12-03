@@ -44,7 +44,7 @@
 "image": "https://kandev.ai/og-image.png"
 },
 "kanwas": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://kanwas.ai/landing/images/og-image.jpg"
 },
 "karlex-ai": {
@@ -96,19 +96,15 @@
 }
 },
 "ketch": {
-"checked": "2026-11-03"
+"checked": "2026-12-03"
 },
 "keyid-ai": {
-"checked": "2026-11-03",
-"image": "https://keyid.ai/assets/brand/og-image.png",
-"pricing": {
-"currency": "USD",
-"from": 29.0,
-"url": "https://keyid.ai"
-}
+"checked": "2026-12-03",
+"image": "https://keyid.ai/assets/brand/og-image.png"
 },
 "keypaste": {
-"checked": "2026-11-03"
+"checked": "2026-12-03",
+"image": "https://keypaste.com/og.png"
 },
 "khanmigo": {
 "checked": "2026-11-22",
@@ -119,7 +115,7 @@
 "image": "https://khoj.dev/social-banner.jpg"
 },
 "ki-expertise-f-r-ihr-unternehmen": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://www.drborchers.com/og-default-de.png"
 },
 "kicad-mcp-server": {
@@ -176,7 +172,7 @@
 "image": "https://www.klavis.ai/images/research/klavis-lab-social.png"
 },
 "klaw": {
-"checked": "2026-11-03"
+"checked": "2026-12-03"
 },
 "klingai": {
 "checked": "2026-11-22",
@@ -193,7 +189,7 @@
 "checked": "2026-11-26"
 },
 "ko-fi": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://storage.ko-fi.com/cdn/og.png?v=2",
 "pricing": {
 "currency": "USD",
@@ -225,7 +221,7 @@
 }
 },
 "kody": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://kody.codes/og/home.png?v=3",
 "pricing": {
 "currency": "USD",

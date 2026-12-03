@@ -54,7 +54,7 @@
 "checked": "2026-11-28"
 },
 "daniel-oliveira": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://danielapoliveira.com/wp-content/uploads/2024/08/android-chrome-512x512-1.png"
 },
 "danijar-hafner": {
@@ -177,7 +177,7 @@
 "checked": "2026-11-26"
 },
 "deep-learning-wizard": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "deep-prove": {
 "checked": "2026-11-27",
@@ -213,7 +213,7 @@
 "image": "https://deepdetect.com/img/meta_logo.jpg"
 },
 "deepdrive": {
-"checked": "2026-11-02",
+"checked": "2026-12-03",
 "image": "https://deepdrive.io/assets/img/cam-depth3.jpg"
 },
 "deepeval": {
@@ -289,11 +289,12 @@
 "checked": "2026-11-22"
 },
 "deft": {
-"checked": "2026-11-03",
-"image": "https://deft.ing/og-signal.png",
+"checked": "2026-12-03",
+"image": "https://deft.ing/og.png",
 "pricing": {
 "currency": "USD",
-"from": 99.0,
+"from": 6.0,
+"trial": true,
 "url": "https://deft.ing/pricing/"
 }
 },
@@ -394,19 +395,25 @@
 }
 },
 "devoxxgenie": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://genie.devoxx.com/img/devoxxgenie-social-card.jpg"
 },
 "dexto": {
-"checked": "2026-11-03",
-"image": "https://www.dexto.ai/og-image.png"
+"checked": "2026-12-03",
+"image": "https://www.dexto.ai/og-image.png",
+"pricing": {
+"currency": "USD",
+"from": 20.0,
+"trial": true,
+"url": "https://dexto.ai/pricing/"
+}
 },
 "diamantai-nir-diamant": {
 "checked": "2026-11-23",
 "image": "https://diamant-ai.com/lovable-uploads/052de04b-d104-473b-9104-886cbee5716a.png"
 },
 "dictionariez": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://dictionariez.pnl.dev/Dictionariez-promo-1280x640.png"
 },
 "diffusion-policy": {
@@ -428,17 +435,17 @@
 "checked": "2026-11-29"
 },
 "dingo-openxlab-org-cn": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://dingo.openxlab.org.cn/apple-touch-icon.png"
 },
 "dipy": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "distilabel-argilla-io": {
 "checked": "2026-11-27"
 },
 "ditto": {
-"checked": "2026-11-03"
+"checked": "2026-12-03"
 },
 "divergent-labs": {
 "checked": "2026-11-26",
@@ -448,7 +455,7 @@
 "checked": "2026-11-26"
 },
 "dmol-book": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://dmol.pub/_static/robot-chem.png"
 },
 "dmux": {
@@ -456,7 +463,7 @@
 "image": "https://dmux.ai/og.jpg"
 },
 "dobb-e": {
-"checked": "2026-11-03",
+"checked": "2026-12-03",
 "image": "https://dobb-e.com/mfiles/images/preview.jpg"
 },
 "docetl": {
@@ -493,7 +500,7 @@
 "image": "https://www.dolthub.com/dolthub-preview.png"
 },
 "domain-details-page": {
-"checked": "2026-11-02"
+"checked": "2026-12-03"
 },
 "don-t-be-michael": {
 "checked": "2026-11-04",
