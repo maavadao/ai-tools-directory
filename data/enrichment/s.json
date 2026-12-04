@@ -22,7 +22,7 @@
 "checked": "2026-12-01"
 },
 "sandlock": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://sandlock.io/assets/images/og-image.png"
 },
 "santifer-io": {
@@ -54,7 +54,7 @@
 "image": "https://scienceclaw.science/img/overview.webp"
 },
 "scienceclaw-zidongtaichu-com": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "scikit-image": {
 "checked": "2026-11-25"
@@ -106,7 +106,7 @@
 "image": "https://sdppp.zombee.tech/index_screenshot.png"
 },
 "sd-webui-qrcode-toolkit": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "sdai": {
 "checked": "2026-11-30",
@@ -197,11 +197,11 @@
 "checked": "2026-11-23"
 },
 "sentient": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://existence.technology/existencering.png"
 },
 "sentient-os": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://sentient-os.ai/sentient-link-preview-20261008.jpg"
 },
 "sentrux": {
@@ -218,12 +218,11 @@
 "image": "https://mcp.sentry.dev/flow.jpg"
 },
 "seo-skill": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://seoskill.dev/index.png",
 "pricing": {
 "currency": "USD",
-"free": true,
-"from": 50.0,
+"from": 10.0,
 "url": "https://seoskill.dev/pricing"
 }
 },
@@ -251,7 +250,7 @@
 "checked": "2026-11-29"
 },
 "ship-safe": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://shipsafe.sh/api/og?title=Ship+Safe+%E2%80%94+AI+Agent+Security+Scanner+for+Developers&description=29+AI+security+agents+detect+LLM+vulnerabilities%2C+MCP+misconfigurations%2C+RAG+poisoning%2C+secrets%2C+and+CVEs.+One+command.+Free+and+open+source.&label=Product&badge=29+agents",
 "pricing": {
 "currency": "USD",
@@ -261,7 +260,7 @@
 }
 },
 "shipfast": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://shipfast.dev/images/social-banner.png"
 },
 "shippie": {
@@ -276,14 +275,15 @@
 "image": "https://shisei.indaloop.app/og/zh/home.png"
 },
 "shob-ai-agent": {
-"checked": "2026-11-04"
+"checked": "2026-12-04",
+"image": "https://shob.olova.dev/og-image.png"
 },
 "sie": {
 "checked": "2026-11-27",
 "image": "https://superlinked.com/og/home.png"
 },
 "sigmap": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://sigmap.io/sigmap-banner.png"
 },
 "signals-forwardfuture-com": {
@@ -313,7 +313,7 @@
 }
 },
 "simlock": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "simone-vellei-blog": {
 "checked": "2026-12-03",
@@ -364,7 +364,7 @@
 "checked": "2026-11-29"
 },
 "skillspec": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "skrub": {
 "checked": "2026-11-29"
@@ -374,7 +374,7 @@
 "image": "https://www.sktime.net/sktime-thumbnail.png"
 },
 "sky-paint-singularity-ai-com": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "skybridge": {
 "checked": "2026-11-28",
@@ -411,10 +411,10 @@
 }
 },
 "sleap": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "slide-maker-by-addsum": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://slides.addsum.top/docs/assets/screenshots/preview_en_transformer-talk.png"
 },
 "slot-gacor": {
@@ -484,7 +484,7 @@
 "image": "https://kit.sendai.fun/og.png"
 },
 "solo-agent": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://soloagent.team/og.png"
 },
 "solomd": {
@@ -623,7 +623,7 @@
 "image": "https://framerusercontent.com/images/I7lb48gk3lKgxwKnhomkErdvymI.png"
 },
 "spool": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://spool.new/assets/site-og-C2t-h2rC.png"
 },
 "spotlight": {
@@ -716,7 +716,7 @@
 }
 },
 "stealth": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://hellostealth.github.io/images/meta.jpg"
 },
 "steedos-platform": {
@@ -738,11 +738,11 @@
 "image": "https://www.stemroller.com/img/og-image.png"
 },
 "stereos": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://stereos.ai/stereos-social.png"
 },
 "stirrup": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "storybloq": {
 "checked": "2026-12-03",
@@ -777,21 +777,21 @@
 }
 },
 "structured3d-dataset": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://structured3d-dataset.org/static/img/teaser.png"
 },
 "stylegan2-pytorch": {
 "checked": "2026-11-27"
 },
 "stylekit": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://www.stylekit.top/brand/v3/social-preview.png"
 },
 "subham-sahoo": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "sudohopex": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://sudohopex.github.io/img/hope.jpg"
 },
 "sum4all-site": {
@@ -845,7 +845,7 @@
 }
 },
 "supamaus": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://supamaus.com/og-image.png"
 },
 "supar-8212-supar": {
@@ -938,7 +938,7 @@
 }
 },
 "supervisely": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://supervisely.com/social-card.jpg",
 "pricing": {
 "currency": "EUR",
@@ -981,7 +981,7 @@
 }
 },
 "sveinbj-rn-r-arson": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://sveinbjorn.org/images/quill-hq.jpg"
 },
 "svnscha-de": {
@@ -996,11 +996,11 @@
 "image": "https://swapper.finance/og-image.png"
 },
 "swarm-tools": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://swarmtools.ai/opengraph-image?6913203a983a699e"
 },
 "swarmclaw": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://www.swarmclaw.ai/og-image.png"
 },
 "swarmpit": {
@@ -1008,7 +1008,7 @@
 "image": "https://swarmpit.io/img/background.jpg"
 },
 "swarmvault": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://www.swarmvault.ai/og-image.png"
 },
 "swe-agent-com": {
@@ -1021,7 +1021,7 @@
 "checked": "2026-11-23"
 },
 "swe-rex-com": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "swe-smith": {
 "checked": "2026-12-03"
@@ -1039,7 +1039,7 @@
 "image": "https://cdn.prod.website-files.com/6a26f9dd113918ff685f6913/6ad2a98f00bd10bfb0ae0b61_switch-og-home.png"
 },
 "symbiotic-ai": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://symbiotic.makestudio.app/og-image.png"
 },
 "symforce": {
@@ -1047,11 +1047,11 @@
 "image": "https://symforce.org/docs/static/images/symforce_banner.png"
 },
 "sympozium": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://sympozium.ai/og-image.png"
 },
 "synaplan": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://www.synaplan.com/og/homepage.png",
 "pricing": {
 "currency": "EUR",

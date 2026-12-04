@@ -25,7 +25,7 @@
 "image": "https://pake.run/img/og.png?v=8bd005e6d311"
 },
 "pal-program-aided-language-models": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "palmier-pro": {
 "checked": "2026-11-23",
@@ -54,7 +54,7 @@
 "checked": "2026-11-23"
 },
 "pandrator": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://pandrator.liniewicz.eu/og.png"
 },
 "pantheonsecurity-io": {
@@ -115,7 +115,7 @@
 "image": "https://www.parlant.io/logo/icons/og-image-streamlined-cx-top.jpg"
 },
 "partmode": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://partmode.com/og/page/cad-studio.png"
 },
 "pascal-editor": {
@@ -161,11 +161,11 @@
 "image": "https://www.getpatter.com/og-image.png"
 },
 "paxeer-x": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://paxeer.network/images/og-image.jpg"
 },
 "pc": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "pdf-oxide": {
 "checked": "2026-12-01",
@@ -255,7 +255,7 @@
 }
 },
 "pgx": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "phone-harness": {
 "checked": "2026-11-05",
@@ -282,7 +282,7 @@
 "image": "https://photoshop-mcp.com/images/og-social.png"
 },
 "phxagents": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://phxagents.dev/og/home.png"
 },
 "phyagentos": {
@@ -293,7 +293,7 @@
 "image": "https://build-your-own-pi-cn.enochzhang.chatgpt.site/og.png"
 },
 "pi-bolt": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://pi-bolt.opensec.in/video-poster.jpg"
 },
 "pi-desktop": {
@@ -318,7 +318,7 @@
 }
 },
 "pilot-docs": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://docs.pilotcloud.dev/pilot-preview.png"
 },
 "pilotdeck": {
@@ -336,10 +336,10 @@
 }
 },
 "pinferencia-underneathall-app": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "pinloop-cli": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://pinloop.ai/og-card.png",
 "pricing": {
 "trial": true,
@@ -401,7 +401,7 @@
 "image": "https://px.dev/logo.svg"
 },
 "pixtuoid": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://pixtuoid.dev/demos/hero-poster.png"
 },
 "pixverse-r2": {
@@ -471,7 +471,7 @@
 }
 },
 "polywise": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "pomerado": {
 "checked": "2026-11-22",
@@ -487,7 +487,7 @@
 "image": "https://ponytail.dev/assets/v5/social-card.png"
 },
 "pooled": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://pooled.run/site/og.png?v=2"
 },
 "porcupine": {
@@ -581,10 +581,10 @@
 "checked": "2026-12-03"
 },
 "probe-labs": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "prodigy": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://prodi.gy/social/default.png"
 },
 "project-plateau": {
@@ -611,13 +611,15 @@
 "image": "https://prompt-kit.com/opengraph-image.jpg?2e8effab5f3bf8ae"
 },
 "prompt-lens": {
-"checked": "2026-11-03"
+"checked": "2026-12-04",
+"image": "https://prompt-lens.cc.cd/prompt-lens-logo.png"
 },
 "prompt-qqsrc-com": {
-"checked": "2026-11-04"
+"checked": "2026-12-04",
+"image": "https://prompt.qqsrc.com/images/og-cover.png"
 },
 "prompt-security": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://cdn.prod.website-files.com/6a611a0f9b2f5a421e1295f8/6a9821b422982e793adb1437_OPEN%20GRAPH.png"
 },
 "promptbin": {
@@ -645,7 +647,7 @@
 "image": "https://promptquick.ai/og/home.png"
 },
 "prompts-aiolaola-com": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://prompts.aiolaola.com/assets/og-cover.png"
 },
 "prompts-chat": {
@@ -653,7 +655,7 @@
 "image": "https://prompts.chat/opengraph-image.png?opengraph-image.57ebefa7.png"
 },
 "promptulate": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://r2.zeeland.top/images/2024/09/e84b5053274f7f82d1645ad240f7727f.png"
 },
 "promptx": {
@@ -724,10 +726,10 @@
 }
 },
 "purechat": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "purple": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://raw.githubusercontent.com/erickochen/purple/master/assets/png/og-card.png"
 },
 "pwnagotchi": {
@@ -779,7 +781,7 @@
 "checked": "2026-11-26"
 },
 "pyswip-org": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "python": {
 "checked": "2026-11-29",

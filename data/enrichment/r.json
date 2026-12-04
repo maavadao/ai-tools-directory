@@ -50,7 +50,7 @@
 "image": "https://rampstack.co/og-image.jpg"
 },
 "randynamic-studio": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://randynamic.org/icon-512.png"
 },
 "ranul-tinga": {
@@ -61,8 +61,8 @@
 "image": "https://rapidmlx.com/og.png?v=2026-11-12"
 },
 "ratel": {
-"checked": "2026-11-04",
-"image": "https://ratel.sh/og.png?v=2"
+"checked": "2026-12-04",
+"image": "https://www.ratel.sh/og.png?v=2"
 },
 "rath": {
 "checked": "2026-11-26",
@@ -115,7 +115,7 @@
 }
 },
 "reader": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://reader.dev/og-image.png"
 },
 "readywhen": {
@@ -182,7 +182,7 @@
 "image": "https://framerusercontent.com/images/gLtXxNIfbLGzLsMUlREuy7V9qpA.png"
 },
 "reinforcement-learning-an-introduction-chinese": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "relaticle": {
 "checked": "2026-11-29",
@@ -203,7 +203,7 @@
 "checked": "2026-11-27"
 },
 "remind-ai": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "remocn": {
 "checked": "2026-11-12",
@@ -277,7 +277,7 @@
 }
 },
 "restai": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://raw.githubusercontent.com/apocas/restai/master/readme/assets/templates.png"
 },
 "restheart": {
@@ -395,7 +395,7 @@
 "image": "https://rmux.io/social-preview-v3.jpg"
 },
 "roam": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://roam-code.com/og-code-analysis.png",
 "pricing": {
 "currency": "USD",
@@ -424,7 +424,7 @@
 "checked": "2026-12-01"
 },
 "robotis": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://ai.robotis.com/og_image.png"
 },
 "rocketmq-rust": {
@@ -504,15 +504,15 @@
 "checked": "2026-11-30"
 },
 "rultor": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "runanywhere": {
 "checked": "2026-11-24",
 "image": "https://runanywhere.ai/share/runanywhere.png"
 },
 "runpane-by-dcouple": {
-"checked": "2026-11-04",
-"image": "https://runpane.com/en/opengraph-image?34b6fe48dbf5047b"
+"checked": "2026-12-04",
+"image": "https://runpane.com/en/opengraph-image?f80d05135a55f8f0"
 },
 "runway": {
 "checked": "2026-11-23",
@@ -528,11 +528,11 @@
 "checked": "2026-11-25"
 },
 "rustchain": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://rustchain.org/wrtc/og.png"
 },
 "rustunnel": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://www.rustunnel.com/opengraph-image",
 "pricing": {
 "currency": "USD",
@@ -546,7 +546,7 @@
 "image": "https://cognitum.one/cognitum-share-logo-v2.png"
 },
 "rwilinski-ai": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://rwilinski.ai/og-image/index.png"
 },
 "rwkv-language-model": {

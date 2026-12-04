@@ -1,0 +1,7 @@
+name = "OpenMLDB"
+description = "OpenMLDB is an open-source machine learning database that provides a feature platform computing consistent features for training and inference."
+category = "other"
+website = "https://openmldb.ai"
+open_source = true
+repository = "https://github.com/4paradigm/OpenMLDB"
+added = 2026-12-04

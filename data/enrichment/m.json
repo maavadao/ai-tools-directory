@@ -51,7 +51,7 @@
 "checked": "2026-11-28"
 },
 "maestroskills-dev": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://maestroskills.dev/og-image.png"
 },
 "mage": {
@@ -75,12 +75,8 @@
 "checked": "2026-11-28"
 },
 "maggy": {
-"checked": "2026-11-03",
-"image": "https://www.palgu.ai/opengraph-image?2a0d87c89d2cb090",
-"pricing": {
-"trial": true,
-"url": "https://www.palgu.ai/pricing"
-}
+"checked": "2026-12-04",
+"image": "https://www.palgu.ai/opengraph-image?01eecb6bab123e5b"
 },
 "magi-1": {
 "checked": "2026-11-27",
@@ -130,7 +126,7 @@
 "checked": "2026-11-30"
 },
 "maila-assistant": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "mailcheap": {
 "checked": "2026-11-30",
@@ -182,11 +178,11 @@
 "image": "https://www.maniskill.ai/imgs/home/OG.webp"
 },
 "mantis": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "manuscript-core": {
-"checked": "2026-11-03",
-"image": "https://net-static-dev.chainbasehq.com/public/resources/cover.png?t=1750827662725"
+"checked": "2026-12-04",
+"image": "https://net-static-dev.chainbasehq.com/public/cover-v2.png"
 },
 "mariadb-org": {
 "checked": "2026-11-24",
@@ -226,7 +222,7 @@
 "image": "https://www.marktechpost.com/wp-content/uploads/2026/08/social-post-scaled.png"
 },
 "marmot": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://marmotdata.io/img/social-card-dark.png",
 "pricing": {
 "currency": "USD",
@@ -306,8 +302,7 @@
 "checked": "2026-11-26"
 },
 "mcp-can": {
-"checked": "2026-11-03",
-"image": "https://www.mcpcan.com/favicon.ico"
+"checked": "2026-12-04"
 },
 "mcp-for-blender": {
 "checked": "2026-11-22",
@@ -379,15 +374,15 @@
 "image": "https://www.md2wechat.cn/og-image.jpg"
 },
 "mda-markdown-for-agent": {
-"checked": "2026-11-04",
-"image": "https://snoai.mintlify.app/_mintlify/api/og/v2?division=Get+Started&title=Introduction&description=MDA+Open+Spec+%E2%80%94+a+Markdown+superset+for+agent-facing+documents%2C+with+one+source+compiling+into+the+.md+files+every+major+agent+runtime+already+loads.&theme=d1283ea9940d28ecce652b80&signature=51b480a53402bb1f6080f78eea91598120cbc0ffa1d021e85aaf1721724776a9"
+"checked": "2026-12-04",
+"image": "https://snoai.mintlify.site/_mintlify/api/og/v2?division=Get+Started&title=Introduction&description=MDA+Open+Spec+%E2%80%94+a+Markdown+superset+for+agent-facing+documents%2C+with+one+source+compiling+into+the+.md+files+every+major+agent+runtime+already+loads.&theme=3904b10c3fbe3f44b291af41&signature=543c6fec24e7483f6da29146fb5e5dd74381e97356ca74c9c7e7600a65d3874a"
 },
 "mdp-sec": {
 "checked": "2026-12-03",
 "image": "https://mdpsec.com/og-image.jpg"
 },
 "medipixel-inc": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://medipixel.io/images/og-image.png"
 },
 "medusa": {
@@ -454,7 +449,7 @@
 }
 },
 "meme-search": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://github.com/user-attachments/assets/0529764f-a009-4e17-8947-63c7c96075a5"
 },
 "memgraph": {
@@ -467,7 +462,7 @@
 }
 },
 "memit": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://memit.baulab.info/images/memit-thumb.png"
 },
 "memmachine": {
@@ -496,7 +491,7 @@
 "image": "https://mem.rglens.com/brand/memorix-dashboard.png"
 },
 "memtrace-public": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://www.memtrace.io/brand-mark.svg",
 "pricing": {
 "currency": "USD",
@@ -531,7 +526,7 @@
 "checked": "2026-11-27"
 },
 "mergoo": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://leeroo.com/og/leeroo-og.png"
 },
 "meta-ads-mcp": {
@@ -660,7 +655,7 @@
 "checked": "2026-11-28"
 },
 "mindos": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://mindos.you/img/social-card.png"
 },
 "mindshub-by-mindsdb": {
@@ -676,7 +671,7 @@
 "image": "https://webpub.shlab.tech/MinerU/static/image/mineru-logo.svg"
 },
 "mingai-fun": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "mini-swe-agent-com": {
 "checked": "2026-11-24"
@@ -690,10 +685,10 @@
 "image": "https://framerusercontent.com/assets/esuQQkgTJNGnc178g5za47ioDsA.png"
 },
 "minisearch": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "mintplex-labs": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://mintplexlabs.com/share.png"
 },
 "minutes": {
@@ -716,8 +711,8 @@
 "image": "https://mirobody.ai/assets/og-image.png"
 },
 "misaka-network": {
-"checked": "2026-11-04",
-"image": "https://raw.githubusercontent.com/Ikalus1988/MisakaNet/main/promotional/og-card.png"
+"checked": "2026-12-04",
+"image": "https://misakanet.org/assets/og-card.jpg"
 },
 "miso-com": {
 "checked": "2026-11-22",
@@ -800,7 +795,7 @@
 }
 },
 "mllmcelltype": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "mlpack": {
 "checked": "2026-11-25"
@@ -830,7 +825,7 @@
 "image": "https://mmf.sh/img/logo.png"
 },
 "mnemon": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://mnemon.dev/og.png"
 },
 "mnemosyne": {
@@ -973,11 +968,15 @@
 "checked": "2026-11-29"
 },
 "movie-data-crawler": {
-"checked": "2026-11-04",
-"image": "https://www.mvdc.top/images/mvdc/intro-bg.jpg"
+"checked": "2026-12-04",
+"image": "https://www.mvdc.top/images/mvdc/intro-bg.jpg",
+"pricing": {
+"free": true,
+"url": "https://www.mvdc.top/en-US/pricing"
+}
 },
 "movo": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://www.himovo.com/image.png"
 },
 "movo-ai": {
@@ -993,11 +992,11 @@
 "image": "https://DevXDojo.github.io/MrRSS/assets/og.png"
 },
 "mu": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://usemu.dev/assets/og.jpg"
 },
 "muddy-terrain-games": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "muesli": {
 "checked": "2026-11-30",
@@ -1028,7 +1027,7 @@
 "image": "https://gadgets.muse.ai/gadgets/og/social.png"
 },
 "mycoder-ai": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "mylens": {
 "checked": "2026-11-22",
@@ -1043,7 +1042,7 @@
 "image": "https://d3lhz231q7ogjd.cloudfront.net/website/myscale-thumbnail.jpg"
 },
 "myvision": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://raw.githubusercontent.com/OvidijusParsiunas/myvision/gh-pages/assets/images/social%20preview%20screenshot%20-%206.PNG"
 }
 }

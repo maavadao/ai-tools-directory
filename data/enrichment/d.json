@@ -117,7 +117,7 @@
 "image": "https://datadreamer.dev/docs/latest/_static/images/cover.png"
 },
 "datadrivenconstruction": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://datadrivenconstruction.io/img/og/home.png"
 },
 "datalevin-docs": {
@@ -167,7 +167,7 @@
 "image": "https://deeix.com/og/deeix-ai.png"
 },
 "deemwar": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "deep-chat": {
 "checked": "2026-11-27",
@@ -221,7 +221,7 @@
 "image": "https://deepeval.com/img/social_card.png"
 },
 "deepfates": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://deepfates.com/images/welcome-og.jpg"
 },
 "deepflow-insight": {
@@ -280,7 +280,7 @@
 "image": "https://deepseekdocs.com/img/logo-1024.png"
 },
 "deepsnap": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "deepspeed": {
 "checked": "2026-11-22"
@@ -361,7 +361,7 @@
 "checked": "2026-11-30"
 },
 "deuz-sdk": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "developers-digest": {
 "checked": "2026-11-26",
@@ -385,7 +385,7 @@
 }
 },
 "devopness": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://assets.devopness.com/images/logo.png",
 "pricing": {
 "currency": "USD",
@@ -503,7 +503,7 @@
 "checked": "2026-12-03"
 },
 "don-t-be-michael": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://dontbemichael.com/assets/og-card-v3.png"
 },
 "doop": {
@@ -580,10 +580,12 @@
 "image": "https://duckle.org/assets/img/og-card.png"
 },
 "dulus": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://dulus.ai/assets/img/og.png",
 "pricing": {
+"currency": "USD",
 "free": true,
+"from": 49.0,
 "url": "https://dulus.ai/pricing/"
 }
 },

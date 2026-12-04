@@ -1,6 +1,6 @@
 {
 "waggle": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "wan2-1": {
 "checked": "2026-11-23",
@@ -27,7 +27,7 @@
 "checked": "2026-11-23"
 },
 "wayland": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://getwayland.com/assets/img/brand/og.png"
 },
 "waymo-open-dataset": {
@@ -45,10 +45,10 @@
 }
 },
 "web-agent-protocol": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "web-builder": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://builder.design/assets/images/favicon.png"
 },
 "web-design-studio-london": {
@@ -120,7 +120,7 @@
 "image": "https://www.webwhiz.ai/webwhiz.png"
 },
 "wechatbot": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://opengraph.githubassets.com/1/corespeed-io/wechatbot"
 },
 "wechatrss": {
@@ -174,7 +174,7 @@
 }
 },
 "whirl": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://whirl.chat/whirl-og.png"
 },
 "whisper-turbo": {
@@ -206,7 +206,7 @@
 "image": "https://winkjs.org/images/og.png"
 },
 "winston-koh": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://winstonkoh87.com/assets/images/og-image.png"
 },
 "woebot-health": {
@@ -214,7 +214,7 @@
 "image": "https://woebothealth.com/wp-content/uploads/2022/07/Feature-image-option-3.jpg"
 },
 "wordpress-studio": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://wordpress.studio/wp-content/themes/studio/assets/images/share.png",
 "pricing": {
 "free": true,

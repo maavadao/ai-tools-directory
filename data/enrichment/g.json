@@ -3,7 +3,7 @@
 "checked": "2026-11-26"
 },
 "gateway": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://www.adaline.ai/metadata/og-image.png"
 },
 "gauth": {
@@ -94,8 +94,7 @@
 "checked": "2026-12-01"
 },
 "getcito": {
-"checked": "2026-11-04",
-"image": "https://demo.getcito.com/api/og?description=Track+and+optimize+your+brand%27s+visibility+across+AI+models."
+"checked": "2026-12-04"
 },
 "getdesign-md": {
 "checked": "2026-11-22",
@@ -117,7 +116,7 @@
 "image": "https://gbrl.ai/social_sharing.png"
 },
 "giselle-ai-app-builder": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://giselles.ai/og.jpg"
 },
 "git-ai": {
@@ -173,11 +172,11 @@
 "image": "https://gmgn.ai/static/GMGN.png"
 },
 "go-alphasec-io": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://assets.dub.co/thumbnail.jpg",
 "pricing": {
 "currency": "USD",
-"from": 81.0,
+"from": 90.0,
 "trial": true,
 "url": "https://dub.co/pricing?utm_source=Custom+Domain&amp;utm_medium=Navbar&amp;utm_campaign=go.alphasec.io&amp;utm_content=Pricing"
 }
@@ -327,7 +326,7 @@
 }
 },
 "graphbit": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "graphify": {
 "checked": "2026-11-22",

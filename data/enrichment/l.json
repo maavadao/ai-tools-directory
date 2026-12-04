@@ -315,7 +315,7 @@
 "image": "https://lix.dev/og.png"
 },
 "llama-assistant": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://llama-assistant.nrl.ai/screenshot.png"
 },
 "llama-cpp": {
@@ -362,7 +362,7 @@
 }
 },
 "llm-hub": {
-"checked": "2026-11-03",
+"checked": "2026-12-04",
 "image": "https://www.llm-hub.app/og.jpg"
 },
 "llm-ui": {
@@ -394,7 +394,7 @@
 "image": "https://storage.googleapis.com/trypromptly-static/static/images/opengraph.jpg"
 },
 "llmtornado": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "llmware": {
 "checked": "2026-11-23",
@@ -490,16 +490,16 @@
 "checked": "2026-11-26"
 },
 "loong": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 },
 "loopera": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "loopforge": {
 "checked": "2026-11-16"
 },
 "lost": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "lovable": {
 "checked": "2026-11-22"
@@ -531,7 +531,7 @@
 "image": "https://tryolabs.com/_next/static/media/generic-social-image.29pmnb7z_87c_.png"
 },
 "lunar-dev": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://cdn.prod.website-files.com/64953aa597d13b0acee8291d/65a51d5f918fe736d8d9bdae_lunar%20platform%20as%20a%20middleman%20between%20your%20servers%20and%20API%20Providers.png",
 "pricing": {
 "free": true,
@@ -550,6 +550,6 @@
 "checked": "2026-12-03"
 },
 "lux-jl": {
-"checked": "2026-11-03"
+"checked": "2026-12-04"
 }
 }

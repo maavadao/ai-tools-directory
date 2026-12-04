@@ -49,7 +49,7 @@
 "checked": "2026-11-29"
 },
 "carinastudio-net": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "cartesiancs": {
 "checked": "2026-12-03",
@@ -81,7 +81,7 @@
 "image": "https://catboost-opensource.s3.yandex.net/logo_white_for_dark_theme.svg"
 },
 "caura": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://caura.ai/opengraph-image?8df06bdf75a563a6",
 "pricing": {
 "currency": "USD",
@@ -143,7 +143,7 @@
 "image": "https://benchmarks.cekura.ai/opengraph-image?1952e71daf02b7bc"
 },
 "centralmind": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "certgames": {
 "checked": "2026-11-24",
@@ -247,7 +247,7 @@
 "checked": "2026-11-27"
 },
 "chatgpt-vue3-light-mvp": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "chatlab": {
 "checked": "2026-11-25"
@@ -359,11 +359,10 @@
 }
 },
 "claude-code-hooks": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "claude-code-plugins": {
-"checked": "2026-11-04",
-"image": "https://claude-plugins.dev/og-image.png"
+"checked": "2026-12-04"
 },
 "claude-code-router": {
 "checked": "2026-11-22",
@@ -414,7 +413,7 @@
 }
 },
 "claude-of-tanks": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://cot.kevinliu.studio/brand/og-r2/game.jpg"
 },
 "claude-scientific-writer": {
@@ -453,8 +452,8 @@
 "image": "https://claude-prism-landing.delibae.workers.dev/og.png"
 },
 "claudexor": {
-"checked": "2026-11-04",
-"image": "https://claudexor.ai/assets/social-preview-v2.png"
+"checked": "2026-12-04",
+"image": "https://claudexor.ai/assets/social-preview-v3.png"
 },
 "claudish": {
 "checked": "2026-12-01",
@@ -483,7 +482,7 @@
 "checked": "2026-11-26"
 },
 "clawless": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "clawpanel": {
 "checked": "2026-11-27",
@@ -568,7 +567,7 @@
 }
 },
 "clips-ai": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "cloakbrowser": {
 "checked": "2026-11-22",
@@ -695,7 +694,7 @@
 }
 },
 "coderabbit": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://www.coderabbit.ai/images/open-graph/default.bfe4f92351a3.png",
 "pricing": {
 "currency": "USD",
@@ -848,7 +847,7 @@
 "image": "https://concat.standalones.org/og.png"
 },
 "concierge": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "concord-ai": {
 "checked": "2026-12-03",
@@ -907,7 +906,7 @@
 "checked": "2026-11-22"
 },
 "continuous-eval": {
-"checked": "2026-11-04"
+"checked": "2026-12-04"
 },
 "controltheory": {
 "checked": "2026-11-28",
@@ -921,7 +920,7 @@
 "checked": "2026-11-24"
 },
 "coolify-mcp": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://coolify-mcp.stumason.dev/og.png"
 },
 "copilot-for-obsidian": {
@@ -1025,7 +1024,7 @@
 "image": "https://cowagent.ai/logo/cow-logo.png"
 },
 "cowork-os": {
-"checked": "2026-11-04",
+"checked": "2026-12-04",
 "image": "https://coworkosapp.com/images/social/cowork-os-og.jpg"
 },
 "cox-automotive-inc": {
