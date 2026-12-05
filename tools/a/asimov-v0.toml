@@ -1,0 +1,7 @@
+name = "asimov-v0"
+description = "Asimov is an open humanoid you can build, train, and customize, with published hardware, research, and docs."
+category = "other"
+website = "https://asimov.inc"
+open_source = true
+repository = "https://github.com/menloresearch/asimov-v0"
+added = 2026-12-05

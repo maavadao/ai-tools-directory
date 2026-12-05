@@ -1,0 +1,7 @@
+name = "eliza"
+description = "Open source agentic operating system"
+category = "chatbots"
+website = "https://elizaos.ai"
+open_source = true
+repository = "https://github.com/elizaOS/eliza"
+added = 2026-12-05

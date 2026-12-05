@@ -750,7 +750,7 @@
 "image": "https://coipond.ai/og.png"
 },
 "collab": {
-"checked": "2026-11-05"
+"checked": "2026-12-05"
 },
 "collaborative-kubernetes-ai-assistant": {
 "checked": "2026-11-28",
@@ -796,7 +796,8 @@
 "image": "https://comic-translate.com/favicon.ico"
 },
 "coming-soon": {
-"checked": "2026-11-05"
+"checked": "2026-12-05",
+"image": "https://patch.gg/link-preview.png"
 },
 "comma-ai": {
 "checked": "2026-11-22",
