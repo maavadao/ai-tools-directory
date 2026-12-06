@@ -244,7 +244,7 @@
 "image": "https://agent-orchestrators.com/og.png"
 },
 "agent-plugin": {
-"checked": "2026-11-06",
+"checked": "2026-12-06",
 "image": "https://chatcut.io/chatcut-og-image.png"
 },
 "agent-plugins": {
@@ -1052,7 +1052,7 @@
 "image": "https://hertzbeat.apache.org/img/hertzbeat-logo.svg"
 },
 "apache-pinot": {
-"checked": "2026-11-06",
+"checked": "2026-12-06",
 "image": "https://pinot.apache.org/static/images/twitter-card.png"
 },
 "apache-seatunnel": {
@@ -1529,7 +1529,7 @@
 "image": "https://weeklyrobotics.com/img/logos/logo_black.svg"
 },
 "axiomcode": {
-"checked": "2026-11-06"
+"checked": "2026-12-06"
 },
 "axonhub": {
 "checked": "2026-11-26"

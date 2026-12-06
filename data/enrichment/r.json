@@ -267,12 +267,12 @@
 }
 },
 "respan-gateway": {
-"checked": "2026-11-06",
+"checked": "2026-12-06",
 "image": "https://www.respan.ai/og/home-logs.jpg",
 "pricing": {
 "currency": "USD",
 "free": true,
-"from": 199.0,
+"from": 500.0,
 "url": "https://www.respan.ai/pricing"
 }
 },
