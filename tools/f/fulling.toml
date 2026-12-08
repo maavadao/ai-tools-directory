@@ -1,0 +1,7 @@
+name = "fulling"
+description = "Fulling is an AI-powered Full-stack Engineer Agent. Built with Next.js, Claude, shadcn/ui, and PostgreSQL. Use kubernetes as infra."
+category = "coding"
+website = "https://fulling.ai"
+open_source = true
+repository = "https://github.com/FullAgent/fulling"
+added = 2026-12-08

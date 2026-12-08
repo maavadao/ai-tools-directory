@@ -300,7 +300,7 @@
 "checked": "2026-11-27"
 },
 "forecast-arena-unofficial": {
-"checked": "2026-11-08"
+"checked": "2026-12-08"
 },
 "foremerge": {
 "checked": "2026-12-04",
@@ -390,6 +390,9 @@
 "trial": true,
 "url": "https://frontman.sh/pricing/"
 }
+},
+"fulling": {
+"checked": "2026-12-08"
 },
 "fuse": {
 "checked": "2026-11-22",
