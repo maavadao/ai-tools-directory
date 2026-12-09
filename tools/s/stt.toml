@@ -1,0 +1,7 @@
+name = "STT"
+description = "STT - The deep learning toolkit for Speech-to-Text. Training and deploying STT models has never been so easy."
+category = "audio"
+website = "https://coqui.ai"
+open_source = true
+repository = "https://github.com/coqui-ai/STT"
+added = 2026-12-09

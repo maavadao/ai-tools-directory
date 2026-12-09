@@ -495,7 +495,7 @@
 "checked": "2026-11-28"
 },
 "solongate": {
-"checked": "2026-11-09",
+"checked": "2026-12-09",
 "image": "https://solongate.com/og-image.jpg"
 },
 "sonar": {
@@ -779,6 +779,9 @@
 "structured3d-dataset": {
 "checked": "2026-12-04",
 "image": "https://structured3d-dataset.org/static/img/teaser.png"
+},
+"stt": {
+"checked": "2026-12-09"
 },
 "stylegan2-pytorch": {
 "checked": "2026-11-27"

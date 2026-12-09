@@ -1,0 +1,7 @@
+name = "rio"
+description = "WebApps in pure Python. No JavaScript, HTML and CSS needed"
+category = "data"
+website = "https://rio.dev"
+open_source = true
+repository = "https://github.com/rio-labs/rio"
+added = 2026-12-09
