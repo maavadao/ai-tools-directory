@@ -1,0 +1,7 @@
+name = "WeftCut"
+description = "A free, open source AI video editor for macOS, Windows and Linux. Connect Claude, Cursor, or any MCP client — and review every edit as it lands on your timeline, live."
+category = "chatbots"
+website = "https://weftcut.com"
+open_source = true
+repository = "https://github.com/WeftCut/WeftCut"
+added = 2026-12-10

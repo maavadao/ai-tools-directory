@@ -1,0 +1,7 @@
+name = "CrowdGPT"
+description = "CrowdGPT is an opensource framework that aims to train AI without any datacenters"
+category = "chatbots"
+website = "https://www.crowdgpt.net"
+open_source = true
+repository = "https://github.com/Vxtzq/CrowdGPT"
+added = 2026-12-10

@@ -1,0 +1,7 @@
+name = "papilot"
+description = "Mark up the compiled PDF, and review every LaTeX change as a typeset before-and-after."
+category = "writing"
+website = "https://papilot.ai"
+open_source = true
+repository = "https://github.com/PapilotAI/papilot"
+added = 2026-12-10

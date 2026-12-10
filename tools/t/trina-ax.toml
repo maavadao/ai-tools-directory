@@ -1,0 +1,7 @@
+name = "Trina AX"
+description = "The AI your whole team shares. Add your files and your team's way of working once, and everyone works that way. Ask Trina beside any team conversation and send the answer to the room. Open source."
+category = "other"
+website = "https://ax.trina.app"
+open_source = true
+repository = "https://github.com/trina-app/trina-ax"
+added = 2026-12-10

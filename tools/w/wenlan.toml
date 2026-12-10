@@ -1,0 +1,7 @@
+name = "wenlan"
+description = "The living playbook for every AI tool: docs, skills and rules you and your AI tools both work from, kept current. Open-source AI memory, skills and knowledge base with sources."
+category = "other"
+website = "https://wenlan.app"
+open_source = true
+repository = "https://github.com/wenlan-app/wenlan"
+added = 2026-12-10

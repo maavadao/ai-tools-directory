@@ -1,0 +1,7 @@
+name = "relate"
+description = "relate is an open-source embedded database for AI agents. Give your agents a place to keep their data and see how it all connects. No signup. No server to deploy."
+category = "agents"
+website = "https://relatedb.ai"
+open_source = true
+repository = "https://github.com/relatedb/relate"
+added = 2026-12-10

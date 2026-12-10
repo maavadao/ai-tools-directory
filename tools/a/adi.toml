@@ -1,0 +1,7 @@
+name = "ADI"
+description = "ADI（Agile Diffusers Inference）——纯 C++17 的 Stable Diffusion 推理引擎：零 Python、一条 CLI、九个平台目标，覆盖 SD v1.5 到 SD3.5 / FLUX / SVD。"
+category = "image"
+website = "https://adi.cyberfederal.io"
+open_source = true
+repository = "https://github.com/Windsander/ADI-Stable-Diffusion"
+added = 2026-12-10

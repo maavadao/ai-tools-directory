@@ -209,6 +209,10 @@
 "checked": "2026-11-22",
 "image": "https://marketing-skills.com/opengraph-image?6e4253b89031208a"
 },
+"marketplace": {
+"checked": "2026-12-10",
+"image": "https://skillstore.io/og/home.png?v=2026-07-04-og-redesign"
+},
 "markflowy": {
 "checked": "2026-11-28",
 "image": "https://www.markflowy.cc/social/markflowy-en.png"
@@ -260,6 +264,10 @@
 "mathmodelagent": {
 "checked": "2026-11-25",
 "image": "https://mathmodel.top/mathmodel.png"
+},
+"matt-abate": {
+"checked": "2026-12-10",
+"image": "https://mattabate.com/profile_matt.jpg"
 },
 "maubot": {
 "checked": "2026-12-03",
@@ -870,6 +878,10 @@
 "url": "https://mobilerun.ai/pricing/"
 }
 },
+"mobilewright": {
+"checked": "2026-12-10",
+"image": "https://mobilewright.dev/og-image.jpg"
+},
 "mochi": {
 "checked": "2026-11-27",
 "image": "https://www.genmo.ai/media/social/home.png"
@@ -894,6 +906,9 @@
 "modelscope-cn": {
 "checked": "2026-11-24",
 "image": "https://cdn.modelscope.cn/social-thumbnails/home.png"
+},
+"modelsphere": {
+"checked": "2026-12-10"
 },
 "modern-data-orchestrator-platform": {
 "checked": "2026-11-23",

@@ -1,0 +1,7 @@
+name = "OpenDashboards"
+description = "Build live dashboards from your connected tools. Share them with your team and see where the numbers come from."
+category = "data"
+website = "https://opendashboards.com"
+open_source = true
+repository = "https://github.com/thesysdev/opendashboards"
+added = 2026-12-10

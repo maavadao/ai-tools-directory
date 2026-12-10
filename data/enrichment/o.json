@@ -65,6 +65,10 @@
 "checked": "2026-11-22",
 "image": "https://yeachan-heo.github.io/oh-my-codex-website/social-preview.png"
 },
+"oh-my-cpa": {
+"checked": "2026-12-10",
+"image": "https://omc.junze.dev/og/home-en.png"
+},
 "ok-automation": {
 "checked": "2026-12-03",
 "image": "https://ok-script.com/assets/social/ok-script-zh-cn.png"
@@ -81,6 +85,10 @@
 "okf-agent-memory": {
 "checked": "2026-12-03",
 "image": "https://okf-memory.dev/assets/og-preview.png"
+},
+"oksub": {
+"checked": "2026-12-10",
+"image": "https://oksub.net/opengraph-image"
 },
 "olares": {
 "checked": "2026-11-26",
@@ -518,6 +526,16 @@
 "opendan": {
 "checked": "2026-11-29"
 },
+"opendashboards": {
+"checked": "2026-12-10",
+"image": "https://opendashboards.com/opengraph-image",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 19.0,
+"url": "https://opendashboards.com/pricing"
+}
+},
 "opendatacam": {
 "checked": "2026-11-29",
 "image": "https://opendata.cam/img/seo.jpg"
@@ -568,6 +586,14 @@
 "opengpt": {
 "checked": "2026-11-27",
 "image": "https://open-gpt-app.vercel.app/og-image.png"
+},
+"openhack": {
+"checked": "2026-12-10",
+"image": "https://openhack.com/opengraph-image?896ef9a9a244296e",
+"pricing": {
+"free": true,
+"url": "https://openhack.com/pricing"
+}
 },
 "openhands": {
 "checked": "2026-11-22",

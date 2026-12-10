@@ -1,0 +1,7 @@
+name = "SayIt"
+description = "Press a shortcut, speak, and SayIt types a clean prompt into Claude Code, Codex, Kiro or anywhere you can type. Write your own cleanup prompts, keep your keyboard, run it locally or on your company’s server."
+category = "other"
+website = "https://sayitapp.site"
+open_source = true
+repository = "https://github.com/crosswk/SayIt"
+added = 2026-12-10

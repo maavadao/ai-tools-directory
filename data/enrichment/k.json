@@ -98,6 +98,14 @@
 "ketch": {
 "checked": "2026-12-03"
 },
+"kettu": {
+"checked": "2026-12-10",
+"image": "https://www.kettu.sh/brand/social-preview.png",
+"pricing": {
+"free": true,
+"url": "https://www.kettu.sh/pricing/"
+}
+},
 "keyid-ai": {
 "checked": "2026-12-03",
 "image": "https://keyid.ai/assets/brand/og-image.png"
@@ -235,6 +243,10 @@
 },
 "koishi": {
 "checked": "2026-11-25"
+},
+"kokon": {
+"checked": "2026-12-10",
+"image": "https://kokon.app/assets/og.png"
 },
 "kolo": {
 "checked": "2026-12-04"

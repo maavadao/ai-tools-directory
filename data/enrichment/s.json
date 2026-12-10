@@ -41,6 +41,10 @@
 "checked": "2026-12-03",
 "image": "https://savant-ai.io/assets/images/og-default.png"
 },
+"sayit": {
+"checked": "2026-12-10",
+"image": "https://sayitapp.site/img/og-en.jpg"
+},
 "scanpy": {
 "checked": "2026-11-28",
 "image": "https://scanpy.scverse.org/en/stable/_static/Scanpy_Logo_BrightFG.svg"
@@ -89,6 +93,17 @@
 "checked": "2026-12-03",
 "image": "https://scrawl.kitlangton.com/og.png"
 },
+"screen-relay-documentation": {
+"checked": "2026-12-10",
+"image": "https://screen-relay.dev/og/image.png?v=48eb4c43",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 10.0,
+"trial": true,
+"url": "https://vercel.com/pricing"
+}
+},
 "screenpipe": {
 "checked": "2026-11-23",
 "image": "https://screenpipe.com/og?v=memory-brand-20260929",
@@ -132,6 +147,9 @@
 "sebastian-raschka-phd": {
 "checked": "2026-11-26",
 "image": "https://sebastianraschka.com/images/logos/hero.webp"
+},
+"secfoo": {
+"checked": "2026-12-10"
 },
 "second-brain": {
 "checked": "2026-12-03",
@@ -286,6 +304,10 @@
 "checked": "2026-12-04",
 "image": "https://sigmap.io/sigmap-banner.png"
 },
+"sign-in": {
+"checked": "2026-12-10",
+"image": "https://app.useagent.org/og.png"
+},
 "signals-forwardfuture-com": {
 "checked": "2026-11-27"
 },
@@ -329,6 +351,10 @@
 "skales": {
 "checked": "2026-11-28",
 "image": "https://skales.app/og-skales.png"
+},
+"sketchy": {
+"checked": "2026-12-10",
+"image": "https://sketchy.davidkubus.dev/gallery/chat.png"
 },
 "skfolio": {
 "checked": "2026-11-28",
@@ -421,7 +447,8 @@
 "checked": "2026-11-15"
 },
 "slot88": {
-"checked": "2026-11-10"
+"checked": "2026-12-10",
+"image": "https://www.hbellwinkel.nl/media/slotgacor.png?optimize=low&bg-color=255,255,255&fit=bounds&height=270&width=270&canvas=270:270"
 },
 "smart-plugins-for-obsidian": {
 "checked": "2026-11-25",
@@ -460,6 +487,10 @@
 "checked": "2026-11-26",
 "image": "https://scrapecreators.com/og-image-2026.png"
 },
+"social-media-skills": {
+"checked": "2026-12-10",
+"image": "https://www.social-media-skills.com/og.jpg"
+},
 "socraticode-cloud": {
 "checked": "2026-11-27",
 "image": "https://socraticode.cloud/socraticode_logo.png",
@@ -497,6 +528,15 @@
 "solongate": {
 "checked": "2026-12-09",
 "image": "https://solongate.com/og-image.jpg"
+},
+"soma": {
+"checked": "2026-12-10",
+"image": "https://somacad.app/images/showcase-cover.jpg",
+"pricing": {
+"currency": "USD",
+"from": 10.0,
+"url": "https://somacad.app/guides/ai-furniture-plans/"
+}
 },
 "sonar": {
 "checked": "2026-11-29"

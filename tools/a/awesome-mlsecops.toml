@@ -1,0 +1,7 @@
+name = "Awesome MLSecOps"
+description = "MLSecOps tools and guidance for machine learning security, MLOps security, LLM security, threat modeling, jobs, and AI red teaming."
+category = "education"
+website = "https://awesomemlsecops.com"
+open_source = true
+repository = "https://github.com/RiccardoBiosas/awesome-MLSecOps"
+added = 2026-12-10

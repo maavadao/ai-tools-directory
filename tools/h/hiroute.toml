@@ -1,0 +1,7 @@
+name = "HiRoute"
+description = "HiRoute is an open-source local model router for Codex, Claude Code and other agents. Combine subscriptions, APIs and local models: routine work goes to economical models and hard parts to your primary model, so your subscriptions go further."
+category = "other"
+website = "https://hiroute.ai"
+open_source = true
+repository = "https://github.com/higress-group/HiRoute"
+added = 2026-12-10

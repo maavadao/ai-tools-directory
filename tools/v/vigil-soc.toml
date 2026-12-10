@@ -1,0 +1,7 @@
+name = "Vigil SOC"
+description = "Specialized AI agents, extensible MCP integrations, community detection rules across Sigma, Splunk, Elastic, and KQL. Apache 2.0. Local-first."
+category = "agents"
+website = "https://vigilsoc.org"
+open_source = true
+repository = "https://github.com/Vigil-SOC/vigil"
+added = 2026-12-10

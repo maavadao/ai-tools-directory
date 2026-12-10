@@ -1,0 +1,7 @@
+name = "social-media-skills"
+description = "Turn your AI agent into a social media expert. 100+ free, open-source installable skills for Claude, ChatGPT, Gemini, OpenClaw, Cursor, and more."
+category = "other"
+website = "https://www.social-media-skills.com"
+open_source = true
+repository = "https://github.com/social-media-skills/skills"
+added = 2026-12-10

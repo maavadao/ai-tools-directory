@@ -1,0 +1,7 @@
+name = "tucano"
+description = "Um time de agentes de IA no seu computador, na assinatura que você já tem. Você decide até onde cada um vai."
+category = "other"
+website = "https://tucano.sh"
+open_source = true
+repository = "https://github.com/eduwxyz/tucano"
+added = 2026-12-10

@@ -1,0 +1,7 @@
+name = "APIMODELS"
+description = "Multimodal AI MCP & API for creators and indie developers: connect Claude or Cherry Studio, or call 190+ video, image, audio & LLM models. $0 on failures."
+category = "video"
+website = "https://apimodels.app"
+open_source = true
+repository = "https://github.com/apimodels/muse-video-prompts"
+added = 2026-12-10

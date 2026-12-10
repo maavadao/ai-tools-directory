@@ -1,0 +1,7 @@
+name = "模域 ModelSphere"
+description = "模域 ModelSphere：基于 Kubernetes 的开源大模型推理基础设施，连接模型部署、异构算力、服务质量控制与负载驱动的性能优化。"
+category = "chatbots"
+website = "https://modelsphere.tech"
+open_source = true
+repository = "https://github.com/modelsphere/modelsphere"
+added = 2026-12-10

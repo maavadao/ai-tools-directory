@@ -1,0 +1,7 @@
+name = "OpenHack"
+description = "Prioritize real business risk. Automate patching. Verify the result. One persistent security agent."
+category = "chatbots"
+website = "https://openhack.com"
+open_source = true
+repository = "https://github.com/openhackai/OpenHack"
+added = 2026-12-10

@@ -1,0 +1,7 @@
+name = "Aivis Project"
+description = "Aivis Project は、感情豊かな音声合成技術を誰もがかんたんに活用できる未来を目指す、壮大な開発プロジェクトです。AivisSpeech を使えば、物語の朗読やニュース記事の読み上げなど、あなたの想いを魅力的な声で表現できます。音声合成の新しい可能性を、一緒に探求してみませんか？"
+category = "audio"
+website = "https://aivis-project.com"
+open_source = true
+repository = "https://github.com/Aivis-Project/AivisSpeech"
+added = 2026-12-10

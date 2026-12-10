@@ -1,0 +1,7 @@
+name = "coding.sh"
+description = "Record what Claude Code, Codex, Cursor and 10 other AI agents did and what it cost, then test changes with evals. Local-first and open source."
+category = "coding"
+website = "https://coding.sh"
+open_source = true
+repository = "https://github.com/jackulau/coding.sh"
+added = 2026-12-10

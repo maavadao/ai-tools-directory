@@ -1,0 +1,7 @@
+name = "kokon"
+description = "A free, local alternative to Nano Banana and Generative Fill. Brush an area, type the change, and your own GPU does the edit. One installer for Windows, Mac and Linux."
+category = "other"
+website = "https://kokon.app"
+open_source = true
+repository = "https://github.com/GabrieleLozupone/kokon"
+added = 2026-12-10

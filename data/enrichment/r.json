@@ -39,7 +39,7 @@
 }
 },
 "ram-altman": {
-"checked": "2026-11-10",
+"checked": "2026-12-10",
 "image": "https://ram-altman.lol/og.png?v=5"
 },
 "ramalama": {
@@ -183,6 +183,10 @@
 },
 "reinforcement-learning-an-introduction-chinese": {
 "checked": "2026-12-04"
+},
+"relate": {
+"checked": "2026-12-10",
+"image": "https://relatedb.ai/og/default.png"
 },
 "relaticle": {
 "checked": "2026-11-29",

@@ -90,6 +90,10 @@
 "url": "https://www.papersgpt.com/en/pricing"
 }
 },
+"papilot": {
+"checked": "2026-12-10",
+"image": "https://papilot.ai/assets/social-preview.png"
+},
 "parakeetai": {
 "checked": "2026-11-22",
 "image": "https://www.parakeet-ai.com/og-image.png",
@@ -544,7 +548,7 @@
 "checked": "2026-11-24"
 },
 "premiere-pro-mcp": {
-"checked": "2026-11-10",
+"checked": "2026-12-10",
 "image": "https://premiere-pro-mcp.com/marketing/premiere-pro-mcp-social-square-v1.png"
 },
 "presenta-data-driven-documents-generation": {

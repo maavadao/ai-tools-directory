@@ -1,0 +1,7 @@
+name = "agentring"
+description = "Your phone rings like a real call, even locked. A voice AI explains what your agent needs, and the agent gets the transcript. No phone numbers."
+category = "other"
+website = "https://agentring.io"
+open_source = true
+repository = "https://github.com/mutonby/agentring"
+added = 2026-12-10

@@ -1,0 +1,7 @@
+name = "screen-relay documentation"
+description = "screen-relay streams a Linux, macOS, or Windows desktop to a browser and lets humans and AI agents control it from a CLI, a Node SDK, or an HTTP API."
+category = "other"
+website = "https://screen-relay.dev"
+open_source = true
+repository = "https://github.com/vercel-labs/screen-relay"
+added = 2026-12-10

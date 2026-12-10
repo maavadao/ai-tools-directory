@@ -1,0 +1,7 @@
+name = "口喷鸡 Blurt：Agent 时代的输入法"
+description = "用最高效的方式与你的 Agent 们互动，支持文字、语音、截图、录屏等。本地运行、免费开源。"
+category = "other"
+website = "https://blurt.work"
+open_source = true
+repository = "https://github.com/AGIHunt/blurt"
+added = 2026-12-10

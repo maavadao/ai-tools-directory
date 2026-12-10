@@ -1,0 +1,7 @@
+name = "mobilewright"
+description = "Playwright for mobile: one API for iOS and Android apps and devices. Auto-waiting locators, retrying assertions, simulators, emulators and real devices. Open source."
+category = "other"
+website = "https://mobilewright.dev"
+open_source = true
+repository = "https://github.com/mobile-next/mobilewright"
+added = 2026-12-10

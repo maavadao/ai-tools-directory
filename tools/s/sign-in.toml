@@ -1,0 +1,7 @@
+name = "Sign in"
+description = "Tell an AI what to build. Get it built."
+category = "agents"
+website = "https://app.useagent.org"
+open_source = true
+repository = "https://github.com/useagenthq/useagent"
+added = 2026-12-10

@@ -2,6 +2,9 @@
 "fabric": {
 "checked": "2026-12-04"
 },
+"facade-code": {
+"checked": "2026-12-10"
+},
 "facefusion": {
 "checked": "2026-11-23",
 "image": "https://facefusion.io/images/facefusion.png"
@@ -226,6 +229,10 @@
 },
 "flock": {
 "checked": "2026-12-05"
+},
+"floe-agent": {
+"checked": "2026-12-10",
+"image": "https://www.floe-agent.com/assets/home.jpg"
 },
 "floot-mcp": {
 "checked": "2026-11-22",

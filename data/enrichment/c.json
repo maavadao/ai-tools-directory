@@ -718,6 +718,10 @@
 "checked": "2026-11-23",
 "image": "https://codexbar.app/social.png?v=b34db92095031795"
 },
+"coding-sh": {
+"checked": "2026-12-10",
+"image": "https://coding.sh/og-image.png"
+},
 "codync": {
 "checked": "2026-12-01",
 "image": "https://www.codync.dev/opengraph-image.png?opengraph-image.0b~~wuyuv9axf.png",
@@ -1088,6 +1092,9 @@
 "crosspaste": {
 "checked": "2026-11-28",
 "image": "https://crosspaste.com/crosspaste_share.png"
+},
+"crowdgpt": {
+"checked": "2026-12-10"
 },
 "crucible": {
 "checked": "2026-11-16",

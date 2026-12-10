@@ -1,0 +1,7 @@
+name = "SOMA"
+description = "Free, open-source AI CAD: describe a part, SOMA AI designs it, you see it in 3D and make it."
+category = "agents"
+website = "https://somacad.app"
+open_source = true
+repository = "https://github.com/Kai-Jungsthoefel/SOMA"
+added = 2026-12-10

@@ -1,0 +1,7 @@
+name = "Floe Agent"
+description = "An iPad-first iOS AI Agent optimized for iOS and iPadOS: native iPhone support, on-device Linux, code execution, BYOK models, Notes, Office, Canvas and native on-device 3D/CAD editing. Android has a separate feature set and an independent APK."
+category = "other"
+website = "https://www.floe-agent.com"
+open_source = true
+repository = "https://github.com/JiangNanGenius/floe-agent"
+added = 2026-12-10

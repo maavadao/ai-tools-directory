@@ -1,0 +1,7 @@
+name = "marketplace"
+description = "Explore AI skills with public audit status, exact findings, and signed installation manifests for Claude, Codex & Claude Code."
+category = "other"
+website = "https://skillstore.io"
+open_source = true
+repository = "https://github.com/aiskillstore/marketplace"
+added = 2026-12-10

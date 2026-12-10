@@ -1,0 +1,7 @@
+name = "sketchy"
+description = "Interactive diagrams inside the chat. The AI decides what to draw, Sketchy decides where."
+category = "other"
+website = "https://sketchy.davidkubus.dev"
+open_source = true
+repository = "https://github.com/ddkbs/sketchy"
+added = 2026-12-10

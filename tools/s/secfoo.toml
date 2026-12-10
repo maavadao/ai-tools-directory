@@ -1,0 +1,7 @@
+name = "secfoo"
+description = "Secfoo runs security architecture review, threat modeling, SAST, SCA, secret scanning and more through the coding agent you already use (Claude Code, Cursor, Codex, Copilot, Gemini CLI and more) or secfoo's built-in agent with your own LLM API key (OpenAI, Anthropic or Google), with CI gates, SARIF…"
+category = "other"
+website = "https://secfoo.com"
+open_source = true
+repository = "https://github.com/secfoo-com/secfoo"
+added = 2026-12-10

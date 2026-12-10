@@ -1,0 +1,7 @@
+name = "Life K-Line 命运K线"
+description = "填写生辰免费生成人生K线报告：日主用神、大运流年窗口、事业财运情感可执行下一步。结构参考，不恐吓，可验证。"
+category = "data"
+website = "https://www.life-kline.com"
+open_source = true
+repository = "https://github.com/miounet11/life-kline"
+added = 2026-12-10

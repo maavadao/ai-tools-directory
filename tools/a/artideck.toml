@@ -1,0 +1,7 @@
+name = "Artideck"
+description = "Interactive artifacts for coding agents: artboards, docs, whiteboards, decks, HTML benches, reports, verify runs, and storyboards written as plain files. Comment right on the page and share with Artideck Cloud."
+category = "other"
+website = "https://artideck.dev"
+open_source = true
+repository = "https://github.com/Innei/ryugi"
+added = 2026-12-10

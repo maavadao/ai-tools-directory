@@ -264,6 +264,10 @@
 "checked": "2026-11-22",
 "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SocialShare_gradient.max-1440x810.jpg"
 },
+"blurt-agent": {
+"checked": "2026-12-10",
+"image": "https://blurt.work/assets/og.png?v=1.2.3-3"
+},
 "boardui": {
 "checked": "2026-12-03",
 "image": "https://www.boardui.com/og_image.png",

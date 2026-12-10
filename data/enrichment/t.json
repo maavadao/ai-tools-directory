@@ -575,6 +575,14 @@
 "url": "https://trigger.dev/pricing"
 }
 },
+"trina-ax": {
+"checked": "2026-12-10",
+"image": "https://ax.trina.app/og-v2.png",
+"pricing": {
+"free": true,
+"url": "https://ax.trina.app/pricing"
+}
+},
 "trinity": {
 "checked": "2026-12-04",
 "image": "https://www.ability.ai/og-image.png"
@@ -614,6 +622,10 @@
 "tty7": {
 "checked": "2026-11-30",
 "image": "https://tty7.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=tty7&description=A+terminal+workbench%3A+persistent+sessions%2C+remote+work%2C+agents.&theme=3259c315bfc82e5a8561ed6a&signature=84db663c2b6ddebe62968233277dfc82e113d74a274a2289e78699b6d9add4ca"
+},
+"tucano": {
+"checked": "2026-12-10",
+"image": "https://tucano.sh/assets/brand/og.png"
 },
 "tuios": {
 "checked": "2026-11-25",
