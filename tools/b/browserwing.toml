@@ -1,0 +1,7 @@
+name = "browserwing"
+description = "BrowserWing turns your browser actions into MCP commands Or Claude Skill, allowing AI agents to control browsers efficiently and reliably. Say goodbye to slow, token-heavy LLM interactions — let agents call commands directly for faster automation. Perfect for AI-driven tasks…"
+category = "chatbots"
+website = "https://www.browserwing.com"
+open_source = true
+repository = "https://github.com/browserwing/browserwing"
+added = 2026-12-11

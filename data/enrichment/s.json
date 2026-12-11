@@ -245,8 +245,8 @@
 }
 },
 "server": {
-"checked": "2026-11-11",
-"image": "https://buggregator.dev/buggregator.png"
+"checked": "2026-12-11",
+"image": "https://buggregator.dev/og/home.jpg"
 },
 "seth-hobson": {
 "checked": "2026-11-23",
@@ -895,7 +895,7 @@
 "checked": "2026-12-03"
 },
 "suparagent": {
-"checked": "2026-11-11",
+"checked": "2026-12-11",
 "image": "https://suparagent.ai/social-card.png"
 },
 "supavec": {
