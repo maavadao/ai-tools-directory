@@ -1,0 +1,7 @@
+name = "genal-chat"
+description = "阿童木聊天室 nestjs+vue全栈聊天室 前后端分离 typescript一把梭"
+category = "chatbots"
+website = "https://www.genal.fun"
+open_source = true
+repository = "https://github.com/genalhuang/genal-chat"
+added = 2026-12-12
