@@ -1,0 +1,7 @@
+name = "claude-remotion-skill"
+description = "Welcome back to Instagram. Sign in to check out what your friends, family & interests have been capturing & sharing around the world."
+category = "other"
+website = "https://www.instagram.com"
+open_source = true
+repository = "https://github.com/haidrrrry/claude-remotion-skill"
+added = 2026-12-13
