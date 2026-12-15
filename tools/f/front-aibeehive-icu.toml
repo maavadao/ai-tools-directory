@@ -1,0 +1,7 @@
+name = "没有找到站点"
+description = "AI 蜂巢，基于 Java 使用 Spring Boot 3 和 JDK 17，支持的功能有 ChatGPT、OpenAi Image、Midjourney、NewBing、文心一言等等"
+category = "chatbots"
+website = "https://front.aibeehive.icu"
+open_source = true
+repository = "https://github.com/hncboy/ai-beehive"
+added = 2026-12-15
