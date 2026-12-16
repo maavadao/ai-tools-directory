@@ -198,11 +198,11 @@
 "image": "https://lpwcreate.space/images/og-image.jpg"
 },
 "agent-hud": {
-"checked": "2026-11-16",
+"checked": "2026-12-16",
 "image": "https://agenthud.app/assets/og-cover.png",
 "pricing": {
 "currency": "USD",
-"from": 2.99,
+"from": 9.99,
 "url": "https://agenthud.app/"
 }
 },
@@ -948,7 +948,7 @@
 }
 },
 "ampixa-labs": {
-"checked": "2026-11-16",
+"checked": "2026-12-16",
 "image": "https://ampixa.com/assets/og-card.png?v=20260924"
 },
 "amux": {
