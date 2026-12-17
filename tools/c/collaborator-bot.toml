@@ -1,0 +1,7 @@
+name = "Collab"
+description = "Create interactive artifacts with your agents, build together on a shared canvas, and fork public work to make it your own."
+category = "coding"
+website = "https://studio.collab.hot"
+open_source = true
+repository = "https://github.com/collabs-inc/collab-public"
+added = 2026-12-17
