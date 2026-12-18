@@ -1,0 +1,7 @@
+name = "ivg-research.xyz is for sale"
+description = "[NeurIPS 2021] [T-PAMI] Global Filter Networks for Image Classification"
+category = "other"
+website = "https://gfnet.ivg-research.xyz"
+open_source = true
+repository = "https://github.com/raoyongming/GFNet"
+added = 2026-12-18

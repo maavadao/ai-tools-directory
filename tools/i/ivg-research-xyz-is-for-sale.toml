@@ -1,0 +1,7 @@
+name = "ivg-research.xyz is for sale"
+description = "[NeurIPS 2021] [T-PAMI] DynamicViT: Efficient Vision Transformers with Dynamic Token Sparsification"
+category = "other"
+website = "https://dynamicvit.ivg-research.xyz"
+open_source = true
+repository = "https://github.com/raoyongming/DynamicViT"
+added = 2026-12-18

@@ -388,11 +388,12 @@
 }
 },
 "pireel": {
-"checked": "2026-11-18",
+"checked": "2026-12-18",
 "image": "https://pireel.com/landing/demos/creator-studio.jpg",
 "pricing": {
 "currency": "USD",
-"from": 17.0,
+"free": true,
+"from": 8.33,
 "url": "https://pireel.com/en/pricing"
 }
 },
