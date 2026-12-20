@@ -120,8 +120,13 @@
 }
 },
 "launch-videos": {
-"checked": "2026-11-20",
-"image": "https://launchvideos.app/og-image.png"
+"checked": "2026-12-20",
+"image": "https://launchvideos.app/og-image.png",
+"pricing": {
+"currency": "USD",
+"from": 29.0,
+"url": "https://launchvideos.app"
+}
 },
 "lavague": {
 "checked": "2026-11-25",
