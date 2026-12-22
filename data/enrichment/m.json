@@ -98,14 +98,14 @@
 "image": "https://magicv.art/web-shot.png"
 },
 "magiclearn": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "magicrew": {
 "checked": "2026-11-26",
 "image": "https://www.magicrew.ai/web/og-image.png"
 },
 "magicschool": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.prod.website-files.com/645187265d5e5e386be40629/69ceae79868b0ed8e9c46587_Open_Graph_HOME_APR2.jpg",
 "pricing": {
 "currency": "USD",
@@ -145,7 +145,7 @@
 "checked": "2026-11-27"
 },
 "make": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.prod.website-files.com/6a294495bc84130c6dd0c4fd/6a706624f7fdfc3470419256_og-img.png",
 "pricing": {
 "free": true,
@@ -164,8 +164,8 @@
 "checked": "2026-11-24"
 },
 "manifold": {
-"checked": "2026-11-22",
-"image": "https://www.manifoldmcp.com/og.png?v=3",
+"checked": "2026-12-22",
+"image": "https://www.manifoldmcp.com/og.png?v=2",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -196,7 +196,7 @@
 "checked": "2026-11-24"
 },
 "marker": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.datalab.to/og-default.png",
 "pricing": {
 "currency": "USD",
@@ -206,7 +206,7 @@
 }
 },
 "marketingskills": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://marketing-skills.com/opengraph-image?6e4253b89031208a"
 },
 "marketplace": {
@@ -274,11 +274,11 @@
 "image": "https://mau.bot/favicon.png"
 },
 "mausbot": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://mausbot.com/opengraph-image?78aec392592697f3",
 "pricing": {
 "currency": "USD",
-"from": 10.0,
+"from": 12.0,
 "trial": true,
 "url": "https://mausbot.com/pricing"
 }
@@ -313,7 +313,7 @@
 "checked": "2026-12-04"
 },
 "mcp-for-blender": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.mcp-for-blender.com/favicons/android-chrome-512x512.png"
 },
 "mcp-framework": {
@@ -394,7 +394,7 @@
 "image": "https://medipixel.io/images/og-image.png"
 },
 "medusa": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://assets.medusajs.com/cdn-cgi/image/width=1200,quality=90,format=auto,fit=contain/uploads/2024/08/social-media-graphics-2024-meta-image-nps9tuy6.webp",
 "pricing": {
 "currency": "USD",
@@ -404,7 +404,7 @@
 }
 },
 "meetily": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://meetily.ai/og-image.png",
 "pricing": {
 "currency": "USD",
@@ -422,7 +422,7 @@
 "image": "https://www.meigen.ai/og.jpg"
 },
 "meilisearch": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.meilisearch.com/og-image.png",
 "pricing": {
 "currency": "USD",
@@ -440,12 +440,12 @@
 "image": "https://mellea.ai/images/mellea-logo.svg"
 },
 "mem": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://mem.ai/assets/seo/mem-open-graph-card.png"
 },
 "mem0": {
-"checked": "2026-11-22",
-"image": "https://framerusercontent.com/assets/m2fO4objP393CDqaWh7P97R9S5w.png"
+"checked": "2026-12-22",
+"image": "https://framerusercontent.com/assets/SA6k0ySXJfaEAN8wOQGHz3eQI.png"
 },
 "memanto-by-moorcheh": {
 "checked": "2026-11-28",
@@ -520,12 +520,12 @@
 "image": "https://menlo.ai/images/brand/og-image.png"
 },
 "mentionbird": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.prod.website-files.com/6a112cb0b0f19744b4d4cdc7/6a6c6a565781839765a931fd_MentionBird-OG%20Image.png",
 "pricing": {
 "currency": "USD",
 "free": true,
-"from": 49.0,
+"from": 17.0,
 "trial": true,
 "url": "https://www.mentionbird.ai/pricing"
 }
@@ -549,7 +549,7 @@
 }
 },
 "meta-ai-research": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://research.meta.ai/articles/introducing-muse-wonder/social/muse-wonder-social-v1.webp"
 },
 "meta-model-api": {
@@ -561,12 +561,10 @@
 "image": "https://tuulos.github.io/mf-site/images/og-metaflow.png"
 },
 "metagpt": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://atoms-cos.metadl.com/cms_medias/logo_only_blue_d7ad9c419a.png",
 "pricing": {
-"currency": "USD",
 "free": true,
-"from": 20.0,
 "url": "https://atoms.dev/pricing"
 }
 },
@@ -582,7 +580,7 @@
 "checked": "2026-11-30"
 },
 "metaview": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.metaview.ai/_next/static/immutable/media/og-image-social-1200x630.3-id2nmakfwf4.jpg",
 "pricing": {
 "currency": "USD",
@@ -619,20 +617,20 @@
 "checked": "2026-11-29"
 },
 "microsoft-copilot": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://res.cdn.office.net/officehub/images/content/images/unauth-copilotcom/og-image-4986dc5dbb.png",
 "pricing": {
 "currency": "USD",
 "from": 18.0,
 "trial": true,
-"url": "https://www.microsoft.com/en-us/copilot/pricing/business?ocid=cmm2nvxwm2c?ocid=cmm2nvxwm2c"
+"url": "https://www.microsoft.com/en-us/copilot/pricing/business?ocid=cmm2nvxwm2c"
 }
 },
 "microsoft-responsible-ai": {
 "checked": "2026-11-29"
 },
 "midjourney": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "midjourney-proxy-admin": {
 "checked": "2026-12-03"
@@ -667,15 +665,17 @@
 "image": "https://mindos.you/img/social-card.png"
 },
 "mindshub-by-mindsdb": {
-"checked": "2026-11-22",
-"image": "https://mindshub.ai/og/og-home-products.png",
+"checked": "2026-12-22",
+"image": "https://mindshub.ai/og/og-home-frontier.png",
 "pricing": {
+"currency": "USD",
 "free": true,
+"from": 7.5,
 "url": "https://mindshub.ai/pricing"
 }
 },
 "mineru": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://webpub.shlab.tech/MinerU/static/image/mineru-logo.svg"
 },
 "mingai-fun": {
@@ -689,8 +689,8 @@
 "image": "https://filecdn.minimax.chat/public/58eca777-e31f-448a-9823-e2220e49b426.png"
 },
 "minimi-2-0": {
-"checked": "2026-11-22",
-"image": "https://framerusercontent.com/assets/esuQQkgTJNGnc178g5za47ioDsA.png"
+"checked": "2026-12-22",
+"image": "https://framerusercontent.com/assets/G0ftjokOawDnSzGSJvZ43KNMpUk.jpg"
 },
 "minisearch": {
 "checked": "2026-12-04"
@@ -723,7 +723,7 @@
 "image": "https://misakanet.org/assets/og-card.jpg"
 },
 "miso-com": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://miso.com/assets/link-card-v4.jpg"
 },
 "mission-control": {
@@ -731,7 +731,7 @@
 "image": "https://mc.builderz.dev/og.png"
 },
 "mistral": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
 "pricing": {
 "currency": "USD",
@@ -995,7 +995,7 @@
 "image": "https://www.himovo.com/image.png"
 },
 "movo-ai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://movoai.pro/media/images/brand/movo-ai-social-preview.png"
 },
 "mpocash": {
@@ -1021,8 +1021,13 @@
 "checked": "2026-11-23"
 },
 "multica": {
-"checked": "2026-11-22",
-"image": "https://www.multica.ai/opengraph-image.png"
+"checked": "2026-12-22",
+"image": "https://www.multica.ai/opengraph-image.png",
+"pricing": {
+"free": true,
+"trial": true,
+"url": "https://multica.ai/pricing"
+}
 },
 "munder-difflin": {
 "checked": "2026-11-24",
@@ -1034,19 +1039,28 @@
 }
 },
 "murf": {
-"checked": "2026-11-22",
-"image": "https://cdn.prod.website-files.com/66b3765153a8a0c399c70981/670584e2dab709883eed3793_Home.webp"
+"checked": "2026-12-22",
+"image": "https://murf.ai/public-assets/website/out/avg-software-og.1280w.jpg",
+"pricing": {
+"free": true,
+"trial": true,
+"url": "https://murf.ai/pricing"
+}
 },
 "muse-gadgets": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://gadgets.muse.ai/gadgets/og/social.png"
 },
 "mycoder-ai": {
 "checked": "2026-12-04"
 },
 "mylens": {
-"checked": "2026-11-22",
-"image": "https://mylens.ai/opengraph-image"
+"checked": "2026-12-22",
+"image": "https://mylens.ai/opengraph-image",
+"pricing": {
+"free": true,
+"url": "https://mylens.ai/pricing"
+}
 },
 "myosuite": {
 "checked": "2026-11-30",

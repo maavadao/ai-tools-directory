@@ -22,7 +22,7 @@
 }
 },
 "jan": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://jan.ai/assets/images/general/og-image.png"
 },
 "jaredrhod-com": {
@@ -33,7 +33,7 @@
 "checked": "2026-11-27"
 },
 "jasper": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.prod.website-files.com/6807ee8d73c233fb82842313/6846454bda26628fcf51d54c_9650916b48ce089735bcc21cc8e43f2f_OpenGraph%20-%20Home.png",
 "pricing": {
 "currency": "USD",
@@ -114,8 +114,14 @@
 "image": "https://jobsync.ca/images/jobsync-dashboard.png"
 },
 "jockey-by-twelvelabs": {
-"checked": "2026-11-22",
-"image": "https://framerusercontent.com/images/HCQkFF3Rw3hgP3u68YqGAP4s.webp"
+"checked": "2026-12-22",
+"image": "https://website-assets.twelvelabs.io/51e4d723c9cdd5c4/og-thumbnail.png",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 29.0,
+"url": "https://www.twelvelabs.io/pricing"
+}
 },
 "joinly-ai": {
 "checked": "2026-12-04",
@@ -165,7 +171,7 @@
 "checked": "2026-12-03"
 },
 "julius-ai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://julius.ai/opengraph-image.png",
 "pricing": {
 "currency": "USD",

@@ -24,7 +24,7 @@
 "checked": "2026-11-25"
 },
 "canva": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "capa": {
 "checked": "2026-12-03",
@@ -42,7 +42,7 @@
 }
 },
 "career-ops": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://career-ops.org/opengraph-image-czrkkh.jpg?opengraph-image.1tjhx6k9jjwvg.jpg"
 },
 "carefree-creator": {
@@ -69,7 +69,7 @@
 }
 },
 "casetext": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.thomsonreuters.com/content/dam/ue/en-us/images/product-images/248901.png.transform/rect-768/q90/image.png"
 },
 "catalyst": {
@@ -113,7 +113,7 @@
 "image": "https://ccsafetynet.com/assets/social-card-v3.jpg"
 },
 "cc-switch": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://ccswitch.io/og-image.png?v=2"
 },
 "cccc": {
@@ -139,8 +139,8 @@
 "checked": "2026-12-01"
 },
 "cekura-bench": {
-"checked": "2026-11-22",
-"image": "https://benchmarks.cekura.ai/opengraph-image?1952e71daf02b7bc"
+"checked": "2026-12-22",
+"image": "https://benchmarks.cekura.ai/opengraph-image?c9fb7faecba94ed4"
 },
 "centralmind": {
 "checked": "2026-12-04"
@@ -168,7 +168,7 @@
 "image": "https://yuanchaofa.com/img/icon.webp"
 },
 "character-ai": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "chat-aimakex-com": {
 "checked": "2026-11-24"
@@ -217,7 +217,7 @@
 }
 },
 "chatbox-ai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://download.chatboxai.app/static/twitter-card.png",
 "pricing": {
 "currency": "USD",
@@ -230,10 +230,12 @@
 "checked": "2026-12-01"
 },
 "chatgpt": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.openai.com/chatgpt/share-og.png",
 "pricing": {
+"currency": "USD",
 "free": true,
+"from": 8.0,
 "url": "https://chatgpt.com/pricing/"
 }
 },
@@ -260,7 +262,7 @@
 "image": "https://chatterboxtts.com/og-image.jpg"
 },
 "chattts-by-2noise": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "chatui": {
 "checked": "2026-11-26"
@@ -275,8 +277,8 @@
 "checked": "2026-12-03"
 },
 "cherry-studio": {
-"checked": "2026-11-22",
-"image": "https://cherryai.com/assets/images/social-card.jpg"
+"checked": "2026-12-22",
+"image": "https://cherryai.com/images/social-card.png"
 },
 "cheshire-cat-ai": {
 "checked": "2026-11-27",
@@ -346,10 +348,10 @@
 "image": "https://classifaiplugin.com/wp-content/uploads/2026/04/classifai-expand-text-1024x768.webp"
 },
 "claude": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "claude-api": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://assets.claude.com/cbd2591e5af9bc49b1d7557d997cb73d4d85b068.jpg?w=1200&h=630&fit=crop",
 "pricing": {
 "currency": "USD",
@@ -365,7 +367,7 @@
 "checked": "2026-12-04"
 },
 "claude-code-router": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://ccrdesk.top/logo.png"
 },
 "claude-code-settings": {
@@ -377,7 +379,7 @@
 "image": "https://claude-skills.bt199.com/social-preview.png"
 },
 "claude-code-templates": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.aitmpl.com/og/site.png"
 },
 "claude-code-ultimate-guide": {
@@ -393,7 +395,7 @@
 "image": "https://pulkit.page/og/home/card.png"
 },
 "claude-duet": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
 "pricing": {
 "currency": "USD",
@@ -403,7 +405,7 @@
 }
 },
 "claude-mem": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cmem.ai/og/home.png?v=home-ai-memory-2026-11-18",
 "pricing": {
 "currency": "USD",
@@ -492,7 +494,7 @@
 "image": "https://claw.qt.cool/static/img/logo-128.png"
 },
 "clawskills-sh": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://clawskills.sh/api/og/default"
 },
 "clawsweeper": {
@@ -504,12 +506,12 @@
 "image": "https://claw-x.com/og-image.png"
 },
 "clay": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3ab15061812432ead96f56_Clay_Homepage_og-image%201000.png",
 "pricing": {
 "currency": "USD",
 "free": true,
-"from": 54.0,
+"from": 50.0,
 "trial": true,
 "url": "https://www.clay.com/pricing"
 }
@@ -532,10 +534,10 @@
 "image": "https://entire.com/images/og/home.png?v=13"
 },
 "cli-anything-hub": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "clickhouse": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://clickhouse.com/_next/image?url=%2Fopengraph-image.jpg&w=1200&h=630&q=75",
 "pricing": {
 "trial": true,
@@ -543,7 +545,7 @@
 }
 },
 "clickup": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://clickup.com/assets/brand/clickup-meta.png",
 "pricing": {
 "currency": "USD",
@@ -553,15 +555,15 @@
 }
 },
 "cline": {
-"checked": "2026-11-22",
-"image": "https://cline.bot/cline_og_img.png"
+"checked": "2026-12-22",
+"image": "https://cline.bot/assets/images/announcement/cline-replit-social.jpg"
 },
 "clip-as-service-0-8-3-documentation": {
 "checked": "2026-11-24",
 "image": "https://clip-as-service.jina.ai/_static/banner.png"
 },
 "clipdrop": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://static.clipdrop.co/web/homepage/og-twitter-image.webp",
 "pricing": {
 "free": true,
@@ -573,7 +575,7 @@
 "checked": "2026-12-04"
 },
 "cloakbrowser": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cloakbrowser.dev/images/logo.png"
 },
 "clodds": {
@@ -631,8 +633,8 @@
 "checked": "2026-12-03"
 },
 "coda": {
-"checked": "2026-11-22",
-"image": "https://sanity-images.imgix.net/production/6b46953798756d87bc1ad579a32d2af427ba6d3d-1200x628.png?w=&auto=format%2Ccompress"
+"checked": "2026-12-22",
+"image": "https://cdn.sanity.io/images/2epdaewr/production/6b46953798756d87bc1ad579a32d2af427ba6d3d-1200x628.png"
 },
 "code-graph-rag": {
 "checked": "2026-11-26",
@@ -652,7 +654,7 @@
 "checked": "2026-11-28"
 },
 "code-review-graph": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://code-review-graph.com/og-image.png"
 },
 "code-with-beto": {
@@ -707,7 +709,7 @@
 }
 },
 "codewhale": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://codewhale.net/opengraph-image"
 },
 "codex": {
@@ -741,10 +743,11 @@
 "checked": "2026-11-24"
 },
 "cognee": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.cognee.ai/images/meta/cognee-social-card.png?v=20260926",
 "pricing": {
 "currency": "USD",
+"free": true,
 "from": 99.0,
 "url": "https://www.cognee.ai/pricing"
 }
@@ -772,7 +775,7 @@
 "image": "https://colliepwa.dev/link-card.png"
 },
 "colossal-ai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://colossalai.org/img/social-card.png"
 },
 "comflowyspace": {
@@ -785,7 +788,7 @@
 }
 },
 "comfyui": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://media.comfy.org/website/comfy.webp",
 "pricing": {
 "currency": "USD",
@@ -811,7 +814,7 @@
 "image": "https://patch.gg/link-preview.png"
 },
 "comma-ai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://comma.ai/og-comma-four.png"
 },
 "command-code": {
@@ -825,7 +828,7 @@
 }
 },
 "command-line": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://commandline.microsoft.com/wp-content/uploads/2026/05/command-line-intro-16x9-bigger-cursor-scaled.png"
 },
 "commonly": {
@@ -840,7 +843,7 @@
 "checked": "2026-11-28"
 },
 "composio-instant": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://composio.dev/og.png",
 "pricing": {
 "free": true,
@@ -879,7 +882,7 @@
 "image": "https://conor.fyi/og-image.png"
 },
 "consensus-ai-for-research": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://consensus.app/images/og-default.png"
 },
 "console": {
@@ -891,17 +894,16 @@
 }
 },
 "context-mode": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://contextmode.ai/og/pages/home.png",
 "pricing": {
 "currency": "USD",
-"free": true,
-"from": 20.0,
+"from": 500.0,
 "url": "https://contextmode.ai/pricing"
 }
 },
 "context7": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://context7.com/opengraph-image?55026abe8d14202e",
 "pricing": {
 "currency": "USD",
@@ -915,7 +917,7 @@
 "image": "https://contextgem.shcherbak.ai/github-social-preview.png"
 },
 "continue-acquired-by-cursor": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "continuous-eval": {
 "checked": "2026-12-04"
@@ -944,7 +946,7 @@
 "image": "https://copilotforxcode.intii.com/banner.png"
 },
 "copilotkit": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.copilotkit.ai/images/og/generic.webp",
 "pricing": {
 "currency": "USD",
@@ -956,7 +958,7 @@
 "checked": "2026-12-03"
 },
 "copy-ai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.prod.website-files.com/628288c5cd3e8411b90a36a4/67111b6951504ebf1467be96_6708d064807b31c351b41284_share-og-image%20(1)-min.png",
 "pricing": {
 "currency": "USD",
@@ -1032,7 +1034,7 @@
 "checked": "2026-12-03"
 },
 "cowagent": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cowagent.ai/logo/cow-logo.png"
 },
 "cowork-os": {
@@ -1060,7 +1062,7 @@
 }
 },
 "crawl4ai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://crawl4ai.com/assets/og-image.7155acbc.png",
 "pricing": {
 "currency": "USD",
@@ -1080,7 +1082,7 @@
 "image": "https://raw.githubusercontent.com/creativetimofficial/public-assets/refs/heads/master/creative-tim/app-builder-ct-thumb.jpg"
 },
 "crewai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://images.ctfassets.net/rmv9a2eqdsyw/26ld4zbjbNkeg6KGxkyLXE/7d686ce386ed7eb61f3d0f1d3709949c/og-image__2_.png"
 },
 "crewclaw": {
@@ -1142,7 +1144,7 @@
 "checked": "2026-12-03"
 },
 "cua-spaces": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cua.ai/_spaces/img/og/spaces-card-2026-11b.jpg",
 "pricing": {
 "currency": "USD",
@@ -1178,7 +1180,7 @@
 "image": "https://www.cubestudio.vip/og-default.png"
 },
 "cuey": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cuey.io/og-image.png",
 "pricing": {
 "free": true,
@@ -1197,12 +1199,12 @@
 "image": "https://panejs.com/logo-og.jpg"
 },
 "cursor": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png",
 "pricing": {
 "currency": "USD",
 "from": 8.0,
-"url": "https://cursor.com/pricing"
+"url": "https://grok.com/pricing"
 }
 },
 "custom-diffusion": {

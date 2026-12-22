@@ -1,6 +1,6 @@
 {
 "n8n": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://n8niostorageaccount.blob.core.windows.net/n8nio-strapi-blobs-prod/assets/og_image_website_3_afd66761a9.png",
 "pricing": {
 "trial": true,
@@ -68,7 +68,7 @@
 "image": "https://nanobrowser.ai/og.jpg"
 },
 "nanoclaw": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://nanoclaw.dev/social-preview.jpg"
 },
 "nanocode": {
@@ -116,14 +116,14 @@
 "checked": "2026-12-01"
 },
 "nautilustrader": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://nautilustrader.io/blog/preview.jpg"
 },
 "nav2-navigation-system": {
 "checked": "2026-11-26"
 },
 "navige": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "navop": {
 "checked": "2026-11-29",
@@ -134,8 +134,8 @@
 "image": "https://neuroconscious.link/opengraph-image?632ad9663bdf9f53"
 },
 "needle": {
-"checked": "2026-11-22",
-"image": "https://needle.app/images/og/landing-hero-og.png",
+"checked": "2026-12-22",
+"image": "https://needle.app/api/og?variant=hero",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -187,14 +187,14 @@
 "image": "https://media.netcall.com/uploads/2023/10/28124058/KeepInnovating_Bulb_1920x900-jpg.webp"
 },
 "netdata": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.netdata.cloud/img/og-image.png"
 },
 "netket": {
 "checked": "2026-12-04"
 },
 "netron": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "neuralnote": {
 "checked": "2026-11-27",
@@ -223,7 +223,7 @@
 "image": "https://www.neverclick.com/opengraph-image"
 },
 "new-api": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.newapi.ai/social-image"
 },
 "newsjack-sh": {
@@ -231,7 +231,7 @@
 "image": "https://newsjack.sh/newsjack-og-image.png"
 },
 "next-ai-draw-io": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://next-ai-drawio.jiang.jp/architecture.png"
 },
 "next-js-gemini-chatbot": {
@@ -239,7 +239,7 @@
 "image": "https://gemini.vercel.ai/opengraph-image-12cog0.png?8190afebf6a79ae8"
 },
 "nextchat": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "nextcrm": {
 "checked": "2026-12-04",
@@ -267,8 +267,8 @@
 "checked": "2026-11-29"
 },
 "ngram": {
-"checked": "2026-11-22",
-"image": "https://www.ngram.com/opengraph-image?c897a3e3961dea68",
+"checked": "2026-12-22",
+"image": "https://www.ngram.com/opengraph-image?f86a37ec9de6fb26",
 "pricing": {
 "free": true,
 "url": "https://www.ngram.com/pricing"
@@ -283,7 +283,7 @@
 "image": "https://nitric.io/images/og/og_image.png"
 },
 "nitrostack": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://nitrostack.ai/og-image.png",
 "pricing": {
 "free": true,
@@ -316,7 +316,7 @@
 "checked": "2026-11-23"
 },
 "noan": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.getnoan.com/assets/og-default.png",
 "pricing": {
 "currency": "USD",
@@ -371,7 +371,7 @@
 "image": "https://nomiaqm.com/assets/social-preview-zh.jpg"
 },
 "nomic": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.nomic.ai/og/index.png?title=Nomic+does+the+design+and+engineering+work%2C+and+checks+it.&eyebrow=Nomic+does+it&description=Drawings%2C+DWG+files%2C+schedules%2C+reports%2C+and+reviews%2C+produced+from+your+project+files.&v=1",
 "pricing": {
 "currency": "USD",
@@ -428,8 +428,8 @@
 }
 },
 "notion": {
-"checked": "2026-11-22",
-"image": "https://www.notion.com/front-static/meta/teams-and-agents.jpg",
+"checked": "2026-12-22",
+"image": "https://www.notion.com/front-static/meta/homepage-dollywood.jpg",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -458,10 +458,11 @@
 "image": "https://novel.sh/opengraph-image.png?73cb1c6d8589016e"
 },
 "novu": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.novu.co/social-previews/index.jpg",
 "pricing": {
 "currency": "USD",
+"free": true,
 "from": 30.0,
 "url": "https://www.novu.co/pricing/"
 }

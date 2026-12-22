@@ -1,0 +1,7 @@
+name = "Fiction.com is for sale"
+description = "One word. One owner."
+category = "agents"
+website = "https://www.fiction.com"
+open_source = true
+repository = "https://github.com/fictionco/fiction"
+added = 2026-12-22

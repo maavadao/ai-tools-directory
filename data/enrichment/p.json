@@ -4,7 +4,7 @@
 "image": "https://paca-ai.org/assets/og-image.png"
 },
 "paddleocr": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "paddlepaddle": {
 "checked": "2026-11-25"
@@ -13,7 +13,7 @@
 "checked": "2026-11-27"
 },
 "pageindex": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://pageindex.ai/opengraph-image-12gd74?cf6c66bf412920d9"
 },
 "pagelines": {
@@ -21,8 +21,12 @@
 "image": "https://www.pagelines.com/og/index.png"
 },
 "pake": {
-"checked": "2026-11-22",
-"image": "https://pake.run/img/og.png?v=8bd005e6d311"
+"checked": "2026-12-22",
+"image": "https://pake.run/img/og.png?v=599fa43e857b",
+"pricing": {
+"trial": true,
+"url": "https://pake.run/"
+}
 },
 "pal-program-aided-language-models": {
 "checked": "2026-12-04"
@@ -32,13 +36,11 @@
 "image": "https://www.palmier.io/palmier.png"
 },
 "pancake": {
-"checked": "2026-11-22",
-"image": "https://pancake.ai/og-image-2026-11-12.png",
+"checked": "2026-12-22",
+"image": "https://pancake.ai/og-image-2026-12-17.png",
 "pricing": {
-"currency": "USD",
-"from": 39.0,
-"trial": true,
-"url": "https://pancake.ai/pricing"
+"free": true,
+"url": "https://pancake.ai/use-cases/bigger-plans"
 }
 },
 "pandaprobe": {
@@ -69,7 +71,7 @@
 "checked": "2026-12-01"
 },
 "paperclip": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://paperclip.ing/og-v4.jpg"
 },
 "paperdebugger": {
@@ -95,11 +97,10 @@
 "image": "https://papilot.ai/assets/social-preview.png"
 },
 "parakeetai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.parakeet-ai.com/og-image.png",
 "pricing": {
-"currency": "USD",
-"from": 49.99,
+"trial": true,
 "url": "https://www.parakeet-ai.com"
 }
 },
@@ -141,9 +142,12 @@
 "image": "https://passenger-ide.net/images/social-0f3dcdcb.png"
 },
 "paste": {
-"checked": "2026-11-22",
-"image": "https://pasteapp.io/opengraph-image.png?opengraph-image.25xi3iyy1tz8p.png",
+"checked": "2026-12-22",
+"image": "https://pasteapp.io/opengraph-image.png?d0061baf",
 "pricing": {
+"currency": "USD",
+"free": true,
+"from": 3.49,
 "trial": true,
 "url": "https://pasteapp.io/pricing"
 }
@@ -157,7 +161,7 @@
 "image": "https://pastemd.richqaq.cn/logo.png"
 },
 "pathway": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://pathway.com/_og/s/o_qhizs2.png"
 },
 "patter": {
@@ -176,7 +180,7 @@
 "image": "https://oxide.fyi/og.png"
 },
 "pdfmathtranslate": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "pearai": {
 "checked": "2026-12-03"
@@ -195,7 +199,7 @@
 "image": "https://penguin.ooo/og-cover.png"
 },
 "pentagi": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://pentagi.com/opengraph-image"
 },
 "pentest-ai": {
@@ -219,7 +223,7 @@
 }
 },
 "perplexity-ai": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "pest": {
 "checked": "2026-11-24",
@@ -236,7 +240,7 @@
 "checked": "2026-11-27"
 },
 "pexo": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://pexo.ai/og-image.png",
 "pricing": {
 "free": true,
@@ -278,7 +282,7 @@
 "image": "https://photonix.org/static/images/devices.jpg"
 },
 "photoprism": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://i.photoprism.app/prism?cover=64&style=centered+dark"
 },
 "photoshop-mcp": {
@@ -312,7 +316,7 @@
 "image": "https://pii-tools.com/wp-content/uploads/2021/05/PII-Tools_og-image.png"
 },
 "pika": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://pika.art/brand/opengraph.png",
 "pricing": {
 "currency": "USD",
@@ -329,7 +333,7 @@
 "checked": "2026-11-26"
 },
 "pinecone": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.pinecone.io/api/og/?title=Trusted+knowledge+for&highlight=AI+in+production&alignment=center",
 "pricing": {
 "currency": "USD",
@@ -410,7 +414,7 @@
 "image": "https://pixtuoid.dev/demos/hero-poster.png"
 },
 "pixverse-r2": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://world-media.pixverse.ai/realtime/r2-tab.png?x-oss-process=style/cover-webp"
 },
 "planning-with-files": {
@@ -466,7 +470,7 @@
 "checked": "2026-11-28"
 },
 "polylane": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://polylane.com/og.png",
 "pricing": {
 "currency": "USD",
@@ -479,7 +483,7 @@
 "checked": "2026-12-04"
 },
 "pomerado": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://pomerado.ai/opengraph-image.png?opengraph-image.44k_sk6asunuu.png",
 "pricing": {
 "currency": "USD",
@@ -488,7 +492,7 @@
 }
 },
 "ponytail": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://ponytail.dev/assets/v5/social-card.png"
 },
 "pooled": {
@@ -516,7 +520,7 @@
 "checked": "2026-11-25"
 },
 "posthog": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://posthog.com/images/og/default.png",
 "pricing": {
 "free": true,
@@ -524,7 +528,7 @@
 }
 },
 "postiz-app": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cms.postiz.com/wp-content/uploads/2024/06/OG-1-1024x538.png",
 "pricing": {
 "currency": "USD",
@@ -579,7 +583,7 @@
 "image": "https://www.prismor.dev/og-optimized.png?v=3"
 },
 "private-gpt": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://framerusercontent.com/assets/krxtn3RfwXQLTWNHwaYuWFI.png"
 },
 "pro-chat": {
@@ -606,10 +610,10 @@
 "checked": "2026-11-28"
 },
 "prompt-always200-com": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "prompt-engineering-guide": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "prompt-kit": {
 "checked": "2026-11-27",
@@ -656,7 +660,7 @@
 "image": "https://prompts.aiolaola.com/assets/og-cover.png"
 },
 "prompts-chat": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://prompts.chat/opengraph-image.png?opengraph-image.57ebefa7.png"
 },
 "promptulate": {

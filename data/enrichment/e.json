@@ -6,7 +6,7 @@
 "checked": "2026-12-01"
 },
 "ecc": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://ecc.tools/og.png?v=3f55054986bd",
 "pricing": {
 "free": true,
@@ -28,7 +28,7 @@
 "checked": "2026-12-04"
 },
 "eclatira": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "pricing": {
 "currency": "USD",
 "from": 79.0,
@@ -131,18 +131,17 @@
 "image": "https://eleven.chizi.app/og.png"
 },
 "elevenlabs": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://elevenlabs.io/cover.png",
 "pricing": {
 "currency": "USD",
-"free": true,
-"from": 99.0,
+"from": 6.0,
 "url": "https://elevenlabs.io/pricing"
 }
 },
 "elicit": {
-"checked": "2026-11-22",
-"image": "https://framerusercontent.com/images/s7irwYwOOfdSFu6EPduaB8EDsIg.png"
+"checked": "2026-12-22",
+"image": "https://framerusercontent.com/assets/s7irwYwOOfdSFu6EPduaB8EDsIg.png"
 },
 "eliza": {
 "checked": "2026-12-05"
@@ -294,8 +293,8 @@
 "image": "https://evotorch.ai/social_white.png"
 },
 "exa-3-0": {
-"checked": "2026-11-22",
-"image": "https://exa.imgix.net/og-image-v4.png/",
+"checked": "2026-12-22",
+"image": "https://exa.imgix.net/site/global/og.png?auto=compress&fm=jpg&q=85",
 "pricing": {
 "free": true,
 "url": "https://exa.ai/pricing"

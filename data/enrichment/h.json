@@ -84,7 +84,7 @@
 "image": "https://happyclaw.cc/og-image.png"
 },
 "harness-by-autonomous": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.autonomous.ai/production/ecm/260805/metadata.webp"
 },
 "harnessrouter": {
@@ -98,7 +98,7 @@
 }
 },
 "harvey": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.sanity.io/images/07s0r5r6/production/9a4b2e0eec438fb56057db128a11ade2c04c01cf-2400x1260.png?w=1200&h=630&fm=jpg&q=95&fit=crop"
 },
 "hash-for-developers": {
@@ -132,7 +132,7 @@
 }
 },
 "heal": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://heal.dev/opengraph-image?e0625de47d2d2e2b"
 },
 "heard": {
@@ -193,14 +193,14 @@
 "image": "https://hello-ai.anzz.site/assets/img/social-card.png"
 },
 "hello-python": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "help-wwkejishe-top": {
 "checked": "2026-11-27",
 "image": "https://help.wwkejishe.top/~gitbook/ogimage/I6clPtlLO9NyxODDcXcu"
 },
 "hemory": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.hemory.com/assets/og-image.png",
 "pricing": {
 "currency": "USD",
@@ -210,7 +210,7 @@
 }
 },
 "herdr": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://herdr.dev/assets/og-herdr.png"
 },
 "herdr-ui": {
@@ -218,15 +218,15 @@
 "image": "https://herdrui.dev/assets/rename-social.png?v=1"
 },
 "heretic": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "hermes": {
 "checked": "2026-11-23",
 "image": "https://get-hermes.ai/images/hermes-social.png"
 },
 "hermes-agent": {
-"checked": "2026-11-22",
-"image": "https://web-assets.nousresearch.com/marketing/cdaf3fce3d4878346a2c13ea03056aef20355843/assets/hermes-agent/og-image.png"
+"checked": "2026-12-22",
+"image": "https://web-assets.nousresearch.com/marketing/85481123a8635745ce7f0f02c7e3254fbeccfc29/assets/hermes-agent/og-image.png"
 },
 "hermes-atlas": {
 "checked": "2026-11-30",
@@ -251,7 +251,7 @@
 "checked": "2026-12-01"
 },
 "heygen": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.sanity.io/images/pdhqcmb1/production/e6fbae484791e59b8d30413bb33dda951fb1027c-1200x630.png?fit=max&fm=png",
 "pricing": {
 "currency": "USD",
@@ -294,11 +294,11 @@
 "image": "https://hippo-memory.com/og/home.png?v=d7b0d8d738"
 },
 "hireez": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://hireez.com/wp-content/uploads/2026/08/hireez-agent-native.jpg"
 },
 "hirekey": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://hirekey.io/wp-content/plugins/hirekey-brand-media/assets/home-20261029.png",
 "pricing": {
 "currency": "USD",
@@ -358,7 +358,7 @@
 "image": "https://holyclaude.coderluii.dev/og.png"
 },
 "home": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://madewithml.com/static/images/mlops.png"
 },
 "homeclaw": {
@@ -377,7 +377,7 @@
 "image": "https://honcho.dev/opengraph-image.png?bdb2d68407bc6230"
 },
 "hookest": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://hookest.com/og-image.png",
 "pricing": {
 "currency": "USD",
@@ -393,11 +393,11 @@
 "checked": "2026-12-01"
 },
 "https-dsc-gg": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://dsc.gg/static/img/banner.png"
 },
 "hubspot": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.hubspot.com/hubfs/assets/hubspot.com/homepage/hero-backgrounds-2025/HS_Full_Bleed_1.jpg"
 },
 "hue": {
@@ -409,7 +409,7 @@
 "image": "https://static.hugedomains.com/images/hdv3-img/og_hugedomains.png"
 },
 "hugging-face": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://huggingface.co/front/thumbnails/v2-2.png",
 "pricing": {
 "currency": "USD",
@@ -426,8 +426,8 @@
 }
 },
 "humalike": {
-"checked": "2026-11-22",
-"image": "https://humalike.ai/humalike-og.jpg?v=2"
+"checked": "2026-12-22",
+"image": "https://humalike.com/og-image.jpg"
 },
 "humanize-text": {
 "checked": "2026-11-27",
@@ -488,14 +488,8 @@
 "checked": "2026-12-03"
 },
 "hyperframes": {
-"checked": "2026-11-22",
-"image": "https://hyperframes.studio/og-studio-redesign-2026-10.png",
-"pricing": {
-"currency": "USD",
-"free": true,
-"from": 25.0,
-"url": "https://hyperframes.studio/pricing"
-}
+"checked": "2026-12-22",
+"image": "https://hyperframes.studio/og-home-2026-12-21.jpg"
 },
 "hyperresearch": {
 "checked": "2026-11-26",

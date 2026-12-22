@@ -28,7 +28,7 @@
 "image": "https://fairlearn.org/images/fairlearn-meta-image.jpg"
 },
 "faiss": {
-"checked": "2026-11-22"
+"checked": "2026-12-22"
 },
 "falkordb": {
 "checked": "2026-11-24",
@@ -91,7 +91,7 @@
 "checked": "2026-11-28"
 },
 "fastrouter-ai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://fastrouter.ai/opengraph-image",
 "pricing": {
 "currency": "USD",
@@ -116,11 +116,11 @@
 "image": "https://fenic.ai/opengraph-image?bfb707afcc4efb8b"
 },
 "ferndesk": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://ferndesk.com/assets/og-image-2026-10.png",
 "pricing": {
 "currency": "USD",
-"from": 10.0,
+"from": 75.0,
 "trial": true,
 "url": "https://ferndesk.com/pricing"
 }
@@ -140,6 +140,10 @@
 "checked": "2026-11-24",
 "image": "https://fff.dmtrkovalenko.dev/og-image.png"
 },
+"fiction-com-is-for-sale": {
+"checked": "2026-12-22",
+"image": "https://www.fiction.com/og.jpg"
+},
 "fiftyone-documentation": {
 "checked": "2026-11-24",
 "pricing": {
@@ -148,7 +152,7 @@
 }
 },
 "figma": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://cdn.sanity.io/images/599r6htc/regionalized/b08d37520f7d5ad8d6562975b5932dd2d9a862bb-1200x630.gif?w=1200&q=70&fit=max&auto=format",
 "pricing": {
 "currency": "USD",
@@ -177,8 +181,8 @@
 "image": "https://one.fim.ai/og-image-zh.png"
 },
 "finceptterminal": {
-"checked": "2026-11-22",
-"image": "https://fincept.in/capture.png"
+"checked": "2026-12-22",
+"image": "https://fincept.in/brand/card.png"
 },
 "fingpt": {
 "checked": "2026-11-23"
@@ -193,7 +197,7 @@
 }
 },
 "firecrawl": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://www.firecrawl.dev/og.png",
 "pricing": {
 "free": true,
@@ -201,7 +205,7 @@
 }
 },
 "fireflies-ai": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://fireflies.ai/thumbnail.png",
 "pricing": {
 "free": true,
@@ -236,12 +240,12 @@
 "image": "https://www.floe-agent.com/assets/home.jpg"
 },
 "floot-mcp": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://floot.com/_og/en?v=bad41be45c69fbbe",
 "pricing": {
 "currency": "USD",
 "free": true,
-"from": 25.0,
+"from": 5.0,
 "url": "https://floot.com/en/pricing"
 }
 },
@@ -301,7 +305,7 @@
 "image": "https://folkbench.com/share/site/image"
 },
 "folo": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://app.folo.is/og-image.png"
 },
 "foolbox": {
@@ -372,7 +376,7 @@
 "checked": "2026-12-01"
 },
 "freellmapi": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://freellmapi.co/assets/og/home.png",
 "pricing": {
 "free": true,
@@ -380,14 +384,14 @@
 }
 },
 "frigate-nvr": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://frigate.video/images/ui.jpg"
 },
 "front-aibeehive-icu": {
 "checked": "2026-12-15"
 },
 "front-end-checklist": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
 "image": "https://frontendchecklist.io/og-image.png"
 },
 "frontieragent": {
@@ -406,7 +410,8 @@
 "checked": "2026-12-08"
 },
 "fuse": {
-"checked": "2026-11-22",
+"checked": "2026-12-22",
+"image": "https://framerusercontent.com/images/ntgYdnDL7dWCOyXhOsjZKWls.png",
 "pricing": {
 "currency": "USD",
 "free": true,
