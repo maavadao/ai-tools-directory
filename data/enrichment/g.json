@@ -139,8 +139,8 @@
 "image": "https://gitagent.sh/og-banner-2.png"
 },
 "gitdiagram": {
-"checked": "2026-11-23",
-"image": "https://gitdiagram.com/opengraph-image.png?opengraph-image.174h-oeczhgif.png"
+"checked": "2026-12-23",
+"image": "https://gitdiagram.com/opengraph-image.png?opengraph-image.1m52val85ubg-.png"
 },
 "github-copilot": {
 "checked": "2026-12-22",
@@ -154,11 +154,11 @@
 }
 },
 "gitingest": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://gitingest.com/static/og-image.png"
 },
 "gitleaks": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "gitmcp": {
 "checked": "2026-11-24",
@@ -193,7 +193,7 @@
 }
 },
 "go-micro": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "gobot": {
 "checked": "2026-11-24"
@@ -293,7 +293,7 @@
 "checked": "2026-11-25"
 },
 "gpt-researcher": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://gptr.dev/og-image.png",
 "pricing": {
 "free": true,
@@ -396,7 +396,7 @@
 "image": "https://guild.xyz/landing/cta-banner.png"
 },
 "gun": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "gymnasium-documentation": {
 "checked": "2026-11-24",

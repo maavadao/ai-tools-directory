@@ -6,11 +6,11 @@
 "checked": "2026-12-10"
 },
 "facefusion": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://facefusion.io/images/facefusion.png"
 },
 "faceswap": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://faceswap.dev/wp-content/uploads/2019/09/Patreon_white-e1570062028296.jpg"
 },
 "failproof-ai": {
@@ -62,7 +62,7 @@
 "image": "https://tadata-a67d782f.mintlify.site/_mintlify/api/og/v2?division=Getting+Started&title=Welcome+to+FastAPI-MCP%21&description=Expose+your+FastAPI+endpoints+as+Model+Context+Protocol+%28MCP%29+tools%2C+with+Auth%21&theme=140fac79f1e966eeca6e5dfe&signature=b1655c6edcd0ec7690ca3002a81f7e594aeb4ad1c56584638574c9fbb7b6ad5a"
 },
 "fastbook": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://course.fast.ai/www/social.png"
 },
 "fastcrw": {
@@ -76,7 +76,7 @@
 }
 },
 "fastgpt": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://fastgpt.io/opengraph-image.png",
 "pricing": {
 "free": true,
@@ -84,7 +84,7 @@
 }
 },
 "fastmcp": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://gofastmcp.com/brand/og.png"
 },
 "fastml-foundation": {
@@ -166,7 +166,7 @@
 "image": "https://southleft.com/media/sl-logo.jpg"
 },
 "figma-context-mcp": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "files-sdk": {
 "checked": "2026-11-30",
@@ -185,7 +185,7 @@
 "image": "https://fincept.in/brand/card.png"
 },
 "fingpt": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "firebase-ios-sdk": {
 "checked": "2026-11-25",

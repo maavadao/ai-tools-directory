@@ -1,0 +1,7 @@
+name = "AimRT"
+description = "Aimrt site"
+category = "other"
+website = "https://aimrt.org"
+open_source = true
+repository = "https://github.com/AimRT/AimRT"
+added = 2026-12-23

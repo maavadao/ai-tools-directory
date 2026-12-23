@@ -35,7 +35,7 @@
 }
 },
 "iii": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://iii.dev/opengraph-image.png"
 },
 "ilias-ism": {
@@ -50,7 +50,7 @@
 "image": "https://imagej.github.io/media/icons/imagej2.png"
 },
 "img2threejs": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://img2threejs.io/og-cover.png"
 },
 "imgcook": {
@@ -122,7 +122,7 @@
 "checked": "2026-12-04"
 },
 "infisical": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://infisical.com/images/ogimage.png",
 "pricing": {
 "free": true,
@@ -131,7 +131,7 @@
 }
 },
 "influxdata": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "pricing": {
 "free": true,
 "trial": true,
@@ -186,7 +186,7 @@
 }
 },
 "instructor": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "integuru": {
 "checked": "2026-11-26",
@@ -278,7 +278,7 @@
 }
 },
 "invokeai-documentation": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://invoke.ai/coverimage.png"
 },
 "iot-dc3": {

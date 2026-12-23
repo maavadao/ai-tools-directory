@@ -1,13 +1,13 @@
 {
 "d2l-en": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "daft": {
 "checked": "2026-11-25",
 "image": "https://www.daft.ai/images/diagram.png"
 },
 "dagger": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "pricing": {
 "currency": "USD",
 "from": 20.0,
@@ -61,7 +61,7 @@
 "checked": "2026-11-27"
 },
 "dapr": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://dapr.io/images/dapr-og-default.png"
 },
 "darkmoon": {
@@ -75,12 +75,13 @@
 }
 },
 "dash": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://plotly.com/cms/img/45139d28-6d34-4168-9480-2c57ee3a81c8_plotly.png?auto=compress&fm=webp",
 "pricing": {
 "currency": "USD",
 "free": true,
-"from": 29.0,
+"from": 7.0,
+"trial": true,
 "url": "https://plotly.com/pricing/"
 }
 },
@@ -150,7 +151,7 @@
 "image": "https://dbhub.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=DBHub+%E2%80%94+Universal+database+MCP.+Minimal+context+overhead.&description=Connect+your+AI+assistant+to+PostgreSQL%2C+MySQL%2C+SQL+Server%2C+MariaDB%2C+Oracle%2C+ClickHouse%2C+and+SQLite+with+a+minimal%2C+token-efficient+MCP+server.&theme=d218cefc905ccb4de52d6f3d&signature=328ebcb3c1b03611791598f9a481a91eafa25bbd5c42207ca807a17d59892b79"
 },
 "dbx": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://dl.dbxio.com/assets/readme-hero-20260925.png"
 },
 "decepticon": {
@@ -217,7 +218,7 @@
 "image": "https://deepdrive.io/assets/img/cam-depth3.jpg"
 },
 "deepeval": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://deepeval.com/img/social_card.png"
 },
 "deepfates": {
@@ -409,7 +410,7 @@
 }
 },
 "diamantai-nir-diamant": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://diamant-ai.com/lovable-uploads/052de04b-d104-473b-9104-886cbee5716a.png"
 },
 "dictionariez": {
@@ -479,7 +480,7 @@
 "image": "https://grounded.tools/og-image.png"
 },
 "docsgpt": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://app.docsgpt.cloud/og_image.png"
 },
 "dograh": {
@@ -496,7 +497,7 @@
 }
 },
 "dolthub": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://www.dolthub.com/dolthub-preview.png"
 },
 "domain-details-page": {
@@ -523,7 +524,7 @@
 "image": "https://www.doriantodd.com/og/home.jpg"
 },
 "doris": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "dory": {
 "checked": "2026-11-29",
@@ -568,7 +569,7 @@
 "image": "https://droidline.dev/og/en.png"
 },
 "dsh-desktop": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://dshdesktop.com/assets/og-dsh-desktop-en-v1.png"
 },
 "dstack": {
@@ -612,11 +613,11 @@
 "checked": "2026-12-08"
 },
 "dvc": {
-"checked": "2026-11-23",
-"image": "https://dvc.org/wp-content/uploads/2026/09/Sandeep-Raveesh.webp"
+"checked": "2026-12-23",
+"image": "https://dvc.org/wp-content/uploads/2026/12/DVC-Social-Share.png"
 },
 "dyad": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://www.dyad.sh/opengraph-image"
 },
 "dynamiq": {

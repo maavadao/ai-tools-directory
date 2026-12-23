@@ -1,6 +1,6 @@
 {
 "cactus-compute": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://cactuscompute.com/opengraph-image?9df76a35fe8276e2"
 },
 "cadam": {
@@ -17,7 +17,7 @@
 }
 },
 "camel-ai": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://cdn.camel-ai.org/image/thumbnail.png"
 },
 "canopy-labs": {
@@ -60,7 +60,7 @@
 "image": "https://cdn.ploy.ai/85867475-b06b-4544-912d-701fb42e8c02/user/a567e070-ai-generated-1783581868108.png"
 },
 "casdoor": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "pricing": {
 "currency": "USD",
 "from": 6.67,
@@ -105,7 +105,7 @@
 "image": "https://www.cboard.io/images/serbia01.jpg"
 },
 "cc-haha": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://cchaha.ai/images/banner.png"
 },
 "cc-safety-net": {
@@ -195,7 +195,7 @@
 }
 },
 "chat2db": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://cdn.chat2db-ai.com/website/img/social.png",
 "pricing": {
 "free": true,
@@ -313,14 +313,8 @@
 "image": "https://ctsheehan.com/og.jpg"
 },
 "chroma": {
-"checked": "2026-11-23",
-"image": "https://www.trychroma.com/card.png",
-"pricing": {
-"currency": "USD",
-"free": true,
-"from": 250.0,
-"url": "https://www.trychroma.com/pricing"
-}
+"checked": "2026-12-23",
+"image": "https://www.trychroma.com/card.png"
 },
 "chunkhound": {
 "checked": "2026-11-30",
@@ -608,14 +602,8 @@
 }
 },
 "cmux": {
-"checked": "2026-11-23",
-"image": "https://cmux.com/opengraph-image",
-"pricing": {
-"currency": "USD",
-"free": true,
-"from": 15.0,
-"url": "https://cmux.com/pricing"
-}
+"checked": "2026-12-23",
+"image": "https://cmux.com/next/og.png"
 },
 "coai-dev": {
 "checked": "2026-11-24",
@@ -691,8 +679,8 @@
 "image": "https://www.codepilot.sh/screenshots/en/chat-window.webp"
 },
 "coder": {
-"checked": "2026-11-23",
-"image": "https://coder.com/_next/static/media/OpenGraph.f7fb2003.jpg",
+"checked": "2026-12-23",
+"image": "https://coder.com/og/home",
 "pricing": {
 "trial": true,
 "url": "https://coder.com/pricing"
@@ -720,8 +708,8 @@
 "image": "https://www.codexmonitor.app/assets/main.png"
 },
 "codexbar": {
-"checked": "2026-11-23",
-"image": "https://codexbar.app/social.png?v=b34db92095031795"
+"checked": "2026-12-23",
+"image": "https://codexbar.app/social.png?v=aad47b874a02a5e8"
 },
 "coding-sh": {
 "checked": "2026-12-10",
@@ -1072,7 +1060,7 @@
 }
 },
 "crawlee": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "createmvp": {
 "checked": "2026-12-01"
@@ -1163,7 +1151,7 @@
 }
 },
 "cube-dev": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://static.cube.dev/website-v2/og/og-cube-default.png",
 "pricing": {
 "currency": "USD",
@@ -1218,7 +1206,7 @@
 "checked": "2026-11-29"
 },
 "cvat-ai": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://cdn.prod.website-files.com/62bebfb83044de7f13ae257e/697b0dd523e73c838362875d_CVAT.webp",
 "pricing": {
 "free": true,

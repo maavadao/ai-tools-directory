@@ -7,7 +7,7 @@
 "image": "https://obot.ai/wp-content/uploads/2026/07/obot_aicontrolplane_01-1500x396-1.png"
 },
 "obscura": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "obsei": {
 "checked": "2026-11-30",
@@ -109,7 +109,7 @@
 "image": "https://ollaya.dev/static/og.png?v=d6d6b38f73"
 },
 "olmocr": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "omai": {
 "checked": "2026-11-28"
@@ -118,7 +118,7 @@
 "checked": "2026-11-24"
 },
 "omlx": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://omlx.ai/images/omlx_dashboard_light.png"
 },
 "omnia": {
@@ -206,7 +206,7 @@
 "image": "https://edit.chaxus.com/social/document-editor-v1.png"
 },
 "onlook": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://www.onlook.com/og/seal.jpg"
 },
 "only-cli": {
@@ -217,10 +217,10 @@
 "checked": "2026-11-25"
 },
 "onnx": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "onnx-runtime": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://i.ibb.co/0YBy62j/ORT-icon-for-light-bg.png"
 },
 "onnxstream": {
@@ -259,7 +259,7 @@
 "image": "https://opaline.evren.so/images/opaline-social.png"
 },
 "opcode": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://opcode.sh/opcode-og-image.jpg"
 },
 "open-agent-io": {
@@ -333,7 +333,7 @@
 "checked": "2026-12-04"
 },
 "open-saas": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://opensaas.sh/public-banner.webp"
 },
 "open-science-desktop": {
@@ -470,7 +470,7 @@
 "image": "https://openclaw.qt.cool/image/5.png"
 },
 "opencli": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "opencode": {
 "checked": "2026-12-22",
@@ -485,7 +485,7 @@
 "image": "https://opencode.micr.dev/og.jpg"
 },
 "opencodex": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://opencodex.me/og.png"
 },
 "opencompany": {
@@ -506,8 +506,13 @@
 "image": "https://opencrabs.com/public/og/home-v0.6.0.jpg"
 },
 "opencreator": {
-"checked": "2026-11-23",
-"image": "https://www.open-creator.ai/assets/opencreator-social.jpg"
+"checked": "2026-12-23",
+"image": "https://www.open-creator.ai/assets/opencreator-social.jpg",
+"pricing": {
+"currency": "USD",
+"from": 10.0,
+"url": "https://www.open-creator.ai/pricing?lang=en"
+}
 },
 "opencsg": {
 "checked": "2026-11-26"
@@ -538,7 +543,7 @@
 "image": "https://opendata.cam/img/seo.jpg"
 },
 "opendataloader-pdf": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://opendataloader.org/og-image.png"
 },
 "opendesign": {
@@ -559,7 +564,7 @@
 "image": "https://openecon.ai/static/img/product-preview.png"
 },
 "openfang": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "openflowkit": {
 "checked": "2026-12-03",
@@ -651,7 +656,7 @@
 "image": "https://openmeld.ai/brand/openmeld-social-1200x630.png"
 },
 "openmetadata": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://open-metadata.org/assets/favicon.png"
 },
 "openmind": {
@@ -677,14 +682,14 @@
 "image": "https://openmoss.ai/assets/img/og-image.png"
 },
 "openmythos": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/665643dd8c7ac752237b5cef_Discord-OG-1200x630.jpg"
 },
 "opennmt": {
 "checked": "2026-11-25"
 },
 "openobserve": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://openobserve.ai/o2-seo-image.png",
 "pricing": {
 "currency": "USD",
@@ -738,7 +743,7 @@
 "image": "https://www.openprice.cc/openprice-share.jpg"
 },
 "openpua": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://openpua.ai/assets/og-image.png"
 },
 "openqodex": {
@@ -758,14 +763,14 @@
 }
 },
 "opensandbox": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "openscience": {
 "checked": "2026-11-26",
 "image": "https://www.openscience.sh/og.jpg"
 },
 "openseo": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://openseo.so/social-card.jpg",
 "pricing": {
 "currency": "USD",
@@ -785,7 +790,7 @@
 }
 },
 "openship": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://openship.io/en/opengraph-image-1yhjss?411f19b8d7df6b70",
 "pricing": {
 "currency": "USD",
@@ -857,7 +862,7 @@
 "checked": "2026-11-28"
 },
 "openwork": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://openworklabs.com/openwork-social.png",
 "pricing": {
 "currency": "USD",
@@ -894,7 +899,7 @@
 "image": "https://optio.host/og-image.png"
 },
 "optuna": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://optuna.org/assets/img/optuna-logo.png"
 },
 "opus": {

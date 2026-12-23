@@ -32,8 +32,13 @@
 "checked": "2026-12-04"
 },
 "palmier-pro": {
-"checked": "2026-11-23",
-"image": "https://www.palmier.io/palmier.png"
+"checked": "2026-12-23",
+"image": "https://www.palmier.io/palmier.png",
+"pricing": {
+"currency": "USD",
+"from": 29.0,
+"url": "https://www.palmier.io/pricing"
+}
 },
 "pancake": {
 "checked": "2026-12-22",
@@ -53,7 +58,7 @@
 }
 },
 "pandasai": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "pandrator": {
 "checked": "2026-12-04",
@@ -116,7 +121,7 @@
 }
 },
 "parlant-io": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://www.parlant.io/logo/icons/og-image-streamlined-cx-top.jpg"
 },
 "partmode": {
@@ -134,7 +139,7 @@
 }
 },
 "paseo": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://paseo.sh/og-image.png"
 },
 "passenger": {
@@ -312,7 +317,7 @@
 "image": "https://ppiconsulting.dev/assets/img/posts/intro.jpg"
 },
 "pii-tools": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://pii-tools.com/wp-content/uploads/2021/05/PII-Tools_og-image.png"
 },
 "pika": {
@@ -362,7 +367,7 @@
 "checked": "2026-11-28"
 },
 "pipecat": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 },
 "pipelab": {
 "checked": "2026-12-01",
@@ -418,7 +423,7 @@
 "image": "https://world-media.pixverse.ai/realtime/r2-tab.png?x-oss-process=style/cover-webp"
 },
 "planning-with-files": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://gilded-laurel-c7nj.here.now/assets/context-recovery.jpg"
 },
 "plannotator": {
@@ -762,8 +767,8 @@
 "checked": "2026-11-27"
 },
 "pydantic-docs": {
-"checked": "2026-11-23",
-"image": "https://pydantic.dev/opengraph-image.jpg",
+"checked": "2026-12-23",
+"image": "https://pydantic.dev/opengraph-image.jpg?v=71f341659f",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -797,7 +802,7 @@
 "image": "https://weekly.pythoncat.top/og/home.png"
 },
 "python-telegram-bot": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://github.com/python-telegram-bot/logos/raw/master/logo/png/ptb-logo_2048.png"
 },
 "python-whatsapp-bot": {
@@ -805,14 +810,14 @@
 "image": "https://www.datalumina.com/og/default.jpg"
 },
 "pytorch": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://pytorch.org/wp-content/uploads/2025/01/pytorch_seo.png"
 },
 "pytorch-apachecn-org": {
 "checked": "2026-11-26"
 },
 "pytorch-deep-learning": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "image": "https://www.learnpytorch.io/assets/images/social/index.png"
 },
 "pytorch-ignite": {
@@ -824,6 +829,6 @@
 "image": "https://pytorchstepbystep.com/assets/img/vol0.png"
 },
 "pyvideotrans": {
-"checked": "2026-11-23"
+"checked": "2026-12-23"
 }
 }
