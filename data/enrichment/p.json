@@ -129,12 +129,11 @@
 "image": "https://partmode.com/og/page/cad-studio.png"
 },
 "pascal-editor": {
-"checked": "2026-11-24",
-"image": "https://pascal.app/og/home.jpg",
+"checked": "2026-12-24",
+"image": "https://www.pascal.app/og/editor.jpg",
 "pricing": {
 "currency": "USD",
-"free": true,
-"from": 89.0,
+"from": 10.0,
 "url": "https://www.pascal.app/"
 }
 },
@@ -231,11 +230,11 @@
 "checked": "2026-12-22"
 },
 "pest": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://pestphp.com/www/og.png?v=5"
 },
 "petals": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "peter-steinberger": {
 "checked": "2026-11-25",
@@ -427,7 +426,7 @@
 "image": "https://gilded-laurel-c7nj.here.now/assets/context-recovery.jpg"
 },
 "plannotator": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://plannotator.ai/assets/plannotator-generic-og-v1.jpg"
 },
 "plano": {
@@ -456,7 +455,7 @@
 }
 },
 "point-cloud-library": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "poki": {
 "checked": "2026-12-09",
@@ -551,11 +550,12 @@
 "image": "https://powercontext.oceanbase.io/og.png"
 },
 "pr-agent-ai": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://docs.pr-agent.ai/img/social-card.png"
 },
 "praison-ai": {
-"checked": "2026-11-24"
+"checked": "2026-12-24",
+"image": "https://praison.ai/app/themes/twentytwentyfour-child/assets/og/home.png"
 },
 "premiere-pro-mcp": {
 "checked": "2026-12-10",
@@ -703,7 +703,7 @@
 "checked": "2026-11-28"
 },
 "puck": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://puckeditor.com/social.png",
 "pricing": {
 "currency": "USD",
@@ -747,14 +747,14 @@
 "image": "https://raw.githubusercontent.com/erickochen/purple/master/assets/png/og-card.png"
 },
 "pwnagotchi": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "px4-autopilot": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://px4.io/wp-content/uploads/2020/12/compatible_hw.svg"
 },
 "pyannote-audio": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://framerusercontent.com/assets/44E4ItJK7vNnWe7GDdJYvnWOhYc.png",
 "pricing": {
 "currency": "EUR",

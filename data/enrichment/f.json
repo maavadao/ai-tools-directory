@@ -31,7 +31,7 @@
 "checked": "2026-12-22"
 },
 "falkordb": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://www.falkordb.com/wp-content/uploads/2026/10/falkordb-og-homepage.png",
 "pricing": {
 "free": true,
@@ -58,8 +58,8 @@
 "image": "https://fast-agent.ai/assets/social/index.png"
 },
 "fastapi-mcp": {
-"checked": "2026-11-24",
-"image": "https://tadata-a67d782f.mintlify.site/_mintlify/api/og/v2?division=Getting+Started&title=Welcome+to+FastAPI-MCP%21&description=Expose+your+FastAPI+endpoints+as+Model+Context+Protocol+%28MCP%29+tools%2C+with+Auth%21&theme=140fac79f1e966eeca6e5dfe&signature=b1655c6edcd0ec7690ca3002a81f7e594aeb4ad1c56584638574c9fbb7b6ad5a"
+"checked": "2026-12-24",
+"image": "https://tadata-a67d782f.mintlify.site/_mintlify/api/og/v2?division=Getting+Started&title=Welcome+to+FastAPI-MCP%21&description=Expose+your+FastAPI+endpoints+as+Model+Context+Protocol+%28MCP%29+tools%2C+with+Auth%21&theme=90f13b84d12f60aad5c12125&signature=2c48e066e47457a9ee2406bf9473f71b68f697a1af54145db11e0aa1b7fd9dce"
 },
 "fastbook": {
 "checked": "2026-12-23",
@@ -137,15 +137,14 @@
 "checked": "2026-11-27"
 },
 "fff": {
-"checked": "2026-11-24",
-"image": "https://fff.dmtrkovalenko.dev/og-image.png"
+"checked": "2026-12-24"
 },
 "fiction-com-is-for-sale": {
 "checked": "2026-12-22",
 "image": "https://www.fiction.com/og.jpg"
 },
 "fiftyone-documentation": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "pricing": {
 "free": true,
 "url": "https://voxel51.com/pricing"
@@ -213,14 +212,18 @@
 }
 },
 "firerpa": {
-"checked": "2026-11-24"
+"checked": "2026-12-24",
+"pricing": {
+"free": true,
+"url": "https://device-farm.com/pricing"
+}
 },
 "first-fluke": {
 "checked": "2026-11-30",
 "image": "https://firstfluke.com/opengraph-image.png"
 },
 "fish-audio": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "flashinfer": {
 "checked": "2026-11-25"
@@ -257,10 +260,10 @@
 "image": "https://flower.ai/static/images/previews/1200x628/default.jpg"
 },
 "flowgram-ai": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "fluidvoice": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "flutter-edge-ai": {
 "checked": "2026-12-03",

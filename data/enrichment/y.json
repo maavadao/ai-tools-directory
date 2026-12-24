@@ -46,8 +46,13 @@
 }
 },
 "youmind": {
-"checked": "2026-11-24",
-"image": "https://cdn.youmindassets.com/assets/youhome-v1/metadata/social-preview-v3.jpg"
+"checked": "2026-12-24",
+"image": "https://cdn.youmindassets.com/assets/youhome-v1/metadata/social-preview-v3.jpg",
+"pricing": {
+"currency": "USD",
+"from": 20.0,
+"url": "https://youmind.com/pricing"
+}
 },
 "yovoice": {
 "checked": "2026-11-29",

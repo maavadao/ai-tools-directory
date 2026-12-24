@@ -58,7 +58,7 @@
 "checked": "2026-11-28"
 },
 "mage-ai": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://www.mage.ai/assets/shared/meta/default.png",
 "pricing": {
 "currency": "USD",
@@ -94,7 +94,7 @@
 }
 },
 "magic-resume": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://magicv.art/web-shot.png"
 },
 "magiclearn": {
@@ -116,7 +116,7 @@
 }
 },
 "magpie": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://usemagpie.ai/img/og.png"
 },
 "mahotas": {
@@ -161,7 +161,7 @@
 "image": "https://download.is.tue.mpg.de/mamma/assets/og-image.jpg"
 },
 "manga-image-translator": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "manifold": {
 "checked": "2026-12-22",
@@ -185,7 +185,7 @@
 "image": "https://net-static-dev.chainbasehq.com/public/cover-v2.png"
 },
 "mariadb-org": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://mariadb.org/wp-content/uploads/2026/11/mariaDBFoundationLogo_site_basics_1200x675.png"
 },
 "marimo": {
@@ -193,7 +193,7 @@
 "image": "https://marimo.io/og.png"
 },
 "markdown": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "marker": {
 "checked": "2026-12-22",
@@ -327,7 +327,8 @@
 "checked": "2026-11-29"
 },
 "mcp-python-sdk": {
-"checked": "2026-11-24"
+"checked": "2026-12-24",
+"image": "https://py.sdk.modelcontextprotocol.io/assets/social.png"
 },
 "mcp-ruby-sdk": {
 "checked": "2026-12-03"
@@ -341,14 +342,14 @@
 "image": "https://mcpsuperassistant.ai/opengraph-image.jpg?714f3c3898d74ff5"
 },
 "mcp-typescript-sdk": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "mcp-ui": {
 "checked": "2026-11-26",
 "image": "https://mcpui.dev/og-image.png"
 },
 "mcp-use": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://manufact.com/og-image.jpg",
 "pricing": {
 "currency": "USD",
@@ -557,7 +558,7 @@
 "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.2365-6/769175271_1785147112638659_5144768927528247182_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa6a2f&_nc_ohc=YbP_nj55r6MQ7kNvwFhTeNR&_nc_oc=AdoLjck7ZW6w_wC7fqHzRyw7sVyW7Z1pdnBEBGF0EsultCD1c4CD6NHQVRz_K4-Oh_w&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&edm=ADsB9xMEAAAA&_nc_gid=IUDhQQ95GORy1ZTyipBAow&oh=00_AQUVAfGCt5bWAnMayUNwHlbTNWTyXA7lDzjBT6PhFd_68w&oe=6B318170"
 },
 "metaflow": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://tuulos.github.io/mf-site/images/og-metaflow.png"
 },
 "metagpt": {
@@ -610,7 +611,7 @@
 }
 },
 "microsoft": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://dotnet.microsoft.com/blob-assets/images/dotnet-icons/square.png"
 },
 "microsoft-bot-framework": {
@@ -651,7 +652,7 @@
 "image": "https://mimiclaw.io/bannerclaw.png"
 },
 "mimo-code": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "minari-documentation": {
 "checked": "2026-11-29",
@@ -682,7 +683,7 @@
 "checked": "2026-12-04"
 },
 "mini-swe-agent-com": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "minimax": {
 "checked": "2026-11-27",
@@ -741,7 +742,7 @@
 }
 },
 "mit-deep-learning": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://deeplearning.mit.edu/lex_fridman_lecture.jpg"
 },
 "mito": {
@@ -775,7 +776,7 @@
 "image": "https://mlcommons.org/wp-content/uploads/2024/10/hero-full.jpeg-scaled.webp"
 },
 "mlcourse-ai": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "mlexpert": {
 "checked": "2026-11-28",
@@ -852,11 +853,10 @@
 "checked": "2026-11-26"
 },
 "mobile-next": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://mobilenext.ai/mobile-next-social-banner.png",
 "pricing": {
-"currency": "USD",
-"from": 29.0,
+"free": true,
 "url": "https://mobilenext.ai/pricing"
 }
 },
@@ -869,7 +869,7 @@
 "image": "https://mobilegym.dev/figures/poster.jpg"
 },
 "mobilerun": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://mobilerun.ai/og-image.png",
 "pricing": {
 "currency": "USD",
@@ -900,12 +900,11 @@
 }
 },
 "model-context-protocol": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://raw.githubusercontent.com/modelcontextprotocol/docs/2eb6171ddbfeefde349dc3b8d5e2b87414c26250/images/og-image.png"
 },
 "modelscope-cn": {
-"checked": "2026-11-24",
-"image": "https://cdn.modelscope.cn/social-thumbnails/home.png"
+"checked": "2026-12-24"
 },
 "modelsphere": {
 "checked": "2026-12-10"
@@ -939,7 +938,7 @@
 "checked": "2026-11-26"
 },
 "moondream": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://moondream.ai/images/og/site.jpg",
 "pricing": {
 "currency": "USD",
@@ -953,7 +952,7 @@
 "image": "https://mordavid.com/media/2026/10/dfb214e9-13be-44ab-8b58-902e5eb97daa.webp"
 },
 "morphic": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://morphic.sh/opengraph-image.png?0720a92459949c23"
 },
 "morphik-core": {
@@ -1030,8 +1029,8 @@
 }
 },
 "munder-difflin": {
-"checked": "2026-11-24",
-"image": "https://munderdiffl.in/media/og-landing.png",
+"checked": "2026-12-24",
+"image": "https://munderdiffl.in/media/og-landing-060.png",
 "pricing": {
 "currency": "USD",
 "from": 39.0,

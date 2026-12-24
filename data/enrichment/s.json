@@ -34,7 +34,7 @@
 "image": "https://sap-ai-skills.com/og/sap-skills.webp"
 },
 "sapient-intelligence": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://sapient.inc/og.png"
 },
 "savant": {
@@ -363,7 +363,7 @@
 "checked": "2026-11-29"
 },
 "skill-seekers": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://skillseekersweb.com/og-image.png"
 },
 "skillkit": {
@@ -395,7 +395,7 @@
 "checked": "2026-11-29"
 },
 "sktime": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://www.sktime.net/sktime-thumbnail.png"
 },
 "sky-paint-singularity-ai-com": {
@@ -422,7 +422,7 @@
 }
 },
 "skypilot": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://cdn.sanity.io/images/9qcljuzt/production/1d7efde891b608b79232e7cb65725cdae2b8666c-1200x630.png?rect=0,2,1200,627&w=1200&h=627&fit=crop&auto=format"
 },
 "skyvern": {
@@ -548,7 +548,7 @@
 "checked": "2026-11-28"
 },
 "soup-cli": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://trysoup.dev/opengraph-image?1f95e0264d2d80a2"
 },
 "source-robotics": {
@@ -645,8 +645,8 @@
 "checked": "2026-11-28"
 },
 "sphere": {
-"checked": "2026-11-24",
-"image": "https://www.unicity.ai/img/og-image.jpg?v=2.0.72"
+"checked": "2026-12-24",
+"image": "https://www.unicity.ai/img/og-image.jpg?v=2.0.81"
 },
 "spira-ai": {
 "checked": "2026-12-23",
@@ -670,11 +670,11 @@
 "checked": "2026-11-30"
 },
 "spring-ai-alibaba": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://spring-ai-alibaba.github.io/img/social-card.jpg"
 },
 "spug": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "sql-bblaz-ing": {
 "checked": "2026-11-29",
@@ -697,7 +697,7 @@
 "checked": "2026-11-28"
 },
 "stability-matrix": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "stable-retro-documentation": {
 "checked": "2026-12-01",

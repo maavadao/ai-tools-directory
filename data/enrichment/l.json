@@ -31,8 +31,8 @@
 "checked": "2026-11-25"
 },
 "lancedb": {
-"checked": "2026-11-24",
-"image": "https://cdn.prod.website-files.com/69a866b324926425eccc4cf5/6b00a860deb01f5c5dd62335_lancedb-homepage-og-glyphs-2026-11.png"
+"checked": "2026-12-24",
+"image": "https://cdn.prod.website-files.com/69a866b324926425eccc4cf5/6b223724ce73b8445f1844f7_lancedb-homepage-og-glyphs-2026-11-lossless.png"
 },
 "langalpha": {
 "checked": "2026-11-28",
@@ -348,7 +348,7 @@
 }
 },
 "llm": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "llm-attacks": {
 "checked": "2026-11-26"
@@ -423,7 +423,7 @@
 }
 },
 "lmcache": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "lmms-lab": {
 "checked": "2026-11-26"
@@ -513,7 +513,7 @@
 "checked": "2026-12-22"
 },
 "ltx": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://cdn.prod.website-files.com/68872d15af29880764eac4aa/6a7ae83a622dd251afa00129_ltx-hp-og.webp"
 },
 "luci": {

@@ -152,7 +152,7 @@
 "image": "https://www.ag2.ai/og"
 },
 "agency-orchestrator": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://ao.aiolaola.com/og-image.png"
 },
 "agent": {
@@ -177,7 +177,7 @@
 }
 },
 "agent-development-kit-adk": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://adk.dev/assets/adk-social-card.png"
 },
 "agent-device": {
@@ -271,7 +271,7 @@
 "image": "https://nono.sh/opengraph-image?a5311c0003070d65"
 },
 "agent-s": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://cdn.prod.website-files.com/666c58d71e64e2eb5bdf950b/6aa873794bc3db772b5daa8e_Codex%20Image%20Sep%2014%2C%202026%2C%2003_18_57%20PM.png"
 },
 "agent-safe-pipeline": {
@@ -404,7 +404,7 @@
 "image": "https://agentiloop.ai/agent-og.png"
 },
 "agenting-development": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://ohmyopencodeslim.com/og-images/index.png"
 },
 "agentkit-by-inngest": {
@@ -605,7 +605,7 @@
 "checked": "2026-11-28"
 },
 "ai-collection": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://thataicollection.com/img/images/thumbnail.jpeg"
 },
 "ai-compendium": {
@@ -759,7 +759,7 @@
 }
 },
 "aiclient-2-api": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "aicon-studio": {
 "checked": "2026-11-29",
@@ -787,14 +787,14 @@
 "image": "https://aiflowy.tech/static/images/icon.png"
 },
 "aihot": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://aihot.news/og/site.png"
 },
 "aily-project": {
 "checked": "2026-11-27"
 },
 "aimlinterviews-io": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://www.aimlinterviews.io/ai-ml-interviews-cover-v2-social.jpg"
 },
 "aimrt": {
@@ -850,7 +850,7 @@
 "checked": "2026-11-30"
 },
 "aishort-top": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "aitoearn": {
 "checked": "2026-12-23",
@@ -1071,10 +1071,10 @@
 "image": "https://pinot.apache.org/static/images/twitter-card.png"
 },
 "apache-seatunnel": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "apache-tvm": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "apfel": {
 "checked": "2026-11-25",
@@ -1084,7 +1084,7 @@
 "checked": "2026-12-03"
 },
 "apify-mcp-server": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://mcp.apify.com/images/og_image.png"
 },
 "apimodels": {
@@ -1194,8 +1194,8 @@
 "checked": "2026-11-25"
 },
 "arize-ai": {
-"checked": "2026-11-24",
-"image": "https://arize.com/wp-content/uploads/2026/08/Featured-image-Homepage.jpg",
+"checked": "2026-12-24",
+"image": "https://a-us.storyblok.com/f/573168272283007/1793x933/d3c56216a3/featured-image-homepage.jpg",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -1208,7 +1208,7 @@
 "image": "https://arkflow-rs.com/img/arkflow.svg"
 },
 "art-documentation": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "artcraft": {
 "checked": "2026-12-22",
@@ -1315,7 +1315,7 @@
 "image": "https://assetfurnace.com/og-card-hero.jpg"
 },
 "assistant-ui": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://www.assistant-ui.com/api/og?variant=home",
 "pricing": {
 "currency": "USD",
@@ -1345,7 +1345,7 @@
 }
 },
 "atlas": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://www.tryatlas.cc/og.jpg"
 },
 "atlas-inference": {
@@ -1395,7 +1395,7 @@
 "image": "https://resource.zhipuai.cn/landing-page/og-1200x630.png"
 },
 "autogluon": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "autogpt": {
 "checked": "2026-12-22",
@@ -1430,7 +1430,7 @@
 "checked": "2026-12-03"
 },
 "autoware": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://autoware.org/og/home.jpg"
 },
 "ava": {
@@ -1469,7 +1469,7 @@
 "image": "https://lutopia.app/og-image.png"
 },
 "awesome-ai-painting": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://cdn.goenhance.ai/images/static/sites/20240718-000924.jpeg"
 },
 "awesome-ai-security": {
@@ -1498,7 +1498,7 @@
 "checked": "2026-11-25"
 },
 "awesome-gpts": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "awesome-ios-design-md": {
 "checked": "2026-12-03",

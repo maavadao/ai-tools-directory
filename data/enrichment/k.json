@@ -4,7 +4,7 @@
 "image": "https://k8e.sh/images/k8e-banner.svg"
 },
 "kag": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "kagent": {
 "checked": "2026-11-26",
@@ -36,7 +36,7 @@
 "checked": "2026-11-27"
 },
 "kami": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://kami.tw93.fun/assets/og.png"
 },
 "kandev": {
@@ -52,7 +52,7 @@
 "image": "https://www.karlex.ai/opengraph-image"
 },
 "kedro": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://kedro.org/images/kedro-social-image.png"
 },
 "keeper-sh": {
@@ -284,7 +284,7 @@
 }
 },
 "krita-ai-diffusion": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "kuafuai": {
 "checked": "2026-11-25"
@@ -298,7 +298,7 @@
 "image": "https://www.kubeflow.org/social/social_home.b4b276a78751053b254216bb34638f95.png"
 },
 "kubeshark": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://cdn.prod.website-files.com/6517451b4cf3869a5219774a/651ff5f41dbf6459601154e3_header-Kubeshark%20.png"
 },
 "kubesphere": {

@@ -17,11 +17,15 @@
 "checked": "2026-12-04"
 },
 "baml": {
-"checked": "2026-11-24",
-"image": "https://boundaryml.com/api/og?title=The+hyper-observable+programming+language"
+"checked": "2026-12-24",
+"image": "https://boundaryml.com/api/og?title=The+hyper-observable+programming+language",
+"pricing": {
+"free": true,
+"url": "https://boundaryml.com/pricing"
+}
 },
 "banana-slides": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://bananaslides.online/social/cover.png"
 },
 "band": {
@@ -161,8 +165,8 @@
 "image": "https://bibigpt.co/og-image.png?v=2026-11-16"
 },
 "bifrost-by-maxim-ai": {
-"checked": "2026-11-24",
-"image": "https://www.getmaxim.ai/bifrost/marketing/TEMoNkNbpcTVKd8275wElrbTx8.png",
+"checked": "2026-12-24",
+"image": "https://www.getmaxim.ai/bifrost/marketing/og-ai-gateway-778c9df15d.png",
 "pricing": {
 "free": true,
 "trial": true,
@@ -251,7 +255,7 @@
 "checked": "2026-12-03"
 },
 "blinko": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://blinko.space/preview.webp",
 "pricing": {
 "currency": "USD",
@@ -277,7 +281,7 @@
 }
 },
 "bob": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "bolna-ai": {
 "checked": "2026-12-03",
@@ -360,7 +364,7 @@
 "image": "https://braindecode.org/stable/_static/braindecode.png"
 },
 "brigade": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://brigade.spinabot.com/opengraph-image?ffa252a9d4aab850"
 },
 "bright-data": {
@@ -554,8 +558,7 @@
 }
 },
 "buy-me-a-coffee": {
-"checked": "2026-11-24",
-"image": "https://cdn.buymeacoffee.com/assets/homepage/meta/home-page-og.png"
+"checked": "2026-12-24"
 },
 "bytebase": {
 "checked": "2026-12-23",

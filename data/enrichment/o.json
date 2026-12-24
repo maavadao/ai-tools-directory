@@ -35,7 +35,7 @@
 }
 },
 "octop": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "odyssey-3": {
 "checked": "2026-12-22",
@@ -115,7 +115,7 @@
 "checked": "2026-11-28"
 },
 "omi-ai": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "omlx": {
 "checked": "2026-12-23",
@@ -149,7 +149,7 @@
 "image": "https://omniclaw.ai/logo.png"
 },
 "omnigent": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://omnigent.ai/images/omnigent-social-card.png"
 },
 "omniget": {
@@ -239,7 +239,7 @@
 "image": "https://oomol.com/img/brand/oomol-social.png"
 },
 "oomwoo": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://oomwoo.com/assets/vacuum-top.webp"
 },
 "op-zseven-tech": {
@@ -318,7 +318,7 @@
 "image": "https://opennetworth.ai/og.png?v=2"
 },
 "open-policy-agent": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "open-prompt": {
 "checked": "2026-12-01",
@@ -345,7 +345,7 @@
 "image": "https://open-scouts-4xu8hmol3-side-guide.vercel.app/og.png"
 },
 "open-source-privileged-access-management": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://www.jumpserver.com/upload/og-image.png",
 "pricing": {
 "free": true,
@@ -438,7 +438,7 @@
 "checked": "2026-11-26"
 },
 "openchamber": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://openchamber.dev/og/en.png"
 },
 "openchatcut": {
@@ -622,7 +622,7 @@
 "image": "https://openknowledge.ai/marketing-assets/og"
 },
 "openllm": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "openllm-cloud": {
 "checked": "2026-12-03"
@@ -664,7 +664,7 @@
 "image": "https://openmind.com/og-image.png?v=3"
 },
 "openmined": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://openmined.org/og-default.jpg"
 },
 "openml": {
@@ -725,7 +725,7 @@
 }
 },
 "openpencil": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://openpencil.dev/social.png"
 },
 "openpets": {
@@ -833,12 +833,13 @@
 "checked": "2026-12-04"
 },
 "openui": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://www.openui.com/og/home.jpg?v=ab061ade4a",
 "pricing": {
 "currency": "USD",
-"from": 49.0,
-"url": "https://www.openui.com/pricing"
+"free": true,
+"from": 33.7,
+"url": "https://www.openui.com/cloud/pricing"
 }
 },
 "openviking": {
@@ -849,12 +850,12 @@
 "checked": "2026-12-22"
 },
 "openwhispr": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://openwhispr.com/link_preview.png",
 "pricing": {
 "currency": "USD",
 "free": true,
-"from": 6.67,
+"from": 8.0,
 "url": "https://openwhispr.com/pricing"
 }
 },
@@ -883,7 +884,7 @@
 "checked": "2026-11-26"
 },
 "operit-ai": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://operit.app/logo.png?v=2"
 },
 "ophel": {
@@ -953,11 +954,10 @@
 }
 },
 "orchestrator-inc": {
-"checked": "2026-11-24",
-"image": "https://orchestrator.inc/og-image-v4.png",
+"checked": "2026-12-24",
+"image": "https://orchestrator.inc/og-image-v5.png",
 "pricing": {
 "currency": "USD",
-"free": true,
 "from": 20.0,
 "trial": true,
 "url": "https://orchestrator.inc/"
@@ -1020,7 +1020,7 @@
 }
 },
 "oumi": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://oumi.ai/og/default.png",
 "pricing": {
 "currency": "USD",

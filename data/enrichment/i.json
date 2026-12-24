@@ -98,7 +98,7 @@
 }
 },
 "index": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "inferencex": {
 "checked": "2026-11-29",
@@ -143,12 +143,10 @@
 "image": "https://en-US.infographic.antv.vision/images/og-home.png"
 },
 "infracost": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://framerusercontent.com/images/aX7rIISdWuaXaEeRTGMNWm6PBg.jpg",
 "pricing": {
-"currency": "USD",
 "free": true,
-"from": 250.0,
 "trial": true,
 "url": "https://www.infracost.io/pricing"
 }
@@ -162,7 +160,7 @@
 "image": "https://www.innoshop.com/themes/innointl/images/og-cover.png?v=1796263660"
 },
 "insforge": {
-"checked": "2026-11-24",
+"checked": "2026-12-24",
 "image": "https://d3ct88kk7nodfa.cloudfront.net/images/cover.webp",
 "pricing": {
 "currency": "USD",
@@ -202,7 +200,7 @@
 "checked": "2026-11-30"
 },
 "intelligence-begins-with-memory": {
-"checked": "2026-11-24"
+"checked": "2026-12-24"
 },
 "intelligence-dev": {
 "checked": "2026-12-05"
@@ -297,8 +295,8 @@
 "image": "https://irisgo.ai/og-cover.png"
 },
 "ironclaw": {
-"checked": "2026-11-24",
-"image": "https://ironclaw.com/featured-v1.jpg"
+"checked": "2026-12-24",
+"image": "https://near.ai/og/page/home"
 },
 "ironcurtain": {
 "checked": "2026-12-04",
