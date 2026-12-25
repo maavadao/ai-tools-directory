@@ -101,10 +101,12 @@
 "image": "https://hash.dev/social-cover.png"
 },
 "hatchet": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://hatchet.run/og/site/home.png?v=1txbivd",
 "pricing": {
+"currency": "USD",
 "free": true,
+"from": 500.0,
 "url": "https://hatchet.run/pricing"
 }
 },
@@ -143,7 +145,7 @@
 "image": "https://www.heigeai.com/blake/images/wenwen-heige.webp"
 },
 "helicone-ai": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://www.helicone.ai/static/new-open-graph.png",
 "pricing": {
 "currency": "USD",
@@ -164,8 +166,14 @@
 "checked": "2026-12-03"
 },
 "helixdb": {
-"checked": "2026-11-25",
-"image": "https://www.helix-db.com/opengraph-image?b24bbcbc49577ce1"
+"checked": "2026-12-25",
+"image": "https://www.helix-db.com/opengraph-image?7c63a0a08216c425",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 100.0,
+"url": "https://www.helix-db.com/pricing"
+}
 },
 "helixml": {
 "checked": "2026-12-03",
@@ -308,7 +316,7 @@
 "image": "https://hiroute.ai/brand/social-card-en.png"
 },
 "hister": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://nogon.eu/logo.png"
 },
 "hive": {
@@ -369,7 +377,7 @@
 "image": "https://homl.info/og.jpg"
 },
 "honcho": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://honcho.dev/opengraph-image.png?bdb2d68407bc6230"
 },
 "hookest": {
@@ -391,6 +399,10 @@
 "https-dsc-gg": {
 "checked": "2026-12-22",
 "image": "https://dsc.gg/static/img/banner.png"
+},
+"hub-ai": {
+"checked": "2026-12-25",
+"image": "https://tx3247.t.taoxiangyoushu.com/theme/light/logo.png"
 },
 "hubspot": {
 "checked": "2026-12-22",
@@ -414,7 +426,7 @@
 }
 },
 "hula": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://website.hulaspark.com/img/hula-title.png?imageMogr2/format/webp/quality/60",
 "pricing": {
 "free": true,

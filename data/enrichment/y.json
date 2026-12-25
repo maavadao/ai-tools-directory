@@ -1,6 +1,6 @@
 {
 "yao-agents": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://yaoagents.com/assets/images/og-image.png"
 },
 "yearning-v4-beta": {
@@ -18,10 +18,10 @@
 "checked": "2026-11-29"
 },
 "yiyang-steven-yu": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "yn": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "yoda-pa": {
 "checked": "2026-12-04"
@@ -52,6 +52,14 @@
 "currency": "USD",
 "from": 20.0,
 "url": "https://youmind.com/pricing"
+}
+},
+"youtube-research-skills": {
+"checked": "2026-12-25",
+"image": "https://tubelab.net/share.png",
+"pricing": {
+"trial": true,
+"url": "https://tubelab.net/pricing"
 }
 },
 "yovoice": {

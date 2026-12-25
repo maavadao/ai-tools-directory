@@ -1,0 +1,7 @@
+name = "robot-heads"
+description = "Animated 3D robot heads for React: TV-headed bots with LED faces that show what your agent is doing."
+category = "image"
+website = "https://robot-heads.fayaz.workers.dev"
+open_source = true
+repository = "https://github.com/fayazara/robot-heads"
+added = 2026-12-25

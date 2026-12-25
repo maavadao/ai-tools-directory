@@ -1,0 +1,7 @@
+name = "myvirtualoffice.ai"
+description = "myvirtualoffice.ai is a self-hosted retro AI workspace for agent platforms. OpenClaw is the default platform, Hermes agents are supported, and more platforms are coming soon."
+category = "other"
+website = "https://myvirtualoffice.ai"
+open_source = true
+repository = "https://github.com/eliautobot/my-virtual-office"
+added = 2026-12-25

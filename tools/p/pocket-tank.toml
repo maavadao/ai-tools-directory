@@ -1,0 +1,7 @@
+name = "pocket-tank"
+description = "A 14M-parameter LLM keeps a virtual fish tank alive on an $8 ESP32-S3 — distilled from a 26B teacher into 7.56 MB, no network."
+category = "chatbots"
+website = "https://pocketank.com"
+open_source = true
+repository = "https://github.com/mediacutlet/pocket-tank"
+added = 2026-12-25

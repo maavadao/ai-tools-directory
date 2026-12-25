@@ -69,7 +69,7 @@
 "image": "https://www.tavotto.com/og/og.png"
 },
 "taxhacker": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "td-mpc2": {
 "checked": "2026-12-01"
@@ -311,8 +311,12 @@
 "image": "https://www.thisworddoesnotexist.com/static/twitter_card_biggest_title.png?4362984378"
 },
 "three-ws": {
-"checked": "2026-11-25",
-"image": "https://three.ws/api/page-og?s=main&t=Home&d=The+three.ws+web+desktop%3A+a+taskbar%2C+Start+menu+and+windows+that+open+every+part+of+the+platform%2C+from+making+a+3D+agent+to+the+marketplace.&p=%2F"
+"checked": "2026-12-25",
+"image": "https://three.ws/api/page-og?s=main&t=Home&d=The+three.ws+front+door%3A+the+pitch%2C+live+agent+demos%2C+and+a+start+on+every+flow%2C+from+making+a+3D+agent+to+embedding+it+on+any+website.&p=%2F",
+"pricing": {
+"free": true,
+"url": "https://three.ws/pricing"
+}
 },
 "thunderbolt": {
 "checked": "2026-11-26",
@@ -321,6 +325,10 @@
 "thunderid": {
 "checked": "2026-12-04",
 "image": "https://thunderid.dev/assets/images/og-image.png"
+},
+"tia": {
+"checked": "2026-12-25",
+"image": "https://aeenhance.com/img/og-cover.jpg"
 },
 "tickdb": {
 "checked": "2026-12-03",
@@ -436,7 +444,7 @@
 "image": "https://tokeneater.athevon.dev/og-icon.png"
 },
 "tokscale": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://tokscale.ai/og-image.png?v=3"
 },
 "tom-moroney": {
@@ -542,7 +550,7 @@
 "checked": "2026-11-28"
 },
 "treg": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://treg.to/media/og.png"
 },
 "trek": {
@@ -590,8 +598,8 @@
 "checked": "2026-12-04"
 },
 "trueforge": {
-"checked": "2026-11-25",
-"image": "https://trueforge.mintlify.site/_mintlify/api/og/v2?division=Getting+Started&title=TrueForge&description=TrueForge+is+an+open-source+agent+harness+%E2%80%94+the+runtime+layer+that+turns+an+LLM+into+a+working+agent%2C+with+MCP+tools%2C+skills%2C+sandboxing%2C+approvals%2C+and+subagen&theme=a2bb8057db10ec0089c38cf1&signature=9e8a606a7e88c25f094b85ff4312c35773f0c1b293b9072250f9110b0b91676a"
+"checked": "2026-12-25",
+"image": "https://trueforge.mintlify.site/_mintlify/api/og/v2?division=Getting+Started&title=TrueForge&description=TrueForge+is+an+open-source+agent+harness+%E2%80%94+the+runtime+layer+that+turns+an+LLM+into+a+working+agent%2C+with+MCP+tools%2C+skills%2C+sandboxing%2C+approvals%2C+and+subagen&theme=4c634977f508f47e2ec8df92&signature=00ddac73af1ed1801a2a897dea3a9c0b5ee0d4011d990c45269712c5e291baa9"
 },
 "trulens": {
 "checked": "2026-11-27",
@@ -627,7 +635,7 @@
 "image": "https://tucano.sh/assets/brand/og.png"
 },
 "tuios": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://tuios.dev/og/site/image.png"
 },
 "tura": {

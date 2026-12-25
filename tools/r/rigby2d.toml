@@ -1,0 +1,7 @@
+name = "rigby2d"
+description = "Rig layered art in one step, animate for games and film, lip-sync dialogue from audio and play it anywhere. Free and open source."
+category = "video"
+website = "https://rigby2d.com"
+open_source = true
+repository = "https://github.com/jaisurya-dev-art/rigby2d"
+added = 2026-12-25

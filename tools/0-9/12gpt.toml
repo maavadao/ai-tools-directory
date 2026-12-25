@@ -1,0 +1,7 @@
+name = "12GPT代充"
+description = "12GPT代充提供 ChatGPT Plus 与 Pro 订阅充值服务，支持卡密自助充值和微信客服人工协助。Plus 133 元/月，可用微信或支付宝支付，订阅开通至本人账号。"
+category = "chatbots"
+website = "https://12gpt.com"
+open_source = true
+repository = "https://github.com/ziyang0116/gpt-plus-daichong"
+added = 2026-12-25

@@ -1,0 +1,7 @@
+name = "Sparx Fire"
+description = "Sparx is developing intelligent fire protection technology with wireless sensors, electronic activation, and coordinated sprinkler response for data centers, warehouses, and high-risk facilities."
+category = "other"
+website = "https://sparx-fire.com"
+open_source = true
+repository = "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit"
+added = 2026-12-25

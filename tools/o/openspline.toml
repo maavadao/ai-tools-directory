@@ -1,0 +1,7 @@
+name = "openspline"
+description = "Open-source avatars. Dirt-cheap cloud. Ready-to-use, customizable characters on infrastructure built to scale."
+category = "image"
+website = "https://www.openspline.dev"
+open_source = true
+repository = "https://github.com/openspline/openspline"
+added = 2026-12-25

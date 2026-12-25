@@ -1,0 +1,7 @@
+name = "sealeap-amazon-skills"
+description = "AI Native 的跨境电商社区 —— 交流 Agent 与自动化在选品、广告、运营里的真实用法，获取每日跨境资讯与可复用 Skill。"
+category = "sales-marketing"
+website = "https://sealeap.cn"
+open_source = true
+repository = "https://github.com/xjli360/sealeap-amazon-skills"
+added = 2026-12-25

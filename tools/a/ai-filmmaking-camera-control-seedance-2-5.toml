@@ -1,0 +1,7 @@
+name = "ai-filmmaking-camera-control-seedance-2-5"
+description = "Chain image, video, audio and language models into apps you can run, share and deploy as an API or MCP server. Start from the open-source apps on Tein today."
+category = "other"
+website = "https://tein.ai"
+open_source = true
+repository = "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5"
+added = 2026-12-25

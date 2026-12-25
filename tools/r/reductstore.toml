@@ -1,0 +1,7 @@
+name = "reductstore"
+description = "Time series object storage for robotics and industrial IoT. Store images, LiDAR, logs and telemetry of any size, query by time and labels, and replicate to the cloud."
+category = "other"
+website = "https://www.reduct.store"
+open_source = true
+repository = "https://github.com/reductstore/reductstore"
+added = 2026-12-25

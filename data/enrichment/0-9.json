@@ -4,7 +4,7 @@
 "image": "https://0.security/og-site-20261020.png"
 },
 "01-ai": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "10x": {
 "checked": "2026-11-30",
@@ -19,16 +19,21 @@
 "checked": "2026-12-22",
 "image": "https://10xjoy.com/opengraph-image.jpg?opengraph-image.2thubg4lctd_u.jpg"
 },
+"12gpt": {
+"checked": "2026-12-25",
+"image": "https://12gpt.com/og-cover.jpg"
+},
 "1panel": {
 "checked": "2026-12-22",
 "image": "https://1panel.pro/images/overview-full.png"
 },
 "21st": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://21st.dev/opengraph-image.png",
 "pricing": {
 "currency": "USD",
-"from": 6.0,
+"free": true,
+"from": 10.0,
 "url": "https://21st.dev/pricing"
 }
 },

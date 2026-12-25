@@ -61,7 +61,7 @@
 "checked": "2026-12-04"
 },
 "scikit-image": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "scikit-learn": {
 "checked": "2026-12-23"
@@ -129,6 +129,10 @@
 },
 "seal-report": {
 "checked": "2026-11-29"
+},
+"sealeap-amazon-skills": {
+"checked": "2026-12-25",
+"image": "https://sealeap.cn/opengraph-image?c38efa3cca8a6c4f"
 },
 "sealos": {
 "checked": "2026-12-23",
@@ -378,8 +382,8 @@
 "image": "https://res.cloudinary.com/total-typescript/image/upload/v1777557385/og-image-root_2x.jpg"
 },
 "skills-manager": {
-"checked": "2026-11-25",
-"image": "https://skillsmanager.dev/og-v2.png"
+"checked": "2026-12-25",
+"image": "https://skillsmanager.dev/og-v3.png"
 },
 "skills-sh": {
 "checked": "2026-12-23",
@@ -451,7 +455,8 @@
 "image": "https://www.hbellwinkel.nl/media/slotgacor.png?optimize=low&bg-color=255,255,255&fit=bounds&height=270&width=270&canvas=270:270"
 },
 "smart-plugins-for-obsidian": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
+"image": "https://smartconnections.app/assets/connections-current-main-expanded-v4-8-1-documentation-1280x720-desktop-2026-08-07.png",
 "pricing": {
 "currency": "USD",
 "from": 30.0,
@@ -464,7 +469,7 @@
 "image": "https://smartsecondbrain.dev/og.png"
 },
 "smartsub-linxiaodong-com": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://smartsub.linxiaodong.com/img/smartsub-social-card.png"
 },
 "smcleod-net": {
@@ -472,7 +477,7 @@
 "image": "https://smcleod.net/og-card.jpg"
 },
 "smol-machines": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://smolmachines.com/og-image.png"
 },
 "snapotter": {
@@ -603,6 +608,10 @@
 "sparrow": {
 "checked": "2026-11-26"
 },
+"sparx-fire": {
+"checked": "2026-12-25",
+"image": "https://www.sparx-fire.com/images/og/home.jpg"
+},
 "speak": {
 "checked": "2026-12-23"
 },
@@ -638,7 +647,7 @@
 "image": "https://speechgpt.app/speechgpt.svg"
 },
 "speedyapply": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://www.speedyapply.com/images/og-image.png"
 },
 "spektral": {
@@ -684,7 +693,7 @@
 "checked": "2026-11-28"
 },
 "sqlbot": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://sqlbot.org/images/logo.png"
 },
 "sqlflow": {
@@ -764,8 +773,8 @@
 "image": "https://objectstack.ai/hero-cover-dark.webp"
 },
 "steel-browser": {
-"checked": "2026-11-25",
-"image": "https://steel.dev/opengraph-image.png?opengraph-image.2o2pbo9kni2n0.png",
+"checked": "2026-12-25",
+"image": "https://steel.dev/opengraph-image?ba8237580313afd3",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -793,12 +802,12 @@
 "image": "https://strandsagents.com/og-image.png"
 },
 "streamdown": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://streamdown.ai/opengraph-image.png?opengraph-image.2ovlx8nlo00e8.png",
 "pricing": {
 "currency": "USD",
 "free": true,
-"from": 10.0,
+"from": 5.0,
 "trial": true,
 "url": "https://vercel.com/pricing"
 }
@@ -841,7 +850,8 @@
 "checked": "2026-11-30"
 },
 "summarize": {
-"checked": "2026-11-25"
+"checked": "2026-12-25",
+"image": "https://summarize.sh/social-card.png"
 },
 "suna": {
 "checked": "2026-12-23",
@@ -906,12 +916,12 @@
 "checked": "2026-11-28"
 },
 "superagent": {
-"checked": "2026-11-25",
-"image": "https://www.superagent.sh/api/og?title=The%20autonomous%20security%20factory",
+"checked": "2026-12-25",
+"image": "https://www.superagent.sh/api/og?title=Defend%20your%20software%20from%20attacks&v=7",
 "pricing": {
 "currency": "USD",
-"free": true,
 "from": 499.0,
+"trial": true,
 "url": "https://www.superagent.sh/pricing"
 }
 },
@@ -967,7 +977,7 @@
 }
 },
 "superpowers-zh": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://sp.aiolaola.com/assets/og-image.jpg?v=6afc4b56a5"
 },
 "superset": {
@@ -1053,7 +1063,7 @@
 "checked": "2026-12-23"
 },
 "swe-bench-leaderboards": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "swe-list": {
 "checked": "2026-12-23"
@@ -1110,7 +1120,7 @@
 }
 },
 "synthid-remover": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://raiw.cc/static/og.png"
 }
 }

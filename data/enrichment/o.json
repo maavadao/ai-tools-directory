@@ -214,7 +214,7 @@
 "image": "https://only-cli.com/og-cover.png"
 },
 "onlyswitch": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "onnx": {
 "checked": "2026-12-23"
@@ -235,7 +235,7 @@
 "image": "https://onyx.app/onyx-thumbnail.png"
 },
 "oomol": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://oomol.com/img/brand/oomol-social.png"
 },
 "oomwoo": {
@@ -243,8 +243,8 @@
 "image": "https://oomwoo.com/assets/vacuum-top.webp"
 },
 "op-zseven-tech": {
-"checked": "2026-11-25",
-"image": "https://op.zseven.tech/_marketing/20261021-8e995406/og-image.jpg"
+"checked": "2026-12-25",
+"image": "https://op.zseven.tech/_marketing/20261223-c95180a9/studio/share.jpg"
 },
 "opa": {
 "checked": "2026-12-04",
@@ -267,8 +267,7 @@
 "image": "https://open-agent.io/assets/images/og-image.webp"
 },
 "open-agents": {
-"checked": "2026-11-25",
-"image": "https://open-agents.dev/opengraph-image?31983319aa5e44a1"
+"checked": "2026-12-25"
 },
 "open-analytics": {
 "checked": "2026-12-04",
@@ -287,7 +286,7 @@
 "checked": "2026-12-22"
 },
 "open-executive": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://openexecutive.ai/opengraph-image?020d92965a0feb48",
 "pricing": {
 "currency": "USD",
@@ -380,7 +379,8 @@
 }
 },
 "openagent": {
-"checked": "2026-11-25"
+"checked": "2026-12-25",
+"image": "https://cdn.openagentai.org/img/openagent.png"
 },
 "openagents": {
 "checked": "2026-11-26",
@@ -499,7 +499,7 @@
 }
 },
 "opencompass": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "opencrabs": {
 "checked": "2026-12-01",
@@ -518,8 +518,8 @@
 "checked": "2026-11-26"
 },
 "opencursor": {
-"checked": "2026-11-25",
-"image": "https://cdn.vsassets.io/v/M282_20261117.6/_content/Header/access-marketplace.png"
+"checked": "2026-12-25",
+"image": "https://cdn.vsassets.io/v/M283_20261215.18/_content/Header/access-marketplace.png"
 },
 "opencv": {
 "checked": "2026-12-22",
@@ -628,7 +628,7 @@
 "checked": "2026-12-03"
 },
 "openllmetry": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://cdn.prod.website-files.com/6813b49cdb25f6ecabc12793/6915acf131f6d9813bf464c8_traceloop-ograph.jpg",
 "pricing": {
 "free": true,
@@ -648,7 +648,7 @@
 "image": "https://api.openlun.cn/storage/seo/20261009/icon(1)3dc10e249a157b597090df4d289419ab75d9fe18.png"
 },
 "openmed": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://openmed.life/og.png"
 },
 "openmeld": {
@@ -686,7 +686,7 @@
 "image": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/665643dd8c7ac752237b5cef_Discord-OG-1200x630.jpg"
 },
 "opennmt": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "openobserve": {
 "checked": "2026-12-23",
@@ -806,8 +806,11 @@
 "checked": "2026-12-22",
 "image": "https://openspec.dev/og-card.jpg"
 },
+"openspline": {
+"checked": "2026-12-25"
+},
 "opensquilla": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://opensquilla.cn/logo.png"
 },
 "opensrc": {
@@ -892,7 +895,7 @@
 "image": "https://ophel.app/og-image.png"
 },
 "optimate": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://framerusercontent.com/images/YDGtc5GwgzIyGPm5VDwI7yOmpo.png"
 },
 "optio": {
@@ -919,7 +922,7 @@
 "image": "https://askoracle.sh/social-card.png"
 },
 "orange-data-mining": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://orangedatamining.com/_next/static/media/orange-cover.6d606323.png"
 },
 "orb": {
@@ -995,11 +998,11 @@
 }
 },
 "osaurus": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://osaurus.ai/osaurus-og-image-1.png"
 },
 "osmedeus": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://osmedeus.org/banner.png"
 },
 "osqp": {
@@ -1031,7 +1034,7 @@
 }
 },
 "ouroboros": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://ouroboros.page/assets/ouroboros.jpg"
 },
 "ouroboros-agent-ai": {

@@ -60,7 +60,7 @@
 "image": "https://genex.games/opengraph-image.jpg?opengraph-image.069x-t94m_zo0.jpg"
 },
 "genkit": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://genkit.dev/ogimage.png?v=1"
 },
 "genoffice": {
@@ -71,7 +71,7 @@
 "checked": "2026-11-30"
 },
 "gentle-stack": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://gentlemanprogramming.com/branding/gentle-ai-banner.webp"
 },
 "genxr": {
@@ -79,7 +79,7 @@
 "image": "https://www.genxr.co/images/opt/demo-3-5d.webp"
 },
 "geoffrey-huntley": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://storage.ghost.io/c/06/e5/06e5d12b-0328-469d-a0d0-3a0f0ba34c46/content/images/size/w1200/2025/08/A-black-and-white--low-angle-digital-illustration-in-a-symbolic-traditional-tattoo-art-style.--A-bald--light-skinned-man-with-a-bushy-beard--prominent-eyebrows--and-a-friendly-expression-wears-denim-overalls--2--3.jpg"
 },
 "geoflow": {
@@ -203,7 +203,7 @@
 "image": "https://goclaw.sh/logo/goclaw-og.png"
 },
 "gocv": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "godot-mcp-pro": {
 "checked": "2026-12-03",
@@ -290,7 +290,7 @@
 "checked": "2026-12-24"
 },
 "gpt-load": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "gpt-researcher": {
 "checked": "2026-12-23",
@@ -311,6 +311,15 @@
 "checked": "2026-11-26",
 "image": "https://gptme.org/media/logo.png"
 },
+"gptplussub": {
+"checked": "2026-12-25",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 8.0,
+"url": "https://chatgpt.com/pricing/"
+}
+},
 "gpumd": {
 "checked": "2026-12-03"
 },
@@ -319,7 +328,7 @@
 "image": "https://vitepress.dev/vitepress-og.jpg"
 },
 "gpustack": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://gpustack.ai/opengraph-image?5dfcdf7b3fc6ea95"
 },
 "grace-browser": {
@@ -365,6 +374,9 @@
 "graspnet": {
 "checked": "2026-12-01"
 },
+"graymatter": {
+"checked": "2026-12-25"
+},
 "grida": {
 "checked": "2026-11-28",
 "pricing": {
@@ -384,8 +396,7 @@
 "checked": "2026-12-03"
 },
 "guardrails-ai": {
-"checked": "2026-11-25",
-"image": "https://framerusercontent.com/images/T1HPbJMDn1XYH6qmREYjv5jZSw.png"
+"checked": "2026-12-25"
 },
 "gufo": {
 "checked": "2026-12-01",

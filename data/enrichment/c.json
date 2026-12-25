@@ -21,7 +21,7 @@
 "image": "https://cdn.camel-ai.org/image/thumbnail.png"
 },
 "canopy-labs": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "canva": {
 "checked": "2026-12-22"
@@ -121,15 +121,20 @@
 "image": "https://cccc.sh/og.png"
 },
 "ccg-workflow": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://ccg.fengshao1227.com/logo/ccg-social-og.png"
 },
 "ccode-image": {
 "checked": "2026-12-15"
 },
 "ccpm": {
-"checked": "2026-11-25",
-"image": "https://automaze.io/static/img/ogimage.webp"
+"checked": "2026-12-25",
+"image": "https://automaze.io/social/automaze-prism.png",
+"pricing": {
+"currency": "USD",
+"from": 980.0,
+"url": "https://automaze.io"
+}
 },
 "ccs": {
 "checked": "2026-11-28",
@@ -153,7 +158,7 @@
 "checked": "2026-12-03"
 },
 "chainer": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://chainer.org/images/logo.png"
 },
 "chainforge": {
@@ -252,7 +257,7 @@
 "checked": "2026-12-04"
 },
 "chatlab": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "chatpad": {
 "checked": "2026-11-30"
@@ -377,7 +382,7 @@
 "image": "https://www.aitmpl.com/og/site.png"
 },
 "claude-code-ultimate-guide": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://cc.bruniaux.com/og-image.png"
 },
 "claude-devtools": {
@@ -475,7 +480,7 @@
 "image": "https://clawcodex.app/assets/og.png"
 },
 "clawd-on-desk": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "clawith": {
 "checked": "2026-11-26"
@@ -496,7 +501,7 @@
 "image": "https://clawsweeper.bot/social-card.png"
 },
 "clawx": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://claw-x.com/og-image.png"
 },
 "clay": {
@@ -515,8 +520,8 @@
 "image": "https://cleanlab.ai/_next/static/media/social-share-card-homepage.71fc9f90.png"
 },
 "clearml": {
-"checked": "2026-11-25",
-"image": "https://clear.ml/wp-content/uploads/2025/02/pyramid-and-labels.png",
+"checked": "2026-12-25",
+"image": "https://clear.ml/assets/img/pyramid-and-labels-baac77.webp",
 "pricing": {
 "currency": "USD",
 "from": 15.0,
@@ -579,7 +584,7 @@
 "checked": "2026-12-03"
 },
 "cloudflare-docs": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://developers.cloudflare.com/og-docs.png",
 "pricing": {
 "currency": "USD",
@@ -650,7 +655,7 @@
 "image": "https://res.cloudinary.com/donplt0kp/image/upload/v1687544389/OG%20for%20Code%20with%20Beto/OGMain_h5na0z.png"
 },
 "code2prompt": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://code2prompt.dev/favicon.svg"
 },
 "codeboarding": {
@@ -664,7 +669,7 @@
 }
 },
 "codecompanion-nvim-documentation": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://codecompanion.olimorris.dev/assets/images/social_banner.png"
 },
 "codemachine-cli": {
@@ -675,7 +680,7 @@
 "image": "https://getcodeman.com/assets/og.png"
 },
 "codepilot": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://www.codepilot.sh/screenshots/en/chat-window.webp"
 },
 "coder": {
@@ -724,7 +729,7 @@
 }
 },
 "cofounder-by-openinterface": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://storage.googleapis.com/raidenaipublic/cofounderdev/cofounder-og-black.webp"
 },
 "cog": {
@@ -926,11 +931,11 @@
 "image": "https://coolify-mcp.stumason.dev/og.png"
 },
 "copilot-for-obsidian": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://www.obsidiancopilot.com/api/og?heading=Copilot+for+Obsidian&type=Knowledge+Work+Agent&description=Designed+for+Your+Second+Brain&badge=Free+and+open+source&mode=dark"
 },
 "copilot-for-xcode": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://copilotforxcode.intii.com/banner.png"
 },
 "copilotkit": {
@@ -962,7 +967,7 @@
 "checked": "2026-11-29"
 },
 "coroot": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://coroot.com/assets/images/coroot-social.jpeg",
 "pricing": {
 "currency": "USD",
@@ -981,7 +986,7 @@
 }
 },
 "cortex": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "cortex-docs": {
 "checked": "2026-11-27"
@@ -1006,7 +1011,7 @@
 "checked": "2026-12-03"
 },
 "countly-server": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://countly.com/brand/og.png",
 "pricing": {
 "currency": "USD",

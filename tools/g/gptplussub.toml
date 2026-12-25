@@ -1,0 +1,7 @@
+name = "GPTplusSub"
+description = "中国大陆、香港、澳门不在 OpenAI 支持地区，官网付款走不通。本文以 Plus 为例，写全 Apple 礼品卡内购和第三方代充两条路线的步骤，并讲清海外银行卡、虚拟卡与 Apple Pay、Google Pay 的卡点和最新情况。"
+category = "chatbots"
+website = "https://gpt.528.im"
+open_source = true
+repository = "https://github.com/laoma528/GPTplusSub"
+added = 2026-12-25

@@ -1,0 +1,7 @@
+name = "Agent Client Protocol"
+description = "Get started with the Agent Client Protocol."
+category = "agents"
+website = "https://agentclientprotocol.com"
+open_source = true
+repository = "https://github.com/agentclientprotocol/registry"
+added = 2026-12-25

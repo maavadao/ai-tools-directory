@@ -139,7 +139,7 @@
 }
 },
 "main-gorgonia": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "main-page": {
 "checked": "2026-11-27"
@@ -253,16 +253,18 @@
 }
 },
 "materialize": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://cdn.sanity.io/images/rz2gt56r/production/2b473d4149f203889e951e95aff805b7b88897f5-1200x630.jpg",
 "pricing": {
+"currency": "USD",
 "free": true,
+"from": 274.0,
 "trial": true,
 "url": "https://materialize.com/materialize-pricing/"
 }
 },
 "mathmodelagent": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://mathmodel.top/mathmodel.png"
 },
 "matt-abate": {
@@ -303,8 +305,8 @@
 "image": "https://mcap.dev/img/og-image.jpeg"
 },
 "mcp-atlassian": {
-"checked": "2026-11-25",
-"image": "https://personal-1d37018d.mintlify.site/_mintlify/api/og/v2?division=Getting+Started&title=MCP+Atlassian&description=Connect+AI+assistants+to+Jira+and+Confluence+%E2%80%94+search%2C+create%2C+update+issues+and+pages+via+MCP&theme=432d10deeecae5d94bc6f889&signature=7831467663d0945e330744e57cfe946e96fe60739f6e2a68cf1d48d43731d8ec"
+"checked": "2026-12-25",
+"image": "https://personal-1d37018d.mintlify.site/_mintlify/api/og/v2?division=Getting+Started&title=MCP+Atlassian&description=Connect+AI+assistants+to+Jira+and+Confluence+%E2%80%94+search%2C+create%2C+update+issues+and+pages+via+MCP&theme=621b4fe73156f62fe367a55b&signature=fa3eb042ec6c3debde811bd799539eb14fe84a7cdfff44b9bcb37cc07fb487f8"
 },
 "mcp-c-sdk-documentation": {
 "checked": "2026-11-26"
@@ -390,6 +392,9 @@
 "checked": "2026-12-03",
 "image": "https://mdpsec.com/og-image.jpg"
 },
+"mebular": {
+"checked": "2026-12-25"
+},
 "medipixel-inc": {
 "checked": "2026-12-04",
 "image": "https://medipixel.io/images/og-image.png"
@@ -415,7 +420,7 @@
 }
 },
 "megaparse": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://www.megaparse.com/og-image.png"
 },
 "meigen": {
@@ -534,6 +539,10 @@
 "mercury-agent": {
 "checked": "2026-11-27"
 },
+"mercury-skills": {
+"checked": "2026-12-25",
+"image": "https://skills.mercuryagent.sh/opengraph-image?990be178fce005fa"
+},
 "mergoo": {
 "checked": "2026-12-04",
 "image": "https://leeroo.com/og/leeroo-og.png"
@@ -648,7 +657,7 @@
 "image": "https://assets.zilliz.com/meta_image_milvus_d6510e10e0.png"
 },
 "mimiclaw": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://mimiclaw.io/bannerclaw.png"
 },
 "mimo-code": {
@@ -719,6 +728,10 @@
 "checked": "2026-11-30",
 "image": "https://mirobody.ai/assets/og-image.png"
 },
+"mirroir-mcp": {
+"checked": "2026-12-25",
+"image": "https://mirroir.dev/og-image.png"
+},
 "misaka-network": {
 "checked": "2026-12-04",
 "image": "https://misakanet.org/assets/og-card.jpg"
@@ -728,7 +741,7 @@
 "image": "https://miso.com/assets/link-card-v4.jpg"
 },
 "mission-control": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://mc.builderz.dev/og.png"
 },
 "mistral": {
@@ -762,7 +775,7 @@
 "image": "https://ml4trading.io/static/img/og-image.a0471320e8d2.jpg"
 },
 "ml5-js": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://ml5js.org/favicon/og-image.png"
 },
 "mlc": {
@@ -807,7 +820,7 @@
 "checked": "2026-12-04"
 },
 "mlpack": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "mlr": {
 "checked": "2026-11-29",
@@ -830,7 +843,7 @@
 "image": "https://mlx.studio/logos/png/banner-og-1200x630.png?v=20260908e"
 },
 "mmf": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://mmf.sh/img/logo.png"
 },
 "mnemon": {
@@ -1068,6 +1081,9 @@
 "myscale": {
 "checked": "2026-12-01",
 "image": "https://d3lhz231q7ogjd.cloudfront.net/website/myscale-thumbnail.jpg"
+},
+"myvirtualoffice-ai": {
+"checked": "2026-12-25"
 },
 "myvision": {
 "checked": "2026-12-04",

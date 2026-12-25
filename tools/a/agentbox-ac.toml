@@ -1,0 +1,7 @@
+name = "agentbox"
+description = "Hand a dozen tasks to Claude Code or Codex, each in its own git worktree, and answer each one when it needs you. Free and open source, on a Mac or in a browser."
+category = "other"
+website = "https://agentbox.ac"
+open_source = true
+repository = "https://github.com/savannahfeder/agentbox"
+added = 2026-12-25

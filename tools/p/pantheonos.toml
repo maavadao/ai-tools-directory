@@ -1,0 +1,7 @@
+name = "PantheonOS"
+description = "A general, evolvable, and distributed agent framework & harness for data science."
+category = "agents"
+website = "https://pantheonos.stanford.edu"
+open_source = true
+repository = "https://github.com/aristoteleo/PantheonOS"
+added = 2026-12-25

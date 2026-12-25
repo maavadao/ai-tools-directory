@@ -7,7 +7,7 @@
 "checked": "2026-12-22"
 },
 "paddlepaddle": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "page-redirection": {
 "checked": "2026-11-27"
@@ -63,6 +63,9 @@
 "pandrator": {
 "checked": "2026-12-04",
 "image": "https://pandrator.liniewicz.eu/og.png"
+},
+"pantheonos": {
+"checked": "2026-12-25"
 },
 "pantheonsecurity-io": {
 "checked": "2026-12-01",
@@ -237,7 +240,7 @@
 "checked": "2026-12-24"
 },
 "peter-steinberger": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://steipete.me/peter-avatar.jpg"
 },
 "pettingzoo-documentation": {
@@ -278,6 +281,10 @@
 "url": "https://phone-harness.com/"
 }
 },
+"phonedriver": {
+"checked": "2026-12-25",
+"image": "https://phonedriver.dev/assets/og-home.png"
+},
 "photodemon": {
 "checked": "2026-11-28"
 },
@@ -309,7 +316,7 @@
 "image": "https://pi-bolt.opensec.in/video-poster.jpg"
 },
 "pi-desktop": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "pier-paolo-ippolito": {
 "checked": "2026-11-30",
@@ -410,7 +417,7 @@
 "image": "https://pixel-agents.com/og.png?v=1"
 },
 "pixie": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://px.dev/logo.svg"
 },
 "pixtuoid": {
@@ -430,7 +437,7 @@
 "image": "https://plannotator.ai/assets/plannotator-generic-og-v1.jpg"
 },
 "plano": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://archgw-tau.vercel.app/Logomark.png"
 },
 "platform-zhizengzeng-com": {
@@ -453,6 +460,9 @@
 "from": 15.0,
 "url": "https://pluely.com/pricing?plan=yearly"
 }
+},
+"pocket-tank": {
+"checked": "2026-12-25"
 },
 "point-cloud-library": {
 "checked": "2026-12-24"
@@ -521,7 +531,7 @@
 "image": "https://database-build-4xjy4z2o2-supabase.vercel.app/opengraph-image.png?b55f41893ce22bc8"
 },
 "postgresml": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "posthog": {
 "checked": "2026-12-22",
@@ -542,7 +552,7 @@
 }
 },
 "potpie": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://potpie.ai/og.png"
 },
 "powercontext": {
@@ -570,7 +580,7 @@
 "image": "https://priceai.cc/opengraph-image?b6218033b3623ef1"
 },
 "printfilm": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "prism": {
 "checked": "2026-11-28",
@@ -605,7 +615,7 @@
 "checked": "2026-12-03"
 },
 "projectlearn": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "projectmem": {
 "checked": "2026-12-03",
@@ -715,18 +725,18 @@
 "checked": "2026-12-03"
 },
 "pufferlib": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "pullboard": {
 "checked": "2026-12-05",
 "image": "https://pullboard.dev/img/og/index.png?v=1795028258"
 },
 "pulse": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://pulserelay.pro/dashboard.jpg",
 "pricing": {
 "currency": "USD",
-"from": 69.0,
+"from": 8.99,
 "url": "https://pulserelay.pro/pricing"
 }
 },
@@ -789,7 +799,7 @@
 "image": "https://pypots.com/figs/pypots_logos/publicity/PyPOTS_LinkedIn_OG_image.jpg"
 },
 "pyspur": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "pysr": {
 "checked": "2026-11-26"

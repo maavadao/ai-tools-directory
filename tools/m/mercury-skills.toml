@@ -1,0 +1,7 @@
+name = "Mercury Skills"
+description = "Discover, browse, and install Mercury agent skills. A curated, open-source library of capabilities for the Mercury Agent."
+category = "agents"
+website = "https://skills.mercuryagent.sh"
+open_source = true
+repository = "https://github.com/cosmicstack-labs/mercury-agent-skills"
+added = 2026-12-25

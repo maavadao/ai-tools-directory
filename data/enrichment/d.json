@@ -3,7 +3,7 @@
 "checked": "2026-12-23"
 },
 "daft": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://www.daft.ai/images/diagram.png"
 },
 "dagger": {
@@ -134,7 +134,7 @@
 "image": "https://www.datarobot.com/wp-content/uploads/2026/06/default-image-2026.jpg"
 },
 "dayflow": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://www.dayflow.so/images/og-image-v2.png",
 "pricing": {
 "currency": "USD",
@@ -155,13 +155,8 @@
 "image": "https://dl.dbxio.com/assets/readme-hero-20260925.png"
 },
 "decepticon": {
-"checked": "2026-11-25",
-"image": "https://decepticon.red/opengraph-image?a0841362c7713651",
-"pricing": {
-"currency": "USD",
-"from": 19.0,
-"url": "https://decepticon.red/pricing"
-}
+"checked": "2026-12-25",
+"image": "https://decepticon.red/opengraph-image?dfdcee9062d58a3a"
 },
 "deeix-ai": {
 "checked": "2026-11-30",
@@ -204,10 +199,10 @@
 "image": "https://deepcell.net/og-image.png"
 },
 "deepchat": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "deepchem": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "deepdetect-by-jolibrain": {
 "checked": "2026-11-28",
@@ -270,7 +265,7 @@
 "image": "https://deeporg.io/og/deeporg-site-og.png"
 },
 "deeppavlov": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "deepseek": {
 "checked": "2026-12-22",
@@ -285,6 +280,10 @@
 },
 "deepspeed": {
 "checked": "2026-12-22"
+},
+"deepstudent": {
+"checked": "2026-12-25",
+"image": "https://deepstudent.cn/img/og-2026-12-study.png"
 },
 "deerflow": {
 "checked": "2026-12-22"
@@ -484,7 +483,7 @@
 "image": "https://app.docsgpt.cloud/og_image.png"
 },
 "dograh": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "dokploy": {
 "checked": "2026-12-22",
@@ -542,7 +541,7 @@
 "image": "https://douyin.wtf/og.png"
 },
 "dowhy": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "dragonfly": {
 "checked": "2026-12-22",
@@ -558,7 +557,7 @@
 "checked": "2026-11-26"
 },
 "dramaclaw": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://dramaclaw.cdnfg.com/brand/dclogo.png"
 },
 "draw-a-ui": {

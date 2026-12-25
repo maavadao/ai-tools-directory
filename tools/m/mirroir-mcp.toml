@@ -1,0 +1,7 @@
+name = "mirroir-mcp"
+description = "Let your AI agent use your real iPhone over MCP, through macOS iPhone Mirroring, with nothing installed on the phone. Run errands across your apps, play games, then compile a flow into a replay with no LLM."
+category = "other"
+website = "https://mirroir.dev"
+open_source = true
+repository = "https://github.com/jfarcand/mirroir-mcp"
+added = 2026-12-25

@@ -1,0 +1,7 @@
+name = "isle"
+description = "A notch-style island for GNOME that keeps your day one glance away: music with synced lyrics, notifications, calendar, focus timer, tasks, screen time, a clipboard shelf and an AI assistant that installs and fixes things. In black or glass, and light on your system"
+category = "other"
+website = "https://zickrian.me"
+open_source = true
+repository = "https://github.com/zickrian/isle"
+added = 2026-12-25

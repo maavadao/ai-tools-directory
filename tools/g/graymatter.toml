@@ -1,0 +1,7 @@
+name = "GrayMatter"
+description = "Persistent memory, a self-building knowledge graph, and 90% fewer context tokens for AI agents. One binary, zero infra."
+category = "other"
+website = "https://graymatter.nickcerutti.workers.dev"
+open_source = true
+repository = "https://github.com/angelnicolasc/graymatter"
+added = 2026-12-25

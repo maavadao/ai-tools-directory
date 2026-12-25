@@ -29,11 +29,11 @@
 }
 },
 "rakazo": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://rakazo.com/og-image.png",
 "pricing": {
 "currency": "USD",
-"from": 15.0,
+"from": 80.0,
 "trial": true,
 "url": "https://rakazo.com/pricing/"
 }
@@ -72,7 +72,7 @@
 "checked": "2026-12-01"
 },
 "raven": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "ray": {
 "checked": "2026-12-23",
@@ -90,7 +90,7 @@
 "image": "https://www.react.doctor/opengraph-image"
 },
 "react-grab": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://react-grab.com/api/og"
 },
 "react-native-ai": {
@@ -149,7 +149,7 @@
 "image": "https://www.redamon.org/images/redamon-og.png"
 },
 "redink": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://img.redink.top/redgen/history/showcase/brand/logo/icon-256.png"
 },
 "redirecting": {
@@ -174,11 +174,20 @@
 "url": "https://redis.io/pricing/"
 }
 },
+"reductstore": {
+"checked": "2026-12-25",
+"image": "https://www.reduct.store/img/reductstore-social-card.jpg",
+"pricing": {
+"currency": "USD",
+"from": 18.0,
+"url": "https://www.reduct.store/pricing"
+}
+},
 "reef": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "refly": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://framerusercontent.com/images/gLtXxNIfbLGzLsMUlREuy7V9qpA.png"
 },
 "reinforcement-learning-an-introduction-chinese": {
@@ -243,7 +252,7 @@
 "checked": "2026-12-01"
 },
 "repowise": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://repowise.dev/api/og/home",
 "pricing": {
 "currency": "USD",
@@ -330,6 +339,10 @@
 "rig": {
 "checked": "2026-12-24"
 },
+"rigby2d": {
+"checked": "2026-12-25",
+"image": "https://rigby2d.com/og.jpg"
+},
 "rightnow-ai": {
 "checked": "2026-11-30",
 "image": "https://www.rightnowai.co/og/home.png?v=16873133"
@@ -363,10 +376,10 @@
 "checked": "2026-11-29"
 },
 "riverml-xyz": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "rivet": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://rivet.dev/images/og/default.png",
 "pricing": {
 "currency": "USD",
@@ -415,6 +428,9 @@
 },
 "robosuite": {
 "checked": "2026-11-28"
+},
+"robot-heads": {
+"checked": "2026-12-25"
 },
 "robotgo": {
 "checked": "2026-12-24"
@@ -527,7 +543,7 @@
 }
 },
 "ruoyi-ai": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "rustchain": {
 "checked": "2026-12-04",
@@ -552,7 +568,7 @@
 "image": "https://rwilinski.ai/og-image/index.png"
 },
 "rwkv-language-model": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "rytr": {
 "checked": "2026-12-23",
@@ -565,11 +581,11 @@
 }
 },
 "ryze-ai": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://www.get-ryze.ai/og-card.jpg",
 "pricing": {
 "currency": "USD",
-"from": 599.0,
+"from": 25.0,
 "trial": true,
 "url": "https://www.get-ryze.ai/payment-setup"
 }

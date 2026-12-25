@@ -1,0 +1,7 @@
+name = "youtube-research-skills"
+description = "TubeLab is an all-in-one platform for YouTube niche research, video tracking, and ideation built for creators."
+category = "other"
+website = "https://tubelab.net"
+open_source = true
+repository = "https://github.com/TubeLabHQ/youtube-research-skills"
+added = 2026-12-25

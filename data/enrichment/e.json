@@ -49,7 +49,7 @@
 "image": "https://edgequake.com/og-default.png"
 },
 "editbanana-edit-banana": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://www.editbanana.net/banana.jpg"
 },
 "efak": {
@@ -114,6 +114,10 @@
 "url": "https://electric.ax/pricing"
 }
 },
+"electronic-design-services": {
+"checked": "2026-12-25",
+"image": "https://salitronic.com/images/og-salitronic.jpg?v=2"
+},
 "elephant-agent": {
 "checked": "2026-12-04",
 "image": "https://elephant.agentic-in.ai/assets/brand/social-share-card.png"
@@ -173,7 +177,7 @@
 }
 },
 "emdash": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://emdash.com/opengraph-image.png?opengraph-image.1hm32e0m3syqy.png"
 },
 "emergence-world": {
@@ -224,7 +228,8 @@
 "checked": "2026-11-27"
 },
 "ernie-blog": {
-"checked": "2026-11-25"
+"checked": "2026-12-25",
+"image": "https://ernie.baidu.com/seo/og.png"
 },
 "es617-s-blog": {
 "checked": "2026-12-03"
@@ -264,7 +269,7 @@
 "image": "https://framerusercontent.com/images/krmM5lcHDcxwJssaZnZtLbHrX2o.png"
 },
 "everywhere": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://everywhere.sylinko.com/og/site/en/home.png",
 "pricing": {
 "currency": "USD",

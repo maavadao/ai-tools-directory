@@ -1,0 +1,7 @@
+name = "TIA 助手"
+description = "读工程、写 SCL 和梯形图、编译到 0 错误；每次改工程先请你确认，改坏了从还原点取回。"
+category = "chatbots"
+website = "https://aeenhance.com"
+open_source = true
+repository = "https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP"
+added = 2026-12-25

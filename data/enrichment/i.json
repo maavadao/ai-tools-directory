@@ -70,7 +70,7 @@
 "checked": "2026-12-04"
 },
 "imnotai": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://imnotai.kr/opengraph-image.png?b4616bf8da8ab9ea"
 },
 "impeccable": {
@@ -139,7 +139,7 @@
 }
 },
 "infographic": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://en-US.infographic.antv.vision/images/og-home.png"
 },
 "infracost": {
@@ -210,7 +210,7 @@
 "image": "https://localstudio.ai/images/v3-launch-poster.png"
 },
 "intentcat": {
-"checked": "2026-11-25"
+"checked": "2026-12-25"
 },
 "intercom": {
 "checked": "2026-12-22",
@@ -224,7 +224,7 @@
 }
 },
 "interpretml": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "image": "https://interpret.ml/images/interpretml-meta-image.jpg"
 },
 "interview-coder": {
@@ -301,6 +301,9 @@
 "ironcurtain": {
 "checked": "2026-12-04",
 "image": "https://ironcurtain.dev/og-image.jpg"
+},
+"isle": {
+"checked": "2026-12-25"
 },
 "it-s-a-plan": {
 "checked": "2026-11-29",

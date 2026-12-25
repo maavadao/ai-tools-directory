@@ -1,0 +1,7 @@
+name = "phonedriver"
+description = "phonedriver lets Claude Code, Codex, Cursor or any MCP client use an Android phone or an iPhone. It reads the screen as text and asks you before it pays."
+category = "other"
+website = "https://phonedriver.dev"
+open_source = true
+repository = "https://github.com/hridaya423/phonedriver"
+added = 2026-12-25

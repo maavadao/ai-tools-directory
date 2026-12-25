@@ -1,0 +1,7 @@
+name = "Mebular"
+description = "Mebular 是面向 AI 助手的本地优先记忆与任务协作层。没有中心服务器，每台设备都持有自己的记忆。"
+category = "other"
+website = "https://mebular.cyberfederal.io"
+open_source = true
+repository = "https://github.com/Windsander/Mebular"
+added = 2026-12-25
