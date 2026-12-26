@@ -187,7 +187,7 @@
 "checked": "2026-12-23"
 },
 "integuru": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://www.integuru.com/opengraph-image-20260525-v2",
 "pricing": {
 "currency": "USD",
@@ -228,11 +228,9 @@
 "image": "https://interpret.ml/images/interpretml-meta-image.jpg"
 },
 "interview-coder": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://www.interviewcoder.co/og/og-image.png",
 "pricing": {
-"currency": "USD",
-"from": 299.0,
 "trial": true,
 "url": "https://www.interviewcoder.co/"
 }
@@ -246,7 +244,7 @@
 "image": "https://xturing.stochastic.ai/img/stochastic-opengraph.jpeg"
 },
 "intuitem": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://intuitem.com/og/pages/index.png",
 "pricing": {
 "trial": true,

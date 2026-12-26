@@ -9,7 +9,7 @@
 "checked": "2026-12-01"
 },
 "samgeo-gishub-org": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "sample-factory-documentation": {
 "checked": "2026-12-01"
@@ -149,7 +149,7 @@
 "checked": "2026-12-01"
 },
 "sebastian-raschka-phd": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://sebastianraschka.com/images/logos/hero.webp"
 },
 "secfoo": {
@@ -489,8 +489,15 @@
 }
 },
 "social-media-scraping-api": {
-"checked": "2026-11-26",
-"image": "https://scrapecreators.com/og-image-2026.png"
+"checked": "2026-12-26",
+"image": "https://scrapecreators.com/og-image-2026.png",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 19.0,
+"trial": true,
+"url": "https://scrapecreators.com/pricing"
+}
 },
 "social-media-skills": {
 "checked": "2026-12-10",
@@ -603,10 +610,10 @@
 "image": "https://spanishtoptechcompanies.com/og-es.png?v=071780cb7e"
 },
 "spark-nlp": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "sparrow": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "sparx-fire": {
 "checked": "2026-12-25",
@@ -697,7 +704,7 @@
 "image": "https://sqlbot.org/images/logo.png"
 },
 "sqlflow": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "srs-simple-realtime-server": {
 "checked": "2026-12-23"
@@ -728,7 +735,7 @@
 "checked": "2026-11-30"
 },
 "start-machine-learning": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://www.louisbouchard.ai/og-default.png"
 },
 "startlux-decision-v1-1": {
@@ -938,7 +945,7 @@
 }
 },
 "superduper-agents": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://superduper.io/og-image.png",
 "pricing": {
 "trial": true,
@@ -1037,7 +1044,7 @@
 "image": "https://svnscha.de/og/default.png"
 },
 "swanlab": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "swapper-toolkit": {
 "checked": "2026-12-03",

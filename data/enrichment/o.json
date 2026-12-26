@@ -14,7 +14,7 @@
 "image": "https://obsei.com/og.png"
 },
 "observal": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://agenticresourceregistry.io/og.jpg"
 },
 "observer-ai": {
@@ -51,7 +51,7 @@
 }
 },
 "offer-ai-agent": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "officialskills-sh": {
 "checked": "2026-12-22",
@@ -92,7 +92,7 @@
 "image": "https://oksub.net/opengraph-image"
 },
 "olares": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://www.olares.com/olares-og.jpg"
 },
 "ollama": {
@@ -302,15 +302,15 @@
 "checked": "2026-11-29"
 },
 "open-intelligent-ui": {
-"checked": "2026-11-26",
-"image": "https://opengenerativeui.copilotkit.ai/opengraph-image?5200fa994ddcca32"
+"checked": "2026-12-26",
+"image": "https://opengenerativeui.copilotkit.ai/opengraph-image?6a9fae709d4a2fdc"
 },
 "open-mercato": {
 "checked": "2026-11-29",
 "image": "https://cdn.prod.website-files.com/69a97e33d587824eef365d83/69b16891c7299bff733f1851_og-image.jpg"
 },
 "open-minis": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "open-net-worth": {
 "checked": "2026-12-16",
@@ -383,7 +383,7 @@
 "image": "https://cdn.openagentai.org/img/openagent.png"
 },
 "openagents": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://openagents.org/images/og/og-card.png"
 },
 "openagi-aiplanet-com": {
@@ -435,7 +435,7 @@
 "image": "https://web.openbsp.dev/logo-512x512.png"
 },
 "opencat-quadruped-robot": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "openchamber": {
 "checked": "2026-12-24",
@@ -515,7 +515,7 @@
 }
 },
 "opencsg": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "opencursor": {
 "checked": "2026-12-25",
@@ -611,15 +611,20 @@
 "checked": "2026-12-04"
 },
 "openhealth": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "openilink": {
 "checked": "2026-11-30",
 "image": "https://openilink.com/og-image.png"
 },
 "openknowledge": {
-"checked": "2026-11-26",
-"image": "https://openknowledge.ai/marketing-assets/og"
+"checked": "2026-12-26",
+"image": "https://openknowledge.com/marketing-assets/og",
+"pricing": {
+"free": true,
+"trial": true,
+"url": "https://openknowledge.com/pricing"
+}
 },
 "openllm": {
 "checked": "2026-12-24"
@@ -678,7 +683,7 @@
 "image": "https://openmontage.video/og-card.png?v=night-036"
 },
 "openmoss": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://openmoss.ai/assets/img/og-image.png"
 },
 "openmythos": {
@@ -766,7 +771,7 @@
 "checked": "2026-12-23"
 },
 "openscience": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://www.openscience.sh/og.jpg"
 },
 "openseo": {
@@ -884,7 +889,7 @@
 }
 },
 "opera-o-serenata-de-amor": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "operit-ai": {
 "checked": "2026-12-24",
@@ -918,7 +923,7 @@
 }
 },
 "oracle": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://askoracle.sh/social-card.png"
 },
 "orange-data-mining": {

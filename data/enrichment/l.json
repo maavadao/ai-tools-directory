@@ -77,8 +77,8 @@
 "checked": "2026-11-27"
 },
 "langwatch": {
-"checked": "2026-11-26",
-"image": "https://langwatch.ai/logo-white.png",
+"checked": "2026-12-26",
+"image": "https://langwatch.ai/og/default.png",
 "pricing": {
 "free": true,
 "url": "https://langwatch.ai/pricing"
@@ -109,7 +109,7 @@
 }
 },
 "latitude-llm": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://latitude.so/images/og-image.png",
 "pricing": {
 "currency": "USD",
@@ -160,7 +160,7 @@
 "checked": "2026-12-22"
 },
 "learn-prompting": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "learnhouse": {
 "checked": "2026-11-28",
@@ -251,7 +251,7 @@
 "image": "https://www.libreyolo.com/opengraph-image"
 },
 "lichtfeld-studio": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://lichtfeld.io/static/social-preview.png"
 },
 "life-k-line-k": {
@@ -289,7 +289,7 @@
 "image": "https://limeai.run/images/editorial/blog-agent.webp"
 },
 "limix": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "lindy": {
 "checked": "2026-12-22",
@@ -302,7 +302,7 @@
 }
 },
 "linkedin-skills": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://cccrafts.ai/images/ccc-logo.png"
 },
 "litellm": {
@@ -310,7 +310,7 @@
 "image": "https://cdn.prod.website-files.com/69eb241da3f923869c226875/6abea2df3acf85b946e5ab7d_litellm-og-2026.png"
 },
 "liveblocks": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://liveblocks.io/images/social-images/social-image.png",
 "pricing": {
 "currency": "USD",
@@ -351,13 +351,13 @@
 "checked": "2026-12-24"
 },
 "llm-attacks": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "llm-colosseum": {
 "checked": "2026-11-30"
 },
 "llm-d": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://llm-d.ai/img/llm-d-social-card.jpg"
 },
 "llm-gateway": {
@@ -404,11 +404,11 @@
 "image": "https://framerusercontent.com/assets/23wYSDFvfVgijx9jM1Roq3r1qHQ.png"
 },
 "llplayer": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "lm-studio-bionic": {
-"checked": "2026-11-26",
-"image": "https://files.lmstudio.ai/bionic/lm-studio-bionic-og.jpg",
+"checked": "2026-12-26",
+"image": "https://lmstudio.ai/assets/marketing/bionic/homepage-metallic-icon-light.jpg",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -420,7 +420,7 @@
 "checked": "2026-12-24"
 },
 "lmms-lab": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "lmno-lol": {
 "checked": "2026-12-01",
@@ -437,7 +437,7 @@
 }
 },
 "lmql": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "lobe-icons": {
 "checked": "2026-11-28",
@@ -489,7 +489,7 @@
 "image": "https://www.autonomi.dev/og-image.png"
 },
 "lollms-webui": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "loong": {
 "checked": "2026-12-04"

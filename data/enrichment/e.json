@@ -18,7 +18,7 @@
 "image": "https://echo.merit.systems/opengraph-image?46558957a8c6c5b5"
 },
 "echo-loop": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://www.echo-loop.top/og.png"
 },
 "echobird": {
@@ -94,7 +94,8 @@
 "checked": "2026-12-24"
 },
 "eko": {
-"checked": "2026-11-26"
+"checked": "2026-12-26",
+"image": "https://cdn.eazo.ai/branding/eazo-open-graph.png"
 },
 "elato-ai": {
 "checked": "2026-11-29",
@@ -164,7 +165,7 @@
 }
 },
 "embabel": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://hub.embabel.com/og-image.png"
 },
 "emcp-tools": {
@@ -233,6 +234,9 @@
 },
 "es617-s-blog": {
 "checked": "2026-12-03"
+},
+"espai-fun": {
+"checked": "2026-12-26"
 },
 "ethanyoq-ai-lab": {
 "checked": "2026-12-07",
@@ -306,7 +310,7 @@
 }
 },
 "excel-mcp-server": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://excelmcpserver.com/og.png"
 },
 "excelize": {
@@ -316,7 +320,7 @@
 "checked": "2026-12-03"
 },
 "executor": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://executor.sh/og-image.png",
 "pricing": {
 "trial": true,
@@ -324,7 +328,7 @@
 }
 },
 "executorch": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://raw.githubusercontent.com/dbort/executorch-logos/main/img/executorch-chip-logo.svg"
 },
 "expireddomains-com": {

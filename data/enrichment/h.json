@@ -1,6 +1,6 @@
 {
 "h2o-ai": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://assets.h2o.ai/f/295428656829522/056f7fed59/og-image-home-4c04d7a6c5.png"
 },
 "h4cker": {
@@ -52,8 +52,13 @@
 "checked": "2026-12-23"
 },
 "handsy-ai": {
-"checked": "2026-11-26",
-"image": "https://manina.ai/og/handsy.png"
+"checked": "2026-12-26",
+"image": "https://manina.ai/og/manina.png",
+"pricing": {
+"currency": "USD",
+"from": 4.99,
+"url": "https://manina.ai/pricing"
+}
 },
 "hang-zhang": {
 "checked": "2026-11-29"
@@ -413,7 +418,7 @@
 "image": "https://hueapp.io/og.jpg"
 },
 "hugedomains": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://static.hugedomains.com/images/hdv3-img/og_hugedomains.png"
 },
 "hugging-face": {
@@ -458,7 +463,7 @@
 "image": "https://hunk.dev/og.png"
 },
 "hunter-zhang": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://huaizheng.xyz/opengraph-image.jpg?08cbfb4bd54383b5"
 },
 "hunyuan-tencent-com": {
@@ -494,8 +499,14 @@
 "image": "https://hyperframes.studio/og-home-2026-12-21.jpg"
 },
 "hyperresearch": {
-"checked": "2026-11-26",
-"image": "https://hyperresearch.ai/og/default.png"
+"checked": "2026-12-26",
+"image": "https://hyperresearch.ai/og/home.png",
+"pricing": {
+"currency": "USD",
+"from": 20.0,
+"trial": true,
+"url": "https://hyperresearch.ai/pricing"
+}
 },
 "hyperswarm": {
 "checked": "2026-11-29",

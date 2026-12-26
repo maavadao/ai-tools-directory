@@ -57,8 +57,8 @@
 "image": "https://baseten-preview.mintlify.site/_mintlify/api/og/v2?division=Get+started&title=Baseten+overview&description=Call+hosted+models%2C+deploy+and+train+your+own%2C+and+run+agent+code+in+sandboxes+on+Baseten.&theme=f1742fe7bb39061de9e2e730&signature=91ada38d804bdd830bad73a960717a1dc60e19929c93b1a89da501923c8f54ee"
 },
 "basic-memory": {
-"checked": "2026-11-26",
-"image": "https://basicmemory.com/_og/d/h_630,a_~QmxhY2sgRnJpZGF5IHNhbGU6IDUwJSBvZmYgQmFzaWMgTWVtb3J5IENsb3VkIGV2ZXJ5IG1vbnRoIGZvciAxMiBtb250aHMgd2l0aCBjb2RlIEJMQUNLRlJJREFZLiBCaWxsZWQgbW9udGhseSwgY2FuY2VsIGFueXRpbWUuIEVuZHMgTW9uZGF5LCBOb3ZlbWJlciAzMCBhdCAxMTo1OSBQTSBQVC4,c_BlackFriday,path_basicmemory.com,name_Black+Friday,percentOff_50,months_12,code_BLACKFRIDAY,endsLabel_~TW9uZGF5LCBOb3ZlbWJlciAzMCBhdCAxMTo1OSBQTSBQVA,plans_~Q2xvdWQ6MTksUHJvOjk5LEJ1c2luZXNzOjI0OQ,s_sJPXKcmdGjXa04dE.png",
+"checked": "2026-12-26",
+"image": "https://basicmemory.com/_og/d/h_630,a_Basic+Memory+page+preview,c_BasicMemory,title_Basic+Memory,description_~RXZlcnkgQUkgYWdlbnQgc3RhcnRzIGZyb20gemVyby4gQmFzaWMgTWVtb3J5IGdpdmVzIHlvdXIgYWdlbnRzIGFuZCB5b3VyIHRlYW0gb25lIHNoYXJlZCBtZW1vcnkgaW4gcGxhaW4gTWFya2Rvd24gZmlsZXMgeW91IG93biwgYWNyb3NzIENsYXVkZSwgQ2hhdEdQVCwgQ29kZXgsIEN1cnNvciwgYW5kIGFueSBNQ1AgY2xpZW50LiBPcGVuIHNvdXJjZSwgd2l0aCBjbG91ZCBwbGFucyBmb3IgdGVhbXMu,path_basicmemory.com,s_GJ_mx7B5Ta-rBM2i.png",
 "pricing": {
 "currency": "USD",
 "from": 19.0,
@@ -91,7 +91,7 @@
 "checked": "2026-11-27"
 },
 "beatai": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "beautiful": {
 "checked": "2026-12-22",
@@ -110,7 +110,7 @@
 "checked": "2026-11-29"
 },
 "behaviortree-cpp": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "beikeshop": {
 "checked": "2026-11-29",
@@ -189,7 +189,7 @@
 "checked": "2026-12-03"
 },
 "biomni": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://biomni.stanford.edu/logo.png"
 },
 "bionic-gpt": {
@@ -342,7 +342,7 @@
 }
 },
 "bottender": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://bottender.js.org/img/og-image.png"
 },
 "boyuan-chen-homepage": {
@@ -350,7 +350,7 @@
 "image": "https://boyuan.space/images/about-img.jpg"
 },
 "bragai": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "bragai-dev": {
 "checked": "2026-12-03"
@@ -388,7 +388,7 @@
 }
 },
 "browser-agent": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://magnitude.dev/og-image.png"
 },
 "browser-mcp": {

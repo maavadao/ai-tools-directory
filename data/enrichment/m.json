@@ -3,7 +3,7 @@
 "checked": "2026-12-23"
 },
 "maaframework": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://maafw.com/maafw.png"
 },
 "macai": {
@@ -26,7 +26,7 @@
 "checked": "2026-11-29"
 },
 "macro": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://macro.com/og/home-unified-2026-10-27.png",
 "pricing": {
 "free": true,
@@ -101,7 +101,7 @@
 "checked": "2026-12-22"
 },
 "magicrew": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://www.magicrew.ai/web/og-image.png"
 },
 "magicschool": {
@@ -236,8 +236,7 @@
 }
 },
 "marqo": {
-"checked": "2026-11-26",
-"image": "https://www.marqo.ai/assets/og/og-home.png"
+"checked": "2026-12-26"
 },
 "masterdexter": {
 "checked": "2026-11-27"
@@ -309,7 +308,7 @@
 "image": "https://personal-1d37018d.mintlify.site/_mintlify/api/og/v2?division=Getting+Started&title=MCP+Atlassian&description=Connect+AI+assistants+to+Jira+and+Confluence+%E2%80%94+search%2C+create%2C+update+issues+and+pages+via+MCP&theme=621b4fe73156f62fe367a55b&signature=fa3eb042ec6c3debde811bd799539eb14fe84a7cdfff44b9bcb37cc07fb487f8"
 },
 "mcp-c-sdk-documentation": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "mcp-can": {
 "checked": "2026-12-04"
@@ -347,7 +346,7 @@
 "checked": "2026-12-24"
 },
 "mcp-ui": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://mcpui.dev/og-image.png"
 },
 "mcp-use": {
@@ -467,10 +466,11 @@
 "image": "https://github.com/user-attachments/assets/0529764f-a009-4e17-8947-63c7c96075a5"
 },
 "memgraph": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://memgraph.com/images/web/memgraph-web-ogimage.jpg",
 "pricing": {
-"free": true,
+"currency": "USD",
+"from": 49.0,
 "trial": true,
 "url": "https://memgraph.com/pricing"
 }
@@ -583,7 +583,7 @@
 "image": "https://framerusercontent.com/images/IGFgdoGdArr78ab5BosoZEfp0jg.jpg"
 },
 "metalbear": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://metalbear.com/og-home.png"
 },
 "metascreener": {
@@ -863,7 +863,7 @@
 }
 },
 "mng-bz": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "mobile-next": {
 "checked": "2026-12-24",
@@ -900,7 +900,7 @@
 "image": "https://www.genmo.ai/media/social/home.png"
 },
 "mockserver": {
-"checked": "2026-11-26",
+"checked": "2026-12-26",
 "image": "https://www.mock-server.com/images/social-card.png"
 },
 "modal-examples": {
@@ -948,7 +948,7 @@
 "image": "https://momozi.cc/momozi/avatar.png"
 },
 "monkeycode": {
-"checked": "2026-11-26"
+"checked": "2026-12-26"
 },
 "moondream": {
 "checked": "2026-12-24",
