@@ -1,0 +1,12 @@
+name = "Shuka Planet"
+description = "Free AI subscription price comparison (ChatGPT Plus, Claude, Gemini, Grok, Cursor) with dated quotes, warranty terms and a no-key JSON API; operator also sells subscriptions, labelled separately."
+category = "other"
+website = "https://shukaplanet.com/en/"
+pricing = "free"
+pricing_url = "https://shukaplanet.com/en/"
+pricing_checked = 2026-12-26
+open_source = true
+repository = "https://github.com/xwdeshenghuo/ai-subscription-buying-guide"
+platforms = ["web", "api"]
+tags = ["pricing", "comparison", "subscriptions", "llms-txt"]
+added = 2026-12-26
