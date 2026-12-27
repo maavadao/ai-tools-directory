@@ -19,7 +19,7 @@
 "image": "https://tabularis.dev/img/og.png"
 },
 "takumi": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://takumi.kane.tw/images/twitter-images/og-image.png"
 },
 "talk2arxiv": {
@@ -104,7 +104,7 @@
 "image": "https://telegram.org/img/t_logo_2x.png"
 },
 "telegram-bot-sdk": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://telegram-bot-sdk.com/img/social-card.jpg"
 },
 "telegram-search": {
@@ -136,7 +136,7 @@
 "image": "https://www.tensorflow.org/static/images/tf_logo_social.png"
 },
 "tensorflow-docs": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "tensorfold": {
 "checked": "2026-11-30",
@@ -259,7 +259,7 @@
 "checked": "2026-12-24"
 },
 "the-python-code": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://thepythoncode.com/media/articles/handling-files-in-python-using-os-module.jpg"
 },
 "the-system-design-newsletter": {
@@ -345,7 +345,7 @@
 }
 },
 "tidb-ai": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "tiden": {
 "checked": "2026-12-23",
@@ -418,7 +418,7 @@
 "image": "https://tmuxai.dev/og/main.png"
 },
 "toad": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://batrachian.ai/images/toad-social.jpeg"
 },
 "tock": {
@@ -487,11 +487,10 @@
 "image": "https://torchgeo.org/brand/seattle-s2.png"
 },
 "towhee": {
-"checked": "2026-11-27",
-"image": "https://assets.zilliz.com/mate_image_towhee_1e30ff876e.png"
+"checked": "2026-12-27"
 },
 "tracecat": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "pricing": {
 "free": true,
 "url": "https://www.tracecat.com/pricing"
@@ -602,7 +601,7 @@
 "image": "https://trueforge.mintlify.site/_mintlify/api/og/v2?division=Getting+Started&title=TrueForge&description=TrueForge+is+an+open-source+agent+harness+%E2%80%94+the+runtime+layer+that+turns+an+LLM+into+a+working+agent%2C+with+MCP+tools%2C+skills%2C+sandboxing%2C+approvals%2C+and+subagen&theme=4c634977f508f47e2ec8df92&signature=00ddac73af1ed1801a2a897dea3a9c0b5ee0d4011d990c45269712c5e291baa9"
 },
 "trulens": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://www.trulens.org/assets/images/og-card.png"
 },
 "trustgraph": {
@@ -619,7 +618,7 @@
 }
 },
 "ttime": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://ttime.timerecord.cn/img/png/translate-dark-light.png"
 },
 "ttsvoicewizard-com": {
@@ -650,7 +649,7 @@
 "image": "https://turinglang.org/assets/logo/turing-text-logo.jpg"
 },
 "turix": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://ngtechai.com/og-default.svg"
 },
 "turn-websites-into-apis": {
@@ -658,7 +657,7 @@
 "image": "https://reverseapi.dev/reverse-api-banner.png"
 },
 "tutti": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://tutti.sh/cdn-cgi/image/format=auto,quality=85/_static/official/img/social-share-card.webp"
 },
 "tuui": {
@@ -675,7 +674,7 @@
 "image": "https://framerusercontent.com/images/Bx7YhgGepAKMIrXwqHHdtPPeWQ.jpg"
 },
 "twinny": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://twinny.dev/og.png",
 "pricing": {
 "trial": true,

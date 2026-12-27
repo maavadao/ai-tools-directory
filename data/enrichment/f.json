@@ -39,7 +39,7 @@
 }
 },
 "fantastic-admin": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "faraday": {
 "checked": "2026-12-25",
@@ -135,7 +135,7 @@
 "image": "https://1team.top/brand/1team-icon.png"
 },
 "ffcv": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "fff": {
 "checked": "2026-12-24"
@@ -281,10 +281,10 @@
 "checked": "2026-12-16"
 },
 "flyde": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "flyenv": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://oss.macphpstudy.com/image/app-icon.png"
 },
 "flypython": {
@@ -305,7 +305,7 @@
 "image": "https://fojin.app/og-image.png"
 },
 "folkbench": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://folkbench.com/share/site/image"
 },
 "folo": {
@@ -313,7 +313,7 @@
 "image": "https://app.folo.is/og-image.png"
 },
 "foolbox": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "forecast-arena-unofficial": {
 "checked": "2026-12-08"
@@ -438,7 +438,8 @@
 }
 },
 "fuxi": {
-"checked": "2026-11-27"
+"checked": "2026-12-27",
+"image": "https://fuxicode.com/og-image.png"
 },
 "fuyao-aicubes-cn": {
 "checked": "2026-12-11"

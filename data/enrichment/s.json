@@ -114,7 +114,7 @@
 }
 },
 "scriberr-ecosystem": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "sd-ppp": {
 "checked": "2026-11-28",
@@ -163,7 +163,7 @@
 "checked": "2026-12-01"
 },
 "seekdb": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "seekstorm": {
 "checked": "2026-11-29",
@@ -227,7 +227,7 @@
 "image": "https://sentient-os.ai/sentient-link-preview-20261008.jpg"
 },
 "sentrux": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "pricing": {
 "currency": "USD",
 "free": true,
@@ -289,7 +289,7 @@
 "checked": "2026-11-28"
 },
 "shipswift": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://shipswift.app/og-image.jpg"
 },
 "shisei": {
@@ -301,7 +301,7 @@
 "image": "https://shob.olova.dev/og-image.png"
 },
 "sie": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://superlinked.com/og/home.png"
 },
 "sigmap": {
@@ -313,7 +313,7 @@
 "image": "https://app.useagent.org/og.png"
 },
 "signals-forwardfuture-com": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "signoz": {
 "checked": "2026-12-23",
@@ -504,7 +504,7 @@
 "image": "https://www.social-media-skills.com/og.jpg"
 },
 "socraticode-cloud": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://socraticode.cloud/socraticode_logo.png",
 "pricing": {
 "currency": "USD",
@@ -564,7 +564,7 @@
 "image": "https://trysoup.dev/opengraph-image?1f95e0264d2d80a2"
 },
 "source-robotics": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "sourcegraph": {
 "checked": "2026-12-23",
@@ -790,7 +790,7 @@
 }
 },
 "stemroller": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://www.stemroller.com/img/og-image.png"
 },
 "stereos": {
@@ -840,7 +840,7 @@
 "checked": "2026-12-09"
 },
 "stylegan2-pytorch": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "stylekit": {
 "checked": "2026-12-04",
@@ -881,7 +881,7 @@
 }
 },
 "suno-api": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "supabase": {
 "checked": "2026-12-23",
@@ -1059,7 +1059,7 @@
 "image": "https://www.swarmclaw.ai/og-image.png"
 },
 "swarmpit": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://swarmpit.io/img/background.jpg"
 },
 "swarmvault": {
@@ -1086,7 +1086,7 @@
 "image": "https://swiftide.rs/og.png"
 },
 "swirl-ai": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://swirlaiconnect.com/images/og-swirl5.png"
 },
 "switch-ai": {

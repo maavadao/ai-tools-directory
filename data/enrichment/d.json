@@ -58,7 +58,8 @@
 "image": "https://danielapoliveira.com/wp-content/uploads/2024/08/android-chrome-512x512-1.png"
 },
 "danijar-hafner": {
-"checked": "2026-11-27"
+"checked": "2026-12-27",
+"image": "https://danijar.com/asset/danijar2.jpg"
 },
 "dapr": {
 "checked": "2026-12-23",
@@ -147,8 +148,8 @@
 "checked": "2026-12-22"
 },
 "dbhub": {
-"checked": "2026-11-27",
-"image": "https://dbhub.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=DBHub+%E2%80%94+Universal+database+MCP.+Minimal+context+overhead.&description=Connect+your+AI+assistant+to+PostgreSQL%2C+MySQL%2C+SQL+Server%2C+MariaDB%2C+Oracle%2C+ClickHouse%2C+and+SQLite+with+a+minimal%2C+token-efficient+MCP+server.&theme=d218cefc905ccb4de52d6f3d&signature=328ebcb3c1b03611791598f9a481a91eafa25bbd5c42207ca807a17d59892b79"
+"checked": "2026-12-27",
+"image": "https://dbhub.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=DBHub+%E2%80%94+Universal+database+MCP.+Minimal+context+overhead.&description=Connect+your+AI+assistant+to+PostgreSQL%2C+MySQL%2C+and+other+databases+with+a+minimal%2C+token-efficient+MCP+server.&theme=3ca0fbf2821df39252084143&signature=e22fa91c3c68844a4c77cd6b58230c0c5b0a0949ace0faaeabe584fc2c818b84"
 },
 "dbx": {
 "checked": "2026-12-23",
@@ -166,7 +167,7 @@
 "checked": "2026-12-04"
 },
 "deep-chat": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://raw.githubusercontent.com/OvidijusParsiunas/deep-chat/main/assets/readme/social-media-4.png"
 },
 "deep-learning-interviews": {
@@ -176,8 +177,8 @@
 "checked": "2026-12-03"
 },
 "deep-prove": {
-"checked": "2026-11-27",
-"image": "https://cdn.prod.website-files.com/6626eae60883543ea2814ed0/6ada8dcedbcfbf478b2e710a_lagrange-og-2026-15-9m.webp"
+"checked": "2026-12-27",
+"image": "https://cdn.prod.website-files.com/6626eae60883543ea2814ed0/6b207dfdf2ee836d4dd7155c_lagrange-og-home-navy-2026-12.jpg"
 },
 "deep-research": {
 "checked": "2026-12-26"
@@ -251,7 +252,7 @@
 "checked": "2026-12-01"
 },
 "deepnote": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://deepnote.com/_next/static/media/og-image.a724d03f.png",
 "pricing": {
 "currency": "USD",
@@ -347,7 +348,7 @@
 }
 },
 "deta-surf": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://opengraph.b-cdn.net/production/images/fe1c7dec-9d68-436d-bd63-a95eefa43465.png?token=YelScdl-Ww1APx4IJfcUcacNJScisgb7AIDbvvKrFj0&height=675&width=1200&expires=33284440757"
 },
 "detikzify": {
@@ -431,7 +432,7 @@
 "checked": "2026-12-03"
 },
 "distilabel-argilla-io": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "ditto": {
 "checked": "2026-12-03"

@@ -40,8 +40,7 @@
 "checked": "2026-12-12"
 },
 "generate-custom-ai-avatar": {
-"checked": "2026-11-27",
-"image": "https://photoshot-3z3z4n2jg-baptiste-adriens-projects.vercel.app/Generate%20AI%20avatars%20that%20perfectly%20capture%20your%20unique%20style.%20Write%20a%20prompt%20and%20let%20our%20Dreambooth%20and%20Stable%20diffusion%20technology%20do%20the%20rest."
+"checked": "2026-12-27"
 },
 "generated-computers": {
 "checked": "2026-12-06"
@@ -135,7 +134,7 @@
 "image": "https://usegitai.com/opengraph-image-12jlf3?ffdf9fbaf76a0327"
 },
 "gitagent": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://gitagent.sh/og-banner-2.png"
 },
 "gitdiagram": {
@@ -202,7 +201,7 @@
 "checked": "2026-12-24"
 },
 "goclaw": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://goclaw.sh/logo/goclaw-og.png"
 },
 "gocv": {
@@ -219,7 +218,7 @@
 "checked": "2026-12-03"
 },
 "golutra": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "gomodel": {
 "checked": "2026-11-30",
@@ -372,7 +371,7 @@
 }
 },
 "graphjin": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://deeporg.io/og/deeporg-site-og.png"
 },
 "graspnet": {

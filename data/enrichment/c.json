@@ -73,7 +73,7 @@
 "image": "https://www.thomsonreuters.com/content/dam/ue/en-us/images/product-images/248901.png.transform/rect-768/q90/image.png"
 },
 "catalyst": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://catalyst-team.com/images/icon_hu5e987f2991281c7aa1a91620f0bb3847_57910_512x512_fill_lanczos_center_2.png"
 },
 "catboost": {
@@ -162,7 +162,7 @@
 "image": "https://chainer.org/images/logo.png"
 },
 "chainforge": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "chandan-singh": {
 "checked": "2026-11-30",
@@ -186,7 +186,7 @@
 "image": "https://chatjs.dev/opengraph-image.jpg?opengraph-image.0~s_7-uvq3n.b.jpg?dpl=dpl_8Jxt9aabegrDqZ3LYkGUmB7PpCTA"
 },
 "chat-plexpt-com": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "chat-sdk": {
 "checked": "2026-11-28",
@@ -251,7 +251,7 @@
 "checked": "2026-11-30"
 },
 "chatgpt-telegram-workers": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "chatgpt-vue3-light-mvp": {
 "checked": "2026-12-04"
@@ -286,7 +286,7 @@
 "image": "https://cherryai.com/images/social-card.png"
 },
 "cheshire-cat-ai": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://cheshirecat.ai/_astro/cheshirecatai-cover-social.Bq1qrWeJ.jpg"
 },
 "chip-huyen": {
@@ -297,7 +297,7 @@
 "image": "https://chisle.jaypokale.me/opengraph-image?374b5b1613994884"
 },
 "chitu-ai": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "chongluadao": {
 "checked": "2026-12-03",
@@ -335,7 +335,7 @@
 }
 },
 "claraverse": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://claraverse.space/images/blog/clara-blog-announcement.png"
 },
 "clarity-ai": {
@@ -434,7 +434,7 @@
 "image": "https://claudesettings.com/og-settings.png"
 },
 "claude-tracker": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://claudetracker.com/assets/social-card.png?v=2026-11-24"
 },
 "claudebar": {
@@ -489,7 +489,7 @@
 "checked": "2026-12-04"
 },
 "clawpanel": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://claw.qt.cool/static/img/logo-128.png"
 },
 "clawskills-sh": {
@@ -578,7 +578,7 @@
 "image": "https://cloakbrowser.dev/images/logo.png"
 },
 "clodds": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "clodex": {
 "checked": "2026-12-03"
@@ -594,7 +594,7 @@
 }
 },
 "cloudpods": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://www.cloudpods.org/img/docusaurus-social-card.jpg"
 },
 "cloudroom": {
@@ -799,8 +799,8 @@
 "checked": "2026-11-29"
 },
 "comic-translate": {
-"checked": "2026-11-27",
-"image": "https://comic-translate.com/favicon.ico"
+"checked": "2026-12-27",
+"image": "https://comictranslate.com/favicon.ico"
 },
 "coming-soon": {
 "checked": "2026-12-05",
@@ -989,7 +989,7 @@
 "checked": "2026-12-25"
 },
 "cortex-docs": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "cosmoedge": {
 "checked": "2026-11-29",
@@ -1021,7 +1021,7 @@
 }
 },
 "course-content": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "course-content-dl": {
 "checked": "2026-12-03"
@@ -1107,14 +1107,8 @@
 "image": "https://crucix.live/og-image.png"
 },
 "crystal": {
-"checked": "2026-11-27",
-"image": "https://nimbalyst.com/og-image.png",
-"pricing": {
-"currency": "USD",
-"free": true,
-"from": 20.0,
-"url": "https://nimbalyst.com/pricing/"
-}
+"checked": "2026-12-27",
+"image": "https://nimbalyst.com/og-image.png"
 },
 "cs329z": {
 "checked": "2026-12-07"
@@ -1146,7 +1140,7 @@
 }
 },
 "cube-computer": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://cube.computer/og-mini.jpg",
 "pricing": {
 "currency": "USD",
@@ -1235,7 +1229,7 @@
 "image": "https://www.cyberagi.ai/og/home.png"
 },
 "cyberstrike": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://cyberstrike.io/og-image.jpg",
 "pricing": {
 "currency": "USD",
@@ -1250,8 +1244,8 @@
 "image": "https://www.cygnuxlabs.com/images/brand/lab-blackhole.jpg"
 },
 "cylonjs-com": {
-"checked": "2026-11-27",
-"image": "https://cdn.xoilacvcm.tv/2025/05/xoilac365-tv.png"
+"checked": "2026-12-27",
+"image": "https://cdn.xoilac-linkbongda.cc/2025/05/xoilac365-tv.png"
 },
 "cyrene": {
 "checked": "2026-12-03",

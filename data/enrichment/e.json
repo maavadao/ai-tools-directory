@@ -41,7 +41,7 @@
 "image": "https://tts.travisvn.com/og-image.jpg"
 },
 "edgeever": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://edgeever.org/_astro/edgeever-hero-v8.B0Ze4MNl_ZHV72D.jpg"
 },
 "edgequake": {
@@ -53,7 +53,7 @@
 "image": "https://www.editbanana.net/banana.jpg"
 },
 "efak": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "ego-lite": {
 "checked": "2026-12-23",
@@ -66,7 +66,7 @@
 "checked": "2026-12-03"
 },
 "eidos-file": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://eidos.space/images/og-eidos-cross-platform.jpg"
 },
 "eigenflux": {
@@ -87,8 +87,15 @@
 "checked": "2026-12-24"
 },
 "eiten": {
-"checked": "2026-11-27",
-"image": "https://tradytics.com/api/v2/og/home.png"
+"checked": "2026-12-27",
+"image": "https://tradytics.com/api/v2/og/home.png?v=home-arch-1",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 39.0,
+"trial": true,
+"url": "https://tradytics.com/compare/options-flow-pricing-compared"
+}
 },
 "ekko-studio": {
 "checked": "2026-12-24"
@@ -226,7 +233,7 @@
 "checked": "2026-11-29"
 },
 "erlich-liu": {
-"checked": "2026-11-27"
+"checked": "2026-12-27"
 },
 "ernie-blog": {
 "checked": "2026-12-25",
@@ -265,7 +272,7 @@
 "image": "https://eval.ai/dist/images/evalai-cover.png"
 },
 "eventcatalog": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "image": "https://www.eventcatalog.dev/img/opengraph-2026-v2.png"
 },
 "evermind": {
