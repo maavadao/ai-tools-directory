@@ -112,7 +112,8 @@
 "checked": "2026-12-23"
 },
 "omai": {
-"checked": "2026-11-28"
+"checked": "2026-12-28",
+"image": "https://platform.om-ai.com/share-card.jpg"
 },
 "omi-ai": {
 "checked": "2026-12-24"
@@ -175,7 +176,7 @@
 "checked": "2026-12-22"
 },
 "one-hub": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "onebox": {
 "checked": "2026-12-01",
@@ -442,9 +443,12 @@
 "image": "https://openchamber.dev/og/en.png"
 },
 "openchatcut": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://openchatcut.com/opengraph-image.png",
 "pricing": {
+"currency": "USD",
+"free": true,
+"from": 8.25,
 "trial": true,
 "url": "https://openchatcut.com/pricing"
 }
@@ -738,7 +742,7 @@
 "image": "https://openpets.dev/og-home.webp"
 },
 "openpipe": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "openportal": {
 "checked": "2026-12-03"
@@ -868,7 +872,7 @@
 }
 },
 "openwolf": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "openwork": {
 "checked": "2026-12-23",
@@ -982,7 +986,7 @@
 }
 },
 "orkas": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://orkas.ai/res/og.jpg",
 "pricing": {
 "currency": "USD",
@@ -991,7 +995,7 @@
 }
 },
 "ort-docs": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://ort.pyke.io/og/il7asoJjJEMhngUeSt4tHVu8Zxx4EFG_FDeJfL3-oPE.png"
 },
 "ory-corp": {
@@ -1011,11 +1015,11 @@
 "image": "https://osmedeus.org/banner.png"
 },
 "osqp": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "ossinsight": {
-"checked": "2026-11-28",
-"image": "https://ossinsight.io/seo-widgets-homepage.jpeg"
+"checked": "2026-12-28",
+"image": "https://ossinsight.io/opengraph-image?c644de756da4d4ce"
 },
 "otter-meeting-agent": {
 "checked": "2026-12-22",

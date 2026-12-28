@@ -86,16 +86,15 @@
 "checked": "2026-11-30"
 },
 "paperlib": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "papermorph": {
 "checked": "2026-12-01",
 "image": "https://papermorph.diamonddoge.org/assets/bookshelf.webp"
 },
 "papersgpt": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "pricing": {
-"free": true,
 "trial": true,
 "url": "https://www.papersgpt.com/en/pricing"
 }
@@ -193,13 +192,8 @@
 "checked": "2026-12-03"
 },
 "penecho": {
-"checked": "2026-11-28",
-"image": "https://penecho.ai/og.png",
-"pricing": {
-"currency": "USD",
-"from": 2.99,
-"url": "https://penecho.ai/pricing.html"
-}
+"checked": "2026-12-28",
+"image": "https://penecho.ai/og.png"
 },
 "penguinharness": {
 "checked": "2026-12-27",
@@ -210,8 +204,8 @@
 "image": "https://pentagi.com/opengraph-image"
 },
 "pentest-ai": {
-"checked": "2026-11-28",
-"image": "https://pentestai.xyz/social-post.jpeg"
+"checked": "2026-12-28",
+"image": "https://pentestai.xyz/social-post.jpeg?v=2"
 },
 "peon-ping": {
 "checked": "2026-12-26",
@@ -286,7 +280,7 @@
 "image": "https://phonedriver.dev/assets/og-home.png"
 },
 "photodemon": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "photonix-photo-manager": {
 "checked": "2026-11-29",
@@ -370,7 +364,7 @@
 "image": "https://cdn.qiita.com/assets/qiita-ogp-3b6fcfdd74755a85107071ffc3155898.png"
 },
 "pinvou-com": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "pipecat": {
 "checked": "2026-12-23"
@@ -448,17 +442,17 @@
 "image": "https://holocron.so/api/og?title=Let+Agents+Control+Your+Real+Chrome+Browser&description=Control+your+real+Chrome+browser+with+Playwright+from+an+agent%2C+CLI%2C+or+MCP+server.+Keep+logins%2C+cookies%2C+and+extensions.+No+headless+Chrome.&icon=https%3A%2F%2Fplaywriter.dev%2Ffavicon-32.png&siteName=Playwriter&pageLabel=playwriter.dev%2F"
 },
 "plexe": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://plexe.ai/plexegodmode.png"
 },
 "pluely": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://pluely.com/og.png",
 "pricing": {
 "currency": "USD",
 "free": true,
 "from": 15.0,
-"url": "https://pluely.com/pricing?plan=yearly"
+"url": "https://pluely.com/pricing"
 }
 },
 "pocket-tank": {
@@ -481,7 +475,7 @@
 }
 },
 "polyglot-docs": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "polylane": {
 "checked": "2026-12-22",
@@ -518,7 +512,7 @@
 "image": "https://picovoice.ai/og_images/og_picovoice_logo.png"
 },
 "portaljs": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://www.portaljs.com/static/img/seo.webp",
 "pricing": {
 "free": true,
@@ -583,7 +577,7 @@
 "checked": "2026-12-25"
 },
 "prism": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://prismphp.com/assets/og-image.png?v=3"
 },
 "prismer-cloud": {
@@ -622,7 +616,7 @@
 "image": "https://projectmem.dev/og-mark.png"
 },
 "proma": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "prompt-always200-com": {
 "checked": "2026-12-22"
@@ -647,7 +641,7 @@
 "image": "https://cdn.prod.website-files.com/6a611a0f9b2f5a421e1295f8/6a9821b422982e793adb1437_OPEN%20GRAPH.png"
 },
 "promptbin": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "promptdriven-ai": {
 "checked": "2026-12-03",
@@ -710,7 +704,7 @@
 "image": "https://ptero.pro/wp-content/uploads/2026/11/ptero1-1.png"
 },
 "pubax": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "puck": {
 "checked": "2026-12-24",

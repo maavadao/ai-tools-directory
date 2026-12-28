@@ -15,7 +15,7 @@
 "image": "https://mlr3.mlr-org.com/logo.svg"
 },
 "machine-learning-refined": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://www.mlrefined.com/opengraph-image?bbd4dbbf99975ca7"
 },
 "machine-learning-systems": {
@@ -48,14 +48,14 @@
 "image": "https://runmaestro.ai/assets/og-marquee.png?v=4"
 },
 "maestro-roboflow-com": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "maestroskills-dev": {
 "checked": "2026-12-04",
 "image": "https://maestroskills.dev/og-image.png"
 },
 "mage": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "mage-ai": {
 "checked": "2026-12-24",
@@ -72,7 +72,7 @@
 "image": "https://magenta.withgoogle.com/assets/magenta-logo-card.jpg"
 },
 "magentic": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "maggy": {
 "checked": "2026-12-04",
@@ -214,7 +214,7 @@
 "image": "https://skillstore.io/og/home.png?v=2026-07-04-og-redesign"
 },
 "markflowy": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://www.markflowy.cc/social/markflowy-en.png"
 },
 "markstream-vue": {
@@ -340,7 +340,7 @@
 "image": "https://mcp.so/imgs/og-image.png"
 },
 "mcp-superassistant": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://mcpsuperassistant.ai/opengraph-image.jpg?714f3c3898d74ff5"
 },
 "mcp-typescript-sdk": {
@@ -361,7 +361,7 @@
 }
 },
 "mcphub": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://www.mcphub.app/opengraph-image",
 "pricing": {
 "free": true,
@@ -369,7 +369,7 @@
 }
 },
 "mcpjam": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://www.mcpjam.com/mcpjam-home-og-1200x630.png",
 "pricing": {
 "free": true,
@@ -454,7 +454,7 @@
 "image": "https://framerusercontent.com/assets/SA6k0ySXJfaEAN8wOQGHz3eQI.png"
 },
 "memanto-by-moorcheh": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://memanto.ai/OG-banner.png",
 "pricing": {
 "currency": "USD",
@@ -485,10 +485,11 @@
 "image": "https://memmachine.ai/img/MemMachine_logo-horizintal-blue.png"
 },
 "memmy-agent": {
-"checked": "2026-11-28"
+"checked": "2026-12-28",
+"image": "https://memmy.bot/assets/hero-memmy-landscape-poster.jpg"
 },
 "memoh": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://memoh.ai/og.jpg"
 },
 "memorax-code": {
@@ -669,7 +670,7 @@
 "image": "https://minari.farama.org/_static/img/robotics-github.png"
 },
 "mindforger": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "mindos": {
 "checked": "2026-12-04",
@@ -718,8 +719,8 @@
 "image": "https://www.strukto.ai/og-default.png"
 },
 "mirai-labs": {
-"checked": "2026-11-28",
-"image": "https://trymirai.com/images/og/default.jpg"
+"checked": "2026-12-28",
+"image": "https://trymirai.com/images/og/home.jpg"
 },
 "mirascope-com": {
 "checked": "2026-11-30",
@@ -760,7 +761,7 @@
 "image": "https://deeplearning.mit.edu/lex_fridman_lecture.jpg"
 },
 "mito": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://trymito.io/mito-og-banner.jpg",
 "pricing": {
 "currency": "USD",
@@ -793,7 +794,7 @@
 "checked": "2026-12-24"
 },
 "mlexpert": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://mlexpert.io/og/home",
 "pricing": {
 "currency": "USD",
@@ -1020,8 +1021,8 @@
 "image": "https://freebie.b-cdn.net/img/18-11-2026/1/spulsa-mpocash-neo.webp?v=1794977961"
 },
 "mrrss": {
-"checked": "2026-11-28",
-"image": "https://DevXDojo.github.io/MrRSS/assets/og.png"
+"checked": "2026-12-28",
+"image": "https://mrrss.ch3nyang.top/mrrss.png"
 },
 "mu": {
 "checked": "2026-12-04",

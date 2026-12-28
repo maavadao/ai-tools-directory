@@ -30,7 +30,7 @@
 "image": "https://academic-agent.cc/static/brand/social-preview.png"
 },
 "academic-humanizer": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "accompio-it-services": {
 "checked": "2026-11-30"
@@ -100,7 +100,7 @@
 "image": "https://www.adrianbulat.com/user/themes/asgard3/images/social/home-20e9fa6c68.png"
 },
 "advanced-nlp-with-spacy": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://course.spacy.io/social.jpg"
 },
 "aegis": {
@@ -251,7 +251,7 @@
 "image": "https://agent-notifications.com/agent-notifications-logo.png"
 },
 "agent-orchestrators": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://agent-orchestrators.com/og.png"
 },
 "agent-plugin": {
@@ -271,7 +271,7 @@
 "image": "https://agentrelay.com/og/agent-relay-home-v20261014.png"
 },
 "agent-router": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://theagentrouter.ai/img/brand/og-card@1200.png"
 },
 "agent-runtime-security": {
@@ -315,7 +315,7 @@
 "image": "https://www.agent-swarm.dev/api/og?title=Agent+Swarm%3A+the+open-source+company+OS&subtitle=Your+company%E2%80%99s+AI+team.+One+lead+agent%2C+many+workers%2C+one+shared+memory.&style=amber"
 },
 "agent-teams": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://agentteams.live/og-image-agent-teams-v7.png"
 },
 "agent-user-interaction-protocol": {
@@ -397,7 +397,7 @@
 "image": "https://aaskills.tech/social-card.png"
 },
 "agentic-context-engine": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://kayba.ai/images/og-default.png"
 },
 "agentic-qe-framework": {
@@ -475,7 +475,7 @@
 "image": "https://agentrq.com/assets/og-image.png"
 },
 "agents-anywhere": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://www.agents-anywhere.com/images/og-zh.png"
 },
 "agents-art": {
@@ -540,7 +540,7 @@
 "image": "https://cdn.prod.website-files.com/6a579d89b03d82eea4e0789b/6aca6785a5f11de6a5c8022f_agilerl-og-2026.png"
 },
 "agili-hacker-podcast": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "agixt": {
 "checked": "2026-12-27",
@@ -596,7 +596,7 @@
 "checked": "2026-11-29"
 },
 "ai-assisted-code-security-research": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://kritt.ai/social-card.png"
 },
 "ai-beat": {
@@ -614,15 +614,14 @@
 "image": "https://coding.stormzhang.ai/og.png"
 },
 "ai-coding-setup-manager": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "ai-collection": {
 "checked": "2026-12-24",
 "image": "https://thataicollection.com/img/images/thumbnail.jpeg"
 },
 "ai-compendium": {
-"checked": "2026-11-28",
-"image": "https://www.mlcompendium.com/~gitbook/image?url=https%3A%2F%2F83674056-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-Mgd48oS5_duTKOVE_Et%252Fsocialpreview%252FB4ZMp6jok3DexR2ccnHB%252Ftitle.webp%3Falt%3Dmedia%26token%3D1dbdacc1-561d-4853-aaf6-0ded7e093e63&width=1200&height=630&sign=470fba5ccdc6c276539eb5ca2109d964&sv=3"
+"checked": "2026-12-28"
 },
 "ai-daddy": {
 "checked": "2026-12-27",
@@ -636,7 +635,7 @@
 "checked": "2026-12-27"
 },
 "ai-elements": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "ai-elements-vue-com": {
 "checked": "2026-12-01",
@@ -650,7 +649,7 @@
 "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/ee0aaff6-3e4e-4900-88b4-a9b4a51ee2d6/landscape_Black_and_Green_Modern_General_Manager_LinkedIn_Banner__1584_x_630_px_.png"
 },
 "ai-engineering-academy": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "ai-engineering-from-scratch": {
 "checked": "2026-12-22",
@@ -685,7 +684,7 @@
 "image": "https://aihabitat.org/static/habitat-blue.png"
 },
 "ai-marketing-claude": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "ai-mcn-tv": {
 "checked": "2026-12-01",
@@ -695,7 +694,7 @@
 "checked": "2026-12-26"
 },
 "ai-ml-companion": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://aimlcompanion.ai/og-images/default.png"
 },
 "ai-native-database-for-llm": {
@@ -706,10 +705,10 @@
 "checked": "2026-12-03"
 },
 "ai-native-microservices-platform": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "ai-paper-notes": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "ai-poster-design": {
 "checked": "2026-12-26"
@@ -782,7 +781,7 @@
 "image": "https://aicon-studio.com/logo.png"
 },
 "aide": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://aide.nicepkg.cn/og-cover.png"
 },
 "aidea": {
@@ -827,7 +826,7 @@
 }
 },
 "aingdesk": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "aio-sandbox": {
 "checked": "2026-12-25",
@@ -1073,7 +1072,7 @@
 "image": "https://airflow.apache.org/images/feature-image.png"
 },
 "apache-burr-incubating": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "apache-casbin-gateway": {
 "checked": "2026-12-03",
@@ -1185,7 +1184,7 @@
 }
 },
 "arckit": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://arckit.org/og-image.png"
 },
 "arcreel": {
@@ -1299,7 +1298,7 @@
 }
 },
 "aso-skills": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://www.appeeky.com/opengraph-image?2a0398f49fb14af0",
 "pricing": {
 "currency": "USD",
@@ -1345,7 +1344,7 @@
 "checked": "2026-12-22"
 },
 "asyml": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "async-io": {
 "checked": "2026-12-27",
@@ -1495,7 +1494,7 @@
 "image": "https://www.awesomeaisecurity.com/og-awesome-ai-security-20260521.jpg"
 },
 "awesome-autoresearch": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://www.webfuse.com/og-image.png",
 "pricing": {
 "currency": "USD",
@@ -1523,7 +1522,7 @@
 "image": "https://www.spectr.to/opengraph-image?ad534c35b3e75365"
 },
 "awesome-llm-json": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "awesome-microsoft-copilot-prompts": {
 "checked": "2026-12-04",
@@ -1577,7 +1576,7 @@
 }
 },
 "awesome-streamlit-org-is-for-sale": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "awesome-weekly-robotics": {
 "checked": "2026-12-01",

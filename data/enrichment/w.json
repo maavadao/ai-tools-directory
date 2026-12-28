@@ -71,21 +71,20 @@
 "image": "https://www.webchatgpt.app/webchatgpt-social.png"
 },
 "webclaw": {
-"checked": "2026-11-28",
-"image": "https://webclaw.io/opengraph-image?88541a8c80af9312",
+"checked": "2026-12-28",
+"image": "https://webclaw.io/opengraph-image?8301a523a55376af",
 "pricing": {
-"currency": "USD",
-"from": 49.0,
+"free": true,
 "trial": true,
-"url": "https://webclaw.io/pricing"
+"url": "https://webclaw.io/tools/pricing-page-extractor"
 }
 },
 "webcmd": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://webcmd.dev/og.png?v=3"
 },
 "webgradients": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://webgradients.com/webgradients-og.jpg"
 },
 "webiny-js": {
@@ -255,12 +254,12 @@
 "image": "https://workbuddy.homes/og/workbuddy-guide.png"
 },
 "workflow-sdk": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://workflow-sdk.dev/og",
 "pricing": {
 "currency": "USD",
 "free": true,
-"from": 10.0,
+"from": 5.0,
 "trial": true,
 "url": "https://vercel.com/pricing"
 }

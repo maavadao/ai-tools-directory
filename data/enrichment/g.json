@@ -130,8 +130,8 @@
 "image": "https://giselles.ai/og.jpg"
 },
 "git-ai": {
-"checked": "2026-11-28",
-"image": "https://usegitai.com/opengraph-image-12jlf3?ffdf9fbaf76a0327"
+"checked": "2026-12-28",
+"image": "https://usegitai.com/og/docs/get-started/image.png"
 },
 "gitagent": {
 "checked": "2026-12-27",
@@ -229,10 +229,10 @@
 "image": "https://gonavi.org/screenshots/01-home-workbench.png"
 },
 "goodcase-ai": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "google-ai-for-developers": {
-"checked": "2026-11-28"
+"checked": "2026-12-28"
 },
 "google-cloud": {
 "checked": "2026-12-22",
@@ -327,7 +327,7 @@
 "checked": "2026-12-03"
 },
 "gpupixel": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://vitepress.dev/vitepress-og.jpg"
 },
 "gpustack": {
@@ -381,14 +381,14 @@
 "checked": "2026-12-25"
 },
 "grida": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "pricing": {
 "free": true,
 "url": "https://grida.co/pricing"
 }
 },
 "griptape": {
-"checked": "2026-11-28",
+"checked": "2026-12-28",
 "image": "https://cdn.prod.website-files.com/65d658559223871198e78bca/69a6e732e154609786d9e9cc_feb9d9ee07bfd00b321c90c53f7cfe3d_Open-Graph.png"
 },
 "groq": {
