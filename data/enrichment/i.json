@@ -24,7 +24,7 @@
 }
 },
 "icon": {
-"checked": "2026-11-29"
+"checked": "2026-12-29"
 },
 "ifixai": {
 "checked": "2026-12-22",
@@ -54,7 +54,7 @@
 "image": "https://img2threejs.io/og-cover.png"
 },
 "imgcook": {
-"checked": "2026-11-29"
+"checked": "2026-12-29"
 },
 "imgedify": {
 "checked": "2026-12-04",
@@ -107,8 +107,8 @@
 "checked": "2026-12-24"
 },
 "inferencex": {
-"checked": "2026-11-29",
-"image": "https://inferencex.semianalysis.com/og-image.png"
+"checked": "2026-12-29",
+"image": "https://inferencex.semianalysis.com/social-card/en"
 },
 "inferoa": {
 "checked": "2026-12-04",
@@ -176,7 +176,7 @@
 }
 },
 "insomnia": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://getinsomnia.app/assets/og.jpg"
 },
 "instavm": {
@@ -212,7 +212,7 @@
 "checked": "2026-12-05"
 },
 "intelligence-should-be-owned": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://localstudio.ai/images/v3-launch-poster.png"
 },
 "intentcat": {
@@ -258,7 +258,7 @@
 }
 },
 "investorskills": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://assets.questflow.ai/questflow-default-54cc9859-1426-4d7e-9748-02bef0cef03c.png",
 "pricing": {
 "currency": "USD",
@@ -291,7 +291,7 @@
 "image": "https://iphone-use.leeguoo.com/assets/og.png"
 },
 "ipollowork": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://ipollo.ai/images/webclip.png"
 },
 "irisgo": {
@@ -310,12 +310,8 @@
 "checked": "2026-12-25"
 },
 "it-s-a-plan": {
-"checked": "2026-11-29",
-"image": "https://itsaplan.dev/social-card.png",
-"pricing": {
-"free": true,
-"url": "https://itsaplan.dev/"
-}
+"checked": "2026-12-29",
+"image": "https://itsaplan.dev/social-card-dark.jpg"
 },
 "itch-io": {
 "checked": "2026-12-03",
@@ -333,7 +329,7 @@
 "checked": "2026-12-18"
 },
 "iwe": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://iwe.md/images/app/og-iwe-mac.jpg"
 }
 }

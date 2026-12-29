@@ -61,17 +61,17 @@
 }
 },
 "hang-zhang": {
-"checked": "2026-11-29"
+"checked": "2026-12-29"
 },
 "hanshengchen-com": {
 "checked": "2026-12-19"
 },
 "happier": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://happier.dev/images/og.png",
 "pricing": {
 "currency": "USD",
-"from": 2.99,
+"from": 3.0,
 "url": "https://happier.dev/plans/"
 }
 },
@@ -102,7 +102,7 @@
 "image": "https://cdn.sanity.io/images/07s0r5r6/production/9a4b2e0eec438fb56057db128a11ade2c04c01cf-2400x1260.png?w=1200&h=630&fm=jpg&q=95&fit=crop"
 },
 "hash-for-developers": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://hash.dev/social-cover.png"
 },
 "hatchet": {
@@ -165,7 +165,7 @@
 "image": "https://tryhelix.dev/og-image.png"
 },
 "helix-foundry": {
-"checked": "2026-11-29"
+"checked": "2026-12-29"
 },
 "helix-world-preview-demo": {
 "checked": "2026-12-03"
@@ -191,7 +191,7 @@
 }
 },
 "hello": {
-"checked": "2026-11-29"
+"checked": "2026-12-29"
 },
 "hello-agents": {
 "checked": "2026-12-24"
@@ -222,7 +222,7 @@
 "image": "https://herdr.dev/assets/og-herdr.png"
 },
 "herdr-ui": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://herdrui.dev/assets/rename-social.png?v=1"
 },
 "heretic": {
@@ -286,11 +286,11 @@
 "image": "https://static.higgsfield.ai/public/thumbnail/default-v2.jpg"
 },
 "high-performance-compute-for-agents": {
-"checked": "2026-11-29",
-"image": "https://www.beam.cloud/meta-hero.png?v=4",
+"checked": "2026-12-29",
+"image": "https://www.beam.cloud/meta-hero.png?v=7",
 "pricing": {
 "currency": "USD",
-"from": 9.6,
+"from": 20.0,
 "url": "https://www.beam.cloud/pricing"
 }
 },
@@ -374,8 +374,8 @@
 "checked": "2026-12-27"
 },
 "homepage": {
-"checked": "2026-11-29",
-"image": "https://paddler.intentee.com/assets/og-image_4B4SFH3H.png"
+"checked": "2026-12-29",
+"image": "https://paddler.intentee.com/assets/og-image_JINZV67Z.webp"
 },
 "homl-books": {
 "checked": "2026-12-23",
@@ -509,7 +509,7 @@
 }
 },
 "hyperswarm": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://hyperswarm.sh/og/hyperswarm-og.png"
 },
 "hypit-ai": {

@@ -15,7 +15,7 @@
 "image": "https://raea.io/og/home.png"
 },
 "ragbits-deepsense-ai": {
-"checked": "2026-11-29"
+"checked": "2026-12-29"
 },
 "ragflow": {
 "checked": "2026-12-23",
@@ -82,7 +82,7 @@
 "image": "https://rea.tools/assets/rea-social-card.png"
 },
 "react-app": {
-"checked": "2026-11-29"
+"checked": "2026-12-29"
 },
 "react-doctor": {
 "checked": "2026-12-23",
@@ -100,7 +100,7 @@
 "checked": "2026-12-03"
 },
 "read-aloud": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://readaloud.app/images/marquee.jpg"
 },
 "read-frog": {
@@ -165,7 +165,7 @@
 "checked": "2026-12-03"
 },
 "redis": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://redis.io/_next/static/immutable/media/open-graph.2wot1rsqh2ybe.png",
 "pricing": {
 "currency": "USD",
@@ -197,7 +197,7 @@
 "image": "https://relatedb.ai/og/default.png"
 },
 "relaticle": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://relaticle.com/images/open-graph.jpg?v=5",
 "pricing": {
 "currency": "USD",
@@ -333,7 +333,7 @@
 "checked": "2026-12-24"
 },
 "rhvoice-org": {
-"checked": "2026-11-29"
+"checked": "2026-12-29"
 },
 "rig": {
 "checked": "2026-12-24"
@@ -372,7 +372,7 @@
 "checked": "2026-12-27"
 },
 "risuai": {
-"checked": "2026-11-29"
+"checked": "2026-12-29"
 },
 "riverml-xyz": {
 "checked": "2026-12-25"
@@ -419,7 +419,7 @@
 }
 },
 "robocasa": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://robocasa.ai/assets/images/og-image.png"
 },
 "roboflow-inference": {
@@ -484,7 +484,7 @@
 "checked": "2026-11-30"
 },
 "row-bot": {
-"checked": "2026-11-29",
+"checked": "2026-12-29",
 "image": "https://row-bot.ai/row_bot_preview.png"
 },
 "rowboat": {
