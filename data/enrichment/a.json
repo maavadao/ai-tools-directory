@@ -33,7 +33,7 @@
 "checked": "2026-12-28"
 },
 "accompio-it-services": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "aci-dev": {
 "checked": "2026-12-26",
@@ -46,7 +46,7 @@
 "checked": "2026-12-25"
 },
 "actionbook": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://actionbook.app/opengraph-image.jpg?v=888635eb",
 "pricing": {
 "currency": "USD",
@@ -104,7 +104,7 @@
 "image": "https://course.spacy.io/social.jpg"
 },
 "aegis": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://autoloom.codes/media/autoloom-demo-zh-poster.jpg"
 },
 "aegistraces-com": {
@@ -116,7 +116,7 @@
 }
 },
 "aegra": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://aegra.dev/opengraph-image?959e12f12ec6d990",
 "pricing": {
 "currency": "USD",
@@ -130,7 +130,7 @@
 "image": "https://www.aeon.fun/og/site.jpg?v=b15979e1"
 },
 "aeon-toolkit-org": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "aether": {
 "checked": "2026-12-03"
@@ -254,7 +254,7 @@
 "image": "https://chatcut.io/chatcut-og-image.png"
 },
 "agent-plugins": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://agent-plugins.org/og/image.png"
 },
 "agent-qa": {
@@ -303,7 +303,7 @@
 "image": "https://agent-skills.techleads.club/og-image.png"
 },
 "agent-substrate": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "agent-swarm": {
 "checked": "2026-12-01",
@@ -418,7 +418,7 @@
 "checked": "2026-12-01"
 },
 "agentlas-os": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://agentlas.cloud/og/agentlas-og-4.jpg",
 "pricing": {
 "currency": "USD",
@@ -444,7 +444,7 @@
 "checked": "2026-12-04"
 },
 "agentprotocol-ai": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://agentprotocol.ai/og.png"
 },
 "agentqi": {
@@ -516,7 +516,7 @@
 "image": "https://agentskillshub.top/og-image.png"
 },
 "agentsociety": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://agentsociety2.fiblab.net/logo.png"
 },
 "agentty": {
@@ -569,7 +569,7 @@
 }
 },
 "agor": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://agor.live/screenshots/board-hero.png"
 },
 "agterm": {
@@ -595,7 +595,7 @@
 "image": "https://kritt.ai/social-card.png"
 },
 "ai-beat": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "ai-binwang-me": {
 "checked": "2026-12-26"
@@ -736,8 +736,8 @@
 }
 },
 "ai-setup": {
-"checked": "2026-11-30",
-"image": "https://trycaliber.ai/solution/opengraph-image?238f877181863d0a"
+"checked": "2026-12-30",
+"image": "https://trycaliber.ai/solution/opengraph-image?8a9cc284673384de"
 },
 "ai-short-video-factory": {
 "checked": "2026-12-25"
@@ -760,7 +760,7 @@
 "image": "https://img1.aiart.pics/web/og-image.png"
 },
 "aibuilderclub-com": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://www.aibuilderclub.com/logo.png",
 "pricing": {
 "currency": "USD",
@@ -790,8 +790,8 @@
 "checked": "2026-12-22"
 },
 "aieng-zh-cn": {
-"checked": "2026-11-30",
-"image": "https://aieng-zh.cn/og/page/home.png?v=ef6073f90369"
+"checked": "2026-12-30",
+"image": "https://aieng-zh.cn/og/page/home.png?v=feda5592bed3"
 },
 "aiflowy": {
 "checked": "2026-12-03",
@@ -831,7 +831,7 @@
 "checked": "2026-12-22"
 },
 "aipex": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://www.claudechrome.com/automation.png?v=2",
 "pricing": {
 "currency": "USD",
@@ -858,7 +858,7 @@
 }
 },
 "airunner-art": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "aishort-top": {
 "checked": "2026-12-24"
@@ -872,7 +872,7 @@
 "image": "https://aivis-project.com/assets/images/ogp.png"
 },
 "aktools-akfamily-xyz": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "albumentationsx": {
 "checked": "2026-12-04",
@@ -922,8 +922,14 @@
 "image": "https://www.codealmanac.com/og.png?v=3"
 },
 "alook": {
-"checked": "2026-11-30",
-"image": "https://alook.ai/social/readme-card-5bd18df22853.png"
+"checked": "2026-12-30",
+"image": "https://alook.ai/social/readme-card-5bd18df22853.png",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 20.0,
+"url": "https://alook.ai/pricing"
+}
 },
 "alpaca-mcp-server": {
 "checked": "2026-12-01",
@@ -934,10 +940,11 @@
 "image": "https://alphadojo.ai/share.png"
 },
 "amazon-com": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "amazon-web-services-inc": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
+"image": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/homepage/start-free-with-aws.6f7f5df3619748c020646dfcfce7425fea8a90b6.png",
 "pricing": {
 "free": true,
 "url": "https://aws.amazon.com/pricing/?nc2=h_pr_hub"
@@ -947,7 +954,7 @@
 "checked": "2026-12-18"
 },
 "amical": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://amical.ai/opengraph-image",
 "pricing": {
 "currency": "USD",
@@ -1016,7 +1023,7 @@
 "image": "https://antislop.ai.id/assets/og-home.png"
 },
 "antsk": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://antsk.cn/images/shouye.png"
 },
 "anus": {
@@ -1216,7 +1223,7 @@
 }
 },
 "arkflow": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://arkflow-rs.com/img/arkflow.svg"
 },
 "art-documentation": {
@@ -1428,7 +1435,7 @@
 "image": "https://automem.ai/og-image.png"
 },
 "autonomio": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "autonomyware": {
 "checked": "2026-12-22",
@@ -1540,8 +1547,8 @@
 "checked": "2026-12-27"
 },
 "awesome-muse-connectors": {
-"checked": "2026-11-30",
-"image": "https://scontent-den2-1.xx.fbcdn.net/v/t39.2365-6/384127954_1010009116964035_2906046058102555347_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=aa6a2f&_nc_ohc=83hW6jIQHYgQ7kNvwHLGBMP&_nc_oc=AdqWzgpgdRouSwr4BgcwwBESqpXCRvPZKRiFtZAMfmyQ1JsUaYG2HbigbgN8XnY81jr6G94oNohzW3n9F-Qse_IL&_nc_zt=14&_nc_ht=scontent-den2-1.xx&_nc_gid=EBnBXA_cFDLJmeG_dHv0WA&oh=00_AQXtyk-EEobEm1Zzh0R8WOG6bXer0i68KsEk3fabnS_cmA&oe=6B132C05"
+"checked": "2026-12-30",
+"image": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.2365-6/384127954_1010009116964035_2906046058102555347_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=aa6a2f&_nc_ohc=YRJAvCyWJRQQ7kNvwEOHqYi&_nc_oc=AdqTBn5hqikgnqsfg7jTDTgfYFOvLsRcko0a9_nptL2-yPE-meOe7peirX53uZRZo8Md2txwYk1PqTK-U3txHjs4&_nc_zt=14&_nc_ht=scontent-fra3-1.xx&_nc_gid=yL_wpPrS5uZy8T52wkMJGA&oh=00_AQYx04czSZRSy4RLh9CcHS89yK8Mvjpou171g6AVx5lUNA&oe=6B3AB905"
 },
 "awesome-open-source-ai": {
 "checked": "2026-12-26",

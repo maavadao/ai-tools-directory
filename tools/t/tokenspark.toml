@@ -1,0 +1,7 @@
+name = "TokenSpark"
+description = "Explore Spark-X2.6 models, read technical reports and get started with the TokenSpark MaaS platform."
+category = "chatbots"
+website = "https://xhtoken.ai"
+open_source = true
+repository = "https://github.com/XHToken/Spark-X2.6"
+added = 2026-12-30

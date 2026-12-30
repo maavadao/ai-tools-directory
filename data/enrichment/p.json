@@ -17,8 +17,8 @@
 "image": "https://pageindex.ai/opengraph-image-12gd74?cf6c66bf412920d9"
 },
 "pagelines": {
-"checked": "2026-11-30",
-"image": "https://www.pagelines.com/og/index.png"
+"checked": "2026-12-30",
+"image": "https://www.pagelines.com/og/index.png?title=PageLines%3A+Private+AI+Network&desc=Founders%2C+executives%2C+and+investors.+By+invitation.&bg=%2F_astro%2Fhero.Darc2_d5.webp"
 },
 "pake": {
 "checked": "2026-12-22",
@@ -83,7 +83,7 @@
 "image": "https://paperclip.ing/og-v4.jpg"
 },
 "paperdebugger": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "paperlib": {
 "checked": "2026-12-28"
@@ -116,7 +116,7 @@
 "image": "https://parallelcode.app/images/og.png"
 },
 "paritok-4b-v1": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "pricing": {
 "free": true,
 "url": "https://www.paritok.com/"
@@ -249,7 +249,7 @@
 }
 },
 "pgbot-dev": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "pgbox": {
 "checked": "2026-12-21"
@@ -302,7 +302,7 @@
 "checked": "2026-12-27"
 },
 "pi": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://build-your-own-pi-cn.enochzhang.chatgpt.site/og.png"
 },
 "pi-bolt": {
@@ -313,8 +313,8 @@
 "checked": "2026-12-25"
 },
 "pier-paolo-ippolito": {
-"checked": "2026-11-30",
-"image": "https://ppiconsulting.dev/assets/img/posts/intro.jpg"
+"checked": "2026-12-30",
+"image": "https://ppiconsulting.dev/assets/img/og-default.png"
 },
 "pii-tools": {
 "checked": "2026-12-23",
@@ -550,7 +550,7 @@
 "image": "https://potpie.ai/og.png"
 },
 "powercontext": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://powercontext.oceanbase.io/og.png"
 },
 "pr-agent-ai": {
@@ -560,6 +560,10 @@
 "praison-ai": {
 "checked": "2026-12-24",
 "image": "https://praison.ai/app/themes/twentytwentyfour-child/assets/og/home.png"
+},
+"premiere-mcp-com": {
+"checked": "2026-12-30",
+"image": "https://premiere-mcp.com/mcp-bridge-cep.png"
 },
 "premiere-pro-mcp": {
 "checked": "2026-12-10",
@@ -581,7 +585,7 @@
 "image": "https://prismphp.com/assets/og-image.png?v=3"
 },
 "prismer-cloud": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "prismml": {
 "checked": "2026-12-27",
@@ -680,7 +684,7 @@
 "checked": "2026-12-27"
 },
 "prompty": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://prompty.ai/og-image.png"
 },
 "proxima": {
@@ -700,7 +704,7 @@
 "image": "https://psi.inc/og-name.png"
 },
 "ptero": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://ptero.pro/wp-content/uploads/2026/11/ptero1-1.png"
 },
 "pubax": {
@@ -735,11 +739,11 @@
 }
 },
 "puppyone": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://www.puppyone.ai/og-image-v2.png",
 "pricing": {
 "currency": "USD",
-"from": 5.0,
+"from": 20.0,
 "url": "https://www.puppyone.ai/en/pricing"
 }
 },
@@ -785,7 +789,7 @@
 "image": "https://pygpt.net/v1/thumb.jpg"
 },
 "pypose": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://pypose.org/assets/images/pytorch-logo.png"
 },
 "pypots": {
@@ -810,8 +814,8 @@
 "image": "https://github.com/python-telegram-bot/logos/raw/master/logo/png/ptb-logo_2048.png"
 },
 "python-whatsapp-bot": {
-"checked": "2026-11-30",
-"image": "https://www.datalumina.com/og/default.jpg"
+"checked": "2026-12-30",
+"image": "https://www.datalumina.com/og/company.jpg"
 },
 "pytorch": {
 "checked": "2026-12-23",
@@ -829,7 +833,7 @@
 "image": "https://raw.githubusercontent.com/pytorch/ignite/master/assets/logo/ignite_logo.png"
 },
 "pytorchstepbystep": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://pytorchstepbystep.com/assets/img/vol0.png"
 },
 "pyvideotrans": {

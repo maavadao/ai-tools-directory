@@ -11,7 +11,7 @@
 "image": "https://hackerai.co/icon-512x512.png"
 },
 "hackingbuddygpt": {
-"checked": "2026-11-30"
+"checked": "2026-12-30"
 },
 "hacxgpt": {
 "checked": "2026-12-01",
@@ -24,7 +24,7 @@
 }
 },
 "haft": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://haft.tools/og-image.png?v=haft"
 },
 "halfrost-s-field": {
@@ -197,7 +197,7 @@
 "checked": "2026-12-24"
 },
 "hello-ai": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://hello-ai.anzz.site/assets/img/social-card.png"
 },
 "hello-python": {
@@ -237,7 +237,7 @@
 "image": "https://web-assets.nousresearch.com/marketing/85481123a8635745ce7f0f02c7e3254fbeccfc29/assets/hermes-agent/og-image.png"
 },
 "hermes-atlas": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://hermesatlas.com/api/og?title=Hermes+Atlas&subtitle=Get+the+most+out+of+Hermes+Agent+-+install%2C+modes%2C+skills%2C+ecosystem&v=20260829"
 },
 "hermes-one": {
@@ -249,7 +249,7 @@
 "image": "https://hermespet.cc/manus-storage/banner_bff01e21.png"
 },
 "hermex": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://hermexapp.com/og/og-home.png"
 },
 "hevy-mcp": {
@@ -270,11 +270,10 @@
 }
 },
 "heym": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://heym.run/og-image.png",
 "pricing": {
-"currency": "EUR",
-"from": 247.5,
+"trial": true,
 "url": "https://heym.run/pricing"
 }
 },
@@ -336,14 +335,14 @@
 "checked": "2026-12-04"
 },
 "hol": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://hol.org/hol-og-image.jpg",
 "pricing": {
 "currency": "USD",
 "free": true,
-"from": 4.99,
+"from": 8.0,
 "trial": true,
-"url": "https://hol.org/guard/pricing"
+"url": "https://hol.org/pricing"
 }
 },
 "holaboss": {
@@ -481,7 +480,7 @@
 "image": "https://3d-models.hunyuan.tencent.com/favicon.png"
 },
 "hyperagent": {
-"checked": "2026-11-30",
+"checked": "2026-12-30",
 "image": "https://www.hyperbrowser.ai/og-server-blueprint.png",
 "pricing": {
 "currency": "USD",

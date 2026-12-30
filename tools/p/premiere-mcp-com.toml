@@ -1,0 +1,7 @@
+name = "Premiere Pro MCP"
+description = "Original local MCP server for Premiere Pro. 283 tools. Install adobe-premiere-pro-mcp, then the CEP bridge."
+category = "other"
+website = "https://premiere-mcp.com"
+open_source = true
+repository = "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP"
+added = 2026-12-30
