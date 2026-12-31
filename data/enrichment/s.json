@@ -3,23 +3,23 @@
 "checked": "2026-12-03"
 },
 "safe-labs-ai": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "saiku": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "samgeo-gishub-org": {
 "checked": "2026-12-26"
 },
 "sample-factory-documentation": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "sand3d": {
 "checked": "2026-12-07",
 "image": "https://sandflow.ai/og.png"
 },
 "sandboxd": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "sandlock": {
 "checked": "2026-12-04",
@@ -54,7 +54,7 @@
 "image": "https://schole.ai/og.png"
 },
 "scienceclaw": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://scienceclaw.science/img/overview.webp"
 },
 "scienceclaw-zidongtaichu-com": {
@@ -146,7 +146,7 @@
 }
 },
 "searchat": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "sebastian-raschka-phd": {
 "checked": "2026-12-26",
@@ -160,7 +160,7 @@
 "image": "https://www.thesecondbrain.dev/images/social/index.jpg"
 },
 "security-check": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "seekdb": {
 "checked": "2026-12-27"
@@ -186,7 +186,7 @@
 "checked": "2026-12-29"
 },
 "self-host": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://self-host.fyi/_astro/og.B9XSrbvu.png"
 },
 "self-refine": {
@@ -236,7 +236,7 @@
 }
 },
 "sentry-mcp": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://mcp.sentry.dev/flow.jpg"
 },
 "seo-skill": {
@@ -382,7 +382,7 @@
 "image": "https://skillkit.sh/og-image.png"
 },
 "skillpack-sh": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "skills": {
 "checked": "2026-12-23",
@@ -417,7 +417,7 @@
 "image": "https://skybridge.tech/assets/Skybridge-og.jpg"
 },
 "skyfall-gs": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://skyfall-gs.jayinnn.dev/static/media/og-logo.jpg"
 },
 "skyjake-apos-s-capsule": {
@@ -652,7 +652,7 @@
 }
 },
 "speech-swift": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://soniqo.audio/images/og-default.png"
 },
 "speechgpt": {
@@ -681,7 +681,7 @@
 }
 },
 "splx": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://framerusercontent.com/images/I7lb48gk3lKgxwKnhomkErdvymI.png"
 },
 "spool": {
@@ -722,7 +722,7 @@
 "checked": "2026-12-24"
 },
 "stable-retro-documentation": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://stable-retro.farama.org/_static/img/stable-retro-github.svg"
 },
 "stablediffusionbook": {
@@ -730,7 +730,7 @@
 "image": "https://stable-diffusion-book.vercel.app/assets/images/social/index.png"
 },
 "stackql": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://stackql.io/img/stackql-featured-image.png"
 },
 "stagehand": {
@@ -748,7 +748,7 @@
 "checked": "2026-12-30"
 },
 "startup-skill": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://startupskill.me/og-default.png"
 },
 "stash": {
@@ -756,8 +756,8 @@
 "image": "https://usestash.io/og-en.png"
 },
 "stashbase": {
-"checked": "2026-12-01",
-"image": "https://stashbase.ai/_astro/og.pUdgJSrT.png"
+"checked": "2026-12-31",
+"image": "https://stashbase.ai/_astro/og.BCcUTavU.png"
 },
 "stashdock": {
 "checked": "2026-12-19",
@@ -922,7 +922,7 @@
 "image": "https://suparagent.ai/social-card.png"
 },
 "supavec": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://www.supavec.com/opengraph-image.png?37e1ad0d78ea2682"
 },
 "super-agent-party": {
@@ -942,7 +942,7 @@
 "checked": "2026-12-23"
 },
 "superdoc": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://www.superdoc.dev/homepage-share-v2.png",
 "pricing": {
 "currency": "USD",

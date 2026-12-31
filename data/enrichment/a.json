@@ -262,7 +262,7 @@
 "image": "https://vostride.com/og?v=7&artwork=spool-1"
 },
 "agent-relay": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://agentrelay.com/og/agent-relay-home-v20261014.png"
 },
 "agent-router": {
@@ -306,7 +306,7 @@
 "checked": "2026-12-30"
 },
 "agent-swarm": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://www.agent-swarm.dev/api/og?title=Agent+Swarm%3A+the+open-source+company+OS&subtitle=Your+company%E2%80%99s+AI+team.+One+lead+agent%2C+many+workers%2C+one+shared+memory.&style=amber"
 },
 "agent-teams": {
@@ -350,10 +350,10 @@
 }
 },
 "agentdojo": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "agentero": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://agentero.app/og.png"
 },
 "agentes-chat": {
@@ -366,7 +366,7 @@
 }
 },
 "agentfield": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://agentfield.ai/og/default.png"
 },
 "agentfiles": {
@@ -415,7 +415,7 @@
 "image": "https://ohmyopencodeslim.com/og-images/index.png"
 },
 "agentkit-by-inngest": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "agentlas-os": {
 "checked": "2026-12-30",
@@ -466,8 +466,14 @@
 }
 },
 "agentrq": {
-"checked": "2026-12-01",
-"image": "https://agentrq.com/assets/og-image.png"
+"checked": "2026-12-31",
+"image": "https://agentrq.com/assets/og-home.png",
+"pricing": {
+"currency": "USD",
+"free": true,
+"from": 20.0,
+"url": "https://agentrq.com/pricing/"
+}
 },
 "agents-anywhere": {
 "checked": "2026-12-28",
@@ -481,7 +487,7 @@
 "image": "https://agents.blog/branding/assets/agent-nodes-logo.png"
 },
 "agents-flex": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "agents-md": {
 "checked": "2026-12-23",
@@ -524,14 +530,14 @@
 "image": "https://agentty.org/opengraph-image?53d25aa8baf11222"
 },
 "agenui": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "agenvoy": {
 "checked": "2026-12-03",
 "image": "https://agenvoy.com/og.png"
 },
 "agilerl": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://cdn.prod.website-files.com/6a579d89b03d82eea4e0789b/6aca6785a5f11de6a5c8022f_agilerl-og-2026.png"
 },
 "agili-hacker-podcast": {
@@ -633,7 +639,7 @@
 "checked": "2026-12-28"
 },
 "ai-elements-vue-com": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://www.ai-elements-vue.com/cover.png"
 },
 "ai-engineer": {
@@ -651,7 +657,7 @@
 "image": "https://aiengineeringfromscratch.com/og/page/home.png?v=9a33e7cbec05"
 },
 "ai-factory": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "ai-file-sorter": {
 "checked": "2026-12-29",
@@ -682,7 +688,7 @@
 "checked": "2026-12-28"
 },
 "ai-mcn-tv": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://ai-mcn.tv/og/ai-mcn.png"
 },
 "ai-middleware": {
@@ -743,7 +749,7 @@
 "checked": "2026-12-25"
 },
 "ai-summer": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://theaisummer.com/static/915b46849ce3ea86ae61c6b8d39c8284/ai-summer-seo-image.jpeg"
 },
 "ai-trader": {
@@ -879,8 +885,8 @@
 "image": "https://albumentations.ai/og/marketing/index.png"
 },
 "alethe-agents": {
-"checked": "2026-12-01",
-"image": "https://alethe.app/cover.png"
+"checked": "2026-12-31",
+"image": "https://www.aletheagents.io/og.png"
 },
 "aletheore": {
 "checked": "2026-12-03",
@@ -918,7 +924,7 @@
 "checked": "2026-12-27"
 },
 "almanac": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://www.codealmanac.com/og.png?v=3"
 },
 "alook": {
@@ -932,8 +938,8 @@
 }
 },
 "alpaca-mcp-server": {
-"checked": "2026-12-01",
-"image": "https://alpaca.markets/images/social-preview/home.png"
+"checked": "2026-12-31",
+"image": "https://alpaca.markets/images/social-preview/default.png"
 },
 "alphadojo": {
 "checked": "2026-12-12",
@@ -982,7 +988,7 @@
 "checked": "2026-12-23"
 },
 "annas-mcp": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "annotated-deep-learning-paper-implementations": {
 "checked": "2026-12-22",
@@ -996,7 +1002,7 @@
 "checked": "2026-12-03"
 },
 "anoma-ly": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://anoma.ly/og-image.png"
 },
 "anse": {
@@ -1148,7 +1154,7 @@
 "checked": "2026-12-04"
 },
 "arcadedb": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://arcadedb.com/assets/images/arcadedb-logo.png",
 "pricing": {
 "currency": "USD",
@@ -1257,7 +1263,7 @@
 "checked": "2026-12-26"
 },
 "arxiv-sanity-lite": {
-"checked": "2026-12-01"
+"checked": "2026-12-31"
 },
 "asap": {
 "checked": "2026-12-29",
@@ -1310,7 +1316,7 @@
 }
 },
 "asp": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://www.viperrtp.com/viper-og.png"
 },
 "asqav-sdk": {
@@ -1330,8 +1336,13 @@
 }
 },
 "assetfurnace": {
-"checked": "2026-12-01",
-"image": "https://assetfurnace.com/og-card-hero.jpg"
+"checked": "2026-12-31",
+"image": "https://assetfurnace.com/og-card-main-v2.jpg",
+"pricing": {
+"currency": "USD",
+"from": 12.0,
+"url": "https://assetfurnace.com/pricing"
+}
 },
 "assistant-ui": {
 "checked": "2026-12-24",
@@ -1485,7 +1496,7 @@
 }
 },
 "awesome-ai-companion": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://lutopia.app/og-image.png"
 },
 "awesome-ai-painting": {
@@ -1567,7 +1578,7 @@
 }
 },
 "awesome-reverse-engineered": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://awesome.alexgaoth.com/og.png"
 },
 "awesome-second-brain": {
@@ -1582,7 +1593,7 @@
 "checked": "2026-12-28"
 },
 "awesome-weekly-robotics": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "image": "https://weeklyrobotics.com/img/logos/logo_black.svg"
 },
 "axiomcode": {
