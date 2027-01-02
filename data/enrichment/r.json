@@ -97,7 +97,7 @@
 "image": "https://react-native-ai.dev/og-image.jpg"
 },
 "react-speech-recognition": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "read-aloud": {
 "checked": "2026-12-29",
@@ -162,7 +162,7 @@
 "checked": "2026-12-26"
 },
 "redirecting-to-v2-1-0-branch-version": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "redis": {
 "checked": "2026-12-29",
@@ -288,7 +288,7 @@
 "image": "https://raw.githubusercontent.com/apocas/restai/master/readme/assets/templates.png"
 },
 "restheart": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://restheart.org/images/restheart_social_preview_1200x630.png"
 },
 "restricted-domain": {
@@ -299,7 +299,7 @@
 "image": "https://resumematcher.fyi/images/meta/og-image.jpg"
 },
 "retentioneering-tools": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "reticle": {
 "checked": "2026-12-30"
@@ -316,7 +316,7 @@
 }
 },
 "reuven-cohen-ruv": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://ruv.io/og-image.png"
 },
 "reverse-engineer-marketing": {
@@ -363,7 +363,7 @@
 "image": "https://rill.love/assets/og-image.png"
 },
 "ringnet": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "rio": {
 "checked": "2026-12-09"
@@ -395,7 +395,7 @@
 "checked": "2026-12-31"
 },
 "rl4co": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "rlcard-showdown": {
 "checked": "2026-12-26"
@@ -435,7 +435,7 @@
 "checked": "2026-12-24"
 },
 "robotics": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "robotics-library": {
 "checked": "2026-12-31"
@@ -452,11 +452,11 @@
 "checked": "2026-12-31"
 },
 "rome": {
-"checked": "2026-12-03",
-"image": "https://romeos.cc/public-og-20260825.jpg"
+"checked": "2027-01-02",
+"image": "https://romeos.cc/public-og-20261218.jpg"
 },
 "rome-baulab-info": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://rome.baulab.info/images/ct-thumb.gif"
 },
 "rool": {
@@ -478,7 +478,7 @@
 "image": "https://robotmcp.ai/img/architecture.png"
 },
 "ros2-controllers": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "roshan-ai-ir": {
 "checked": "2026-12-30"

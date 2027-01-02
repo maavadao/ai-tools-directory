@@ -76,8 +76,8 @@
 "image": "https://omc.junze.dev/og/home-en.png"
 },
 "ok-automation": {
-"checked": "2026-12-03",
-"image": "https://ok-script.com/assets/social/ok-script-zh-cn.png"
+"checked": "2027-01-02",
+"image": "https://ok-script.com/assets/social/ok-script.jpg"
 },
 "okara": {
 "checked": "2026-12-22",
@@ -90,7 +90,7 @@
 }
 },
 "okf-agent-memory": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://okf-memory.dev/assets/og-preview.png"
 },
 "oksub": {
@@ -406,7 +406,7 @@
 "image": "https://developers.openai.com/open-graph.png"
 },
 "openai-unity": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://neocortex.link/images/og-image.webp",
 "pricing": {
 "currency": "EUR",
@@ -472,7 +472,7 @@
 "image": "https://openclaw.ai/og-image.png"
 },
 "openclaw-nerve": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://nerve.zone/og.png"
 },
 "openclaw-qt-cool": {
@@ -491,7 +491,7 @@
 "image": "https://skills.waybarrios.com/assets/social-card.png"
 },
 "opencode-studio": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://opencode.micr.dev/og.jpg"
 },
 "opencodex": {
@@ -577,7 +577,7 @@
 "checked": "2026-12-23"
 },
 "openflowkit": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://openflowkit.com/social.png"
 },
 "opengeni": {
@@ -640,7 +640,7 @@
 "checked": "2026-12-24"
 },
 "openllm-cloud": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "openllmetry": {
 "checked": "2026-12-25",
@@ -751,7 +751,7 @@
 "checked": "2026-12-28"
 },
 "openportal": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "openprice": {
 "checked": "2026-12-31",
@@ -819,7 +819,7 @@
 }
 },
 "opensparx": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://www.opensparx.ai/assets/social-cover.png"
 },
 "openspec": {

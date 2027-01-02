@@ -34,7 +34,7 @@
 "checked": "2026-12-04"
 },
 "taoran-yi": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "taos": {
 "checked": "2026-12-04",
@@ -111,7 +111,7 @@
 "checked": "2026-12-26"
 },
 "temps": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://temps.sh/og/home.png",
 "pricing": {
 "currency": "USD",
@@ -166,7 +166,7 @@
 "image": "https://terax.app/opengraph-image.png?opengraph-image.64ab9ef8.png"
 },
 "terminal-bench-science": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://terminal-bench-science.ai/terminal-bench-science-og-1200x630.png"
 },
 "terminator": {
@@ -267,7 +267,7 @@
 "image": "https://substackcdn.com/image/fetch/$s_!W5r-!,w_400,h_400,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1c8067a-95bb-416b-9114-e0b9fb8821d4_256x256.png"
 },
 "the-website-specification": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://specification.website/og-default.png"
 },
 "theia-ide": {
@@ -277,7 +277,7 @@
 "checked": "2026-12-30"
 },
 "thestage-ai": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://cdn.thestage.ai/production/og/og-image.png"
 },
 "thesvg": {
@@ -302,7 +302,7 @@
 "image": "https://thinkrail.ai/og.png"
 },
 "thinkwatch": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://thinkwat.ch/og/home.png",
 "pricing": {
 "free": true,
@@ -337,7 +337,7 @@
 "image": "https://aeenhance.com/img/og-cover.jpg"
 },
 "tickdb": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://tickdb.ai/logo.svg"
 },
 "tidb": {
@@ -377,7 +377,7 @@
 "image": "https://tidybot.cs.princeton.edu/images/og-image.jpg"
 },
 "timeline-studio": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://video-editor.ai-creator.top/icons/timeline-studio-icon-512.png"
 },
 "timon": {
@@ -519,7 +519,7 @@
 "checked": "2026-12-24"
 },
 "tradingagents-dashboard": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "tradingmcp": {
 "checked": "2026-12-26",
@@ -619,11 +619,11 @@
 "image": "https://trustgraph.ai/og-image.png"
 },
 "trypost": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://trypost.it/images/social/og.png",
 "pricing": {
 "currency": "USD",
-"from": 19.0,
+"from": 3.0,
 "url": "https://trypost.it/en/pricing"
 }
 },
@@ -632,7 +632,7 @@
 "image": "https://ttime.timerecord.cn/img/png/translate-dark-light.png"
 },
 "ttsvoicewizard-com": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://ttsvoicewizard.com/img/AVoice4Everyone.png"
 },
 "tty7": {

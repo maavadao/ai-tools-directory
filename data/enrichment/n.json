@@ -399,7 +399,7 @@
 "image": "https://nostrvpn.org/nostr-vpn-connection.png"
 },
 "note-companion": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://www.notecompanion.ai/notecompanion.png"
 },
 "notebooks": {
@@ -416,11 +416,10 @@
 "checked": "2026-12-24"
 },
 "notely-voice": {
-"checked": "2026-12-03",
-"image": "https://notelyvoice.ai/notely_voice_logo_white.png",
+"checked": "2027-01-02",
+"image": "https://notelyvoice.ai/og-live-translator.png",
 "pricing": {
 "free": true,
-"trial": true,
 "url": "https://notelyvoice.ai/pricing"
 }
 },
@@ -492,7 +491,7 @@
 "image": "https://nuclearplayer.com/images/social-banner.png"
 },
 "nucleoid": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://cdn.nucleoid.com/media/og.png"
 },
 "nudgebee": {
@@ -517,7 +516,7 @@
 "checked": "2026-12-31"
 },
 "nuwax-ai": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "nvidia": {
 "checked": "2026-12-28",

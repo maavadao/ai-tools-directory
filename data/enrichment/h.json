@@ -7,7 +7,7 @@
 "checked": "2026-12-23"
 },
 "hackerai": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://hackerai.co/icon-512x512.png"
 },
 "hackingbuddygpt": {
@@ -45,8 +45,12 @@
 "checked": "2026-12-23"
 },
 "handbook-academy": {
-"checked": "2026-12-03",
-"image": "https://handbook.academy/static/og/site.png"
+"checked": "2027-01-02",
+"image": "https://handbook.academy/static/og/site.png",
+"pricing": {
+"free": true,
+"url": "https://handbook.academy/pricing/"
+}
 },
 "hands-on-large-language-models": {
 "checked": "2026-12-23"
@@ -80,7 +84,7 @@
 "image": "https://happy.engineering/og/happy-home-v32.png?v=17"
 },
 "happyclaw": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://happyclaw.cc/og-image.png"
 },
 "harness-by-autonomous": {
@@ -124,7 +128,7 @@
 "image": "https://haystack.deepset.ai/images/haystack-ogimage.png"
 },
 "headroom": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://extraheadroom.com/og-image.png?v=5",
 "pricing": {
 "currency": "USD",
@@ -142,7 +146,7 @@
 "image": "https://heardlabs.ai/sites/heard/assets/parrot.png"
 },
 "heeler": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://heelerapp.com/social-card.jpg"
 },
 "heigeai-com": {
@@ -161,14 +165,14 @@
 }
 },
 "helix": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://tryhelix.dev/og-image.png"
 },
 "helix-foundry": {
 "checked": "2026-12-29"
 },
 "helix-world-preview-demo": {
-"checked": "2026-12-03"
+"checked": "2027-01-02"
 },
 "helixdb": {
 "checked": "2026-12-25",
@@ -181,7 +185,7 @@
 }
 },
 "helixml": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://helix.ml/og-default.jpg",
 "pricing": {
 "currency": "USD",
@@ -281,8 +285,8 @@
 "checked": "2026-12-27"
 },
 "higgsfield-ai-prompt-skill": {
-"checked": "2026-12-03",
-"image": "https://static.higgsfield.ai/public/thumbnail/default-v2.jpg"
+"checked": "2027-01-02",
+"image": "https://static.higgsfield.ai/public/thumbnail/default.jpg"
 },
 "high-performance-compute-for-agents": {
 "checked": "2026-12-29",
@@ -298,8 +302,8 @@
 "image": "https://highway-env.farama.org/_static/img/highway-github.png"
 },
 "hippo-memory": {
-"checked": "2026-12-03",
-"image": "https://hippo-memory.com/og/home.png?v=d7b0d8d738"
+"checked": "2027-01-02",
+"image": "https://hippo-memory.com/og/home.png?v=feadab9efe"
 },
 "hireez": {
 "checked": "2026-12-22",
@@ -414,7 +418,7 @@
 "image": "https://www.hubspot.com/hubfs/assets/hubspot.com/homepage/hero-backgrounds-2025/HS_Full_Bleed_1.jpg"
 },
 "hue": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "image": "https://hueapp.io/og.jpg"
 },
 "hugedomains": {
@@ -492,7 +496,8 @@
 }
 },
 "hyperfide": {
-"checked": "2026-12-03"
+"checked": "2027-01-02",
+"image": "https://www.hyperfide.com/assets/images/hyperfide-social.png"
 },
 "hyperframes": {
 "checked": "2026-12-22",
